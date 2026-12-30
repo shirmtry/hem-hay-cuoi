@@ -8,6 +8,7 @@ from places import atmosphere, desk, PALETTES, environment, lamp
 from series import season
 from story import VIDEO, BUILD, FPS, CAST
 from titles import rays, sticker
+from action import motion, focal
 
 HEAD=2.15
 CODA=2.20
@@ -126,7 +127,7 @@ def expression(mood,listen,n,i,turn,u,d,op):
 
 def camera(s,e,t,i,cam,who,u,elapsed,after):
     side=-1 if who=='mit' else 1
-    if cam=='wide':
+    if cam in ('wide','action'):
         z=1.009+.039*(smooth(u,0,1) if i%2 else 1-u)
         cx=800+8*sin(2*t)
         cy=448
@@ -193,6 +194,7 @@ def head(s,z,t,e):
     f=duck_head if d>0 else cat_head
     with s.place(x,y,z['tilt'],1+.022*z['op'],1-.019*z['op']):
         f(s,t,z['face'],z['op'],z['vow'],z['eyes'],wink(t,e.n,d),-d)
+        if e.n==51 and d<0 and t>e.track[14]['start']+1.40:suds(s,t)
         if e.place=='beach' and d<0:
             s.shape('M -211 -122 Q -7 -162 169 -124 L 206 -100 Q -7 -123 -190 -94 Z','#5bcbbf',INK,5)
             s.e(-97,-131,48,24,CORAL,INK,5)
@@ -230,6 +232,8 @@ def scene(s,e,t,i,env,u,elapsed,after):
     with camera(s,e,t,i,cam,ln.actor,u,elapsed,after):
         atmosphere(s,e,t)
         actors=[actor_pose(e,t,i,d,u,elapsed,after,env,ln.actor) for d in [-1,1]]
+        if cam=='action':
+            for z in actors:motion(e.n,u,t,z)
         for z in actors:body(s,z,t)
         s.img(desk(e.place),0,630,W,270)
         for z in actors:
@@ -244,7 +248,9 @@ def scene(s,e,t,i,env,u,elapsed,after):
         py=mix(621,sy-119,k)+5*swing(elapsed,0,.38,24)
         s.e(803,706,118-57*k,15,'#4526374c')
         for z in actors:arms(s,z,t)
-        with s.place(px,py,k*8*sin(t*5),.76+k*.06):item(s,e.prop,t,e.n,False)
+        if cam=='action':focal(s,e,t,u,actors)
+        else:
+            with s.place(px,py,k*8*sin(t*5),.76+k*.06):item(s,e.prop,t,e.n,False)
         if e.place=='cafe':phin(s,1498,728,t)
         if e.place=='park':
             with s.place(62,674,0,.64):plant(s,0,0,54)
@@ -253,7 +259,7 @@ def scene(s,e,t,i,env,u,elapsed,after):
                 x=(j*337-t*144)%1630
                 y=(j*716+t*760)%750
                 s.line(x,y,x-10,y+35,'#d3f7ff88',3)
-    if face in ('shock','doubt','panic','worry','stern','crazy') and elapsed<.96 and cam!='wide':
+    if face in ('shock','doubt','panic','worry','stern','crazy') and elapsed<.96 and cam not in ('wide','action'):
         d=-1 if ln.actor=='mit' else 1
         amp=pop(elapsed,-.08,.26,1.45)*(1-smooth(elapsed,.71,.96))
         if amp>.01:

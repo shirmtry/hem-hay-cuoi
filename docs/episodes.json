@@ -119,5 +119,115 @@
     "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-11-cay-biet-nghe.mp4",
     "bytes": 23527811,
     "sha256": "d9ffbaa8b64f498052dea07cde202665baa6b74b06b410d63ce452bb19a949c2"
+  },
+  {
+    "n": 12,
+    "title": "Robot bỏ việc",
+    "description": "Robot hút bụi nằm lì dưới gầm giường. Trên lưng nó là một yêu cầu phân chia công việc.",
+    "seconds": 31.167,
+    "poster": "assets/tap-12.webp",
+    "vtt": "assets/tap-12-robot-bo-viec.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-12-robot-bo-viec.mp4",
+    "bytes": 21159342,
+    "sha256": "80f9383768e254b1d4500a6fe2b9cc9cfa49fce2866822e5a4b40b59d8ea1e5c"
+  },
+  {
+    "n": 13,
+    "title": "Tin nhắn thoại",
+    "description": "Mẹ gửi tin nhắn thoại dài hơn tám phút. Đến khi Mít nghe được câu cuối, bên ngoài đã có tiếng động.",
+    "seconds": 35.708,
+    "poster": "assets/tap-13.webp",
+    "vtt": "assets/tap-13-tin-nhan-thoai.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-13-tin-nhan-thoai.mp4",
+    "bytes": 25140752,
+    "sha256": "1c8cab6db53ed96b6c6679b392d4b9f23018f9fd4dd4b92d508d55843c52eca0"
+  },
+  {
+    "n": 14,
+    "title": "Biển cấm đỗ",
+    "description": "Mít vừa dắt xe vòng quanh quán vừa uống cà phê. Cô Mơ phát hiện một dòng chữ nhỏ trên biển báo.",
+    "seconds": 35.792,
+    "poster": "assets/tap-14.webp",
+    "vtt": "assets/tap-14-bien-cam-do.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-14-bien-cam-do.mp4",
+    "bytes": 24581268,
+    "sha256": "0e55ae776983e66b035c30881dba066789d3f7f850902d8ded64f495d8929713"
+  },
+  {
+    "n": 15,
+    "title": "Mua một tặng một",
+    "description": "Cô Mơ có cách hiểu riêng về chương trình mua một tặng một. Đến lượt trả tiền, Mít cũng có sáng kiến.",
+    "seconds": 38.0,
+    "poster": "assets/tap-15.webp",
+    "vtt": "assets/tap-15-mua-mot-tang-mot.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-15-mua-mot-tang-mot.mp4",
+    "bytes": 26967414,
+    "sha256": "43f82b0885a6b2189adc721f862b01a788bafde23b888f08cac759893762e554"
+  },
+  {
+    "n": 16,
+    "title": "Nồi cơm biết dỗi",
+    "description": "Nồi cơm sáng đèn từ trưa mà hạt gạo vẫn cứng nguyên. Hai cô cháu lần theo sợi dây điện.",
+    "seconds": 38.583,
+    "poster": "assets/tap-16.webp",
+    "vtt": "assets/tap-16-noi-com-biet-doi.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-16-noi-com-biet-doi.mp4",
+    "bytes": 26997819,
+    "sha256": "161f31ce17fd14ddd81989bbab60b1e8f883981a5f2f8d23f16a0d0ee89311a2"
+  },
+  {
+    "n": 17,
+    "title": "Bản đồ tự tin",
+    "description": "Bản đồ giấy dẫn đôi bạn đi vòng quanh bãi biển. Chiếc chấm đỏ vẫn kiên nhẫn đứng chờ.",
+    "seconds": 36.458,
+    "poster": "assets/tap-17.webp",
+    "vtt": "assets/tap-17-ban-do-tu-tin.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-17-ban-do-tu-tin.mp4",
+    "bytes": 26274554,
+    "sha256": "e04df62bcb042b21e9d9fe61771284b531469ce97f0b9a226ddc4937a1117751"
+  },
+  {
+    "n": 18,
+    "title": "Quỹ đen",
+    "description": "Mít quyết định đập heo đất để mua máy giặt tặng mẹ. Hai năm tích cóp nằm gọn trong một xấp giấy.",
+    "seconds": 34.792,
+    "poster": "assets/tap-18.webp",
+    "vtt": "assets/tap-18-quy-den.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-18-quy-den.mp4",
+    "bytes": 23133361,
+    "sha256": "6a98368c11849ad04a8ce5d1df42b33c67da5e013e915dbd4427ce8abd4e8cc9"
+  },
+  {
+    "n": 19,
+    "title": "Hợp đồng tập gym",
+    "description": "Chưa tập buổi nào mà Mít đã giảm sáu ký. Hóa ra chiếc thẻ tập có công dụng ngoài dự kiến.",
+    "seconds": 35.083,
+    "poster": "assets/tap-19.webp",
+    "vtt": "assets/tap-19-hop-dong-tap-gym.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-19-hop-dong-tap-gym.mp4",
+    "bytes": 23603557,
+    "sha256": "47f6c4fe1a8b8b21d817e4b3412e84f7442ba477d4f982ecb3a92b4110ef73a9"
+  },
+  {
+    "n": 20,
+    "title": "Khách bàn số ba",
+    "description": "Chuông gọi phục vụ cứ reo ở một chiếc bàn trống. Mít quyết định truy tìm vị khách vô hình.",
+    "seconds": 37.042,
+    "poster": "assets/tap-20.webp",
+    "vtt": "assets/tap-20-khach-ban-so-ba.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-20-khach-ban-so-ba.mp4",
+    "bytes": 29069772,
+    "sha256": "f93193e043688e31d4f65fdf2af7e4b48c2c1909b01d49d7bfccff30f1912fe4"
+  },
+  {
+    "n": 21,
+    "title": "Mặt trăng bị mất",
+    "description": "Mít quả quyết đã tìm thấy dấu răng trên mặt trăng. Cô Mơ đổi hướng điều tra sang chiếc đĩa.",
+    "seconds": 38.542,
+    "poster": "assets/tap-21.webp",
+    "vtt": "assets/tap-21-mat-trang-bi-mat.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-21-mat-trang-bi-mat.mp4",
+    "bytes": 26406774,
+    "sha256": "6940564d137e862aa5e58b19e2e51074d4dce4f7f0d6a80de565fa148ceb6fc4"
   }
 ]
