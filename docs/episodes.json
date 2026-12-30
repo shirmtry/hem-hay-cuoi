@@ -229,5 +229,115 @@
     "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-21-mat-trang-bi-mat.mp4",
     "bytes": 26406774,
     "sha256": "6940564d137e862aa5e58b19e2e51074d4dce4f7f0d6a80de565fa148ceb6fc4"
+  },
+  {
+    "n": 22,
+    "title": "Quán không tiền mặt",
+    "description": "Quán đổi sang thanh toán bằng mã. Mít nghe lời cô Mơ và quét rất sạch.",
+    "seconds": 37.583,
+    "poster": "assets/tap-22.webp",
+    "vtt": "assets/tap-22-quan-khong-tien-mat.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-22-quan-khong-tien-mat.mp4",
+    "bytes": 29603105,
+    "sha256": "590b24f574575f1e9dd86f14c653bf790d918f7b3af1bf3096e2bc75ce87e54d"
+  },
+  {
+    "n": 23,
+    "title": "Máy lạnh chạy bộ",
+    "description": "Mít kết hợp tủ lạnh với quạt điện để chống nóng. Một cánh cửa làm kế hoạch gặp trục trặc.",
+    "seconds": 35.708,
+    "poster": "assets/tap-23.webp",
+    "vtt": "assets/tap-23-may-lanh-chay-bo.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-23-may-lanh-chay-bo.mp4",
+    "bytes": 27816676,
+    "sha256": "d4d029b21ad646fc739809ad299a2d26864bb33f79729509d95986691c6cf7cc"
+  },
+  {
+    "n": 24,
+    "title": "Hộp thư góp ý",
+    "description": "Tờ góp ý giấu tên đề nghị tăng lương cho nhân viên đẹp trai nhất. Ai đã viết nó bằng chân trái?",
+    "seconds": 35.625,
+    "poster": "assets/tap-24.webp",
+    "vtt": "assets/tap-24-hop-thu-gop-y.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-24-hop-thu-gop-y.mp4",
+    "bytes": 25247863,
+    "sha256": "f9f47e6b89799ccf43151158a9b1c3c7e1a4e7b615d2ad26252196bc45249340"
+  },
+  {
+    "n": 25,
+    "title": "Bí kíp bán hàng",
+    "description": "Quầy chuối hết hàng trong một buổi. Doanh thu và số lượt khách quay lại khiến cô Mơ bối rối.",
+    "seconds": 34.208,
+    "poster": "assets/tap-25.webp",
+    "vtt": "assets/tap-25-bi-kip-ban-hang.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-25-bi-kip-ban-hang.mp4",
+    "bytes": 25015202,
+    "sha256": "be5fb655f5918929fc27e880eb3ecd28a097269adfabec638a095ca11c7b4199"
+  },
+  {
+    "n": 26,
+    "title": "Đổi trả miễn phí",
+    "description": "Mít đòi đổi đôi giày toàn chân trái. Cô Mơ đề nghị kiểm tra chiếc hộp còn lại.",
+    "seconds": 34.542,
+    "poster": "assets/tap-26.webp",
+    "vtt": "assets/tap-26-doi-tra-mien-phi.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-26-doi-tra-mien-phi.mp4",
+    "bytes": 24299961,
+    "sha256": "23d49075b8520f39d1dc45d3134960d25abd1303011737cc67b1be5a41f538a8"
+  },
+  {
+    "n": 27,
+    "title": "Bánh sinh nhật",
+    "description": "Mít tổ chức sinh nhật lần thứ ba trong tuần. Lần này, nhân vật chính còn đang đứng trong bếp.",
+    "seconds": 36.0,
+    "poster": "assets/tap-27.webp",
+    "vtt": "assets/tap-27-banh-sinh-nhat.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-27-banh-sinh-nhat.mp4",
+    "bytes": 26102885,
+    "sha256": "ff1e227f81c5b0151507cf23394822b5e88c2867ed48c59f09090150e18273a5"
+  },
+  {
+    "n": 28,
+    "title": "Bắt sóng ngoài khơi",
+    "description": "Hai cô cháu trèo lên đá tìm sóng điện thoại. Một loại sóng khác lại tới trước.",
+    "seconds": 33.708,
+    "poster": "assets/tap-28.webp",
+    "vtt": "assets/tap-28-bat-song-ngoai-khoi.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-28-bat-song-ngoai-khoi.mp4",
+    "bytes": 24353356,
+    "sha256": "679ca3f74a9daf0f0cb5d6b5fef8da07be2d5324fa09934e0e0f652236fcca3b"
+  },
+  {
+    "n": 29,
+    "title": "Thang máy nói thật",
+    "description": "Thang máy báo quá tải dù chỉ có hai khách. Cô Mơ đề nghị Mít bỏ bớt một món vô hình.",
+    "seconds": 33.833,
+    "poster": "assets/tap-29.webp",
+    "vtt": "assets/tap-29-thang-may-noi-that.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-29-thang-may-noi-that.mp4",
+    "bytes": 24180756,
+    "sha256": "403b6dca92a01f35de1e6ff3e0403841cc09f86ef9507966519b694043e05550"
+  },
+  {
+    "n": 30,
+    "title": "Camera chống trộm",
+    "description": "Camera mới lắp đã ghi nhận một kẻ có tai nhọn và đuôi sọc. Mít phát hiện điểm bất hợp lý trong lời khai.",
+    "seconds": 38.542,
+    "poster": "assets/tap-30.webp",
+    "vtt": "assets/tap-30-camera-chong-trom.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-30-camera-chong-trom.mp4",
+    "bytes": 26486241,
+    "sha256": "89e4728c96d3ee276287a2a43f66f790de4766e701f3e847357392408b4abeca"
+  },
+  {
+    "n": 31,
+    "title": "Chiếc ô đôi",
+    "description": "Dưới trời mưa, Mít nhất quyết dành nửa chiếc ô cho một chiếc túi bí ẩn.",
+    "seconds": 39.083,
+    "poster": "assets/tap-31.webp",
+    "vtt": "assets/tap-31-chiec-o-doi.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-31-chiec-o-doi.mp4",
+    "bytes": 32945789,
+    "sha256": "d387f7c9b0bf72565ba0a8f32709345c41e0dfa33146f9b1ab10d4c6077a23f7"
   }
 ]
