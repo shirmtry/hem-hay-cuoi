@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#17141e">
+  <meta name="description" content="Loạt phim hài hoạt hình Việt Nam. Ghé quán cô Mơ xem Mít bày trò, chọn tập và xem liền mạch.">
+  <meta property="og:title" content="Hẻm Hay Cười • Phim hài hoạt hình">
+  <meta property="og:description" content="Một mèo nhiều chiêu, một cô vịt tỉnh bơ. Mở tập phim đầu tiên tại quán cà phê Cô Mơ.">
+  <meta property="og:image" content="https://shirmtry.github.io/hem-hay-cuoi/assets/poster.webp">
+  <meta property="og:type" content="website">
+  <title>Hẻm Hay Cười</title>
+  <link rel="icon" href="assets/mit.webp">
+  <link rel="preload" href="fonts/round.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="player.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="sprite">
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4.6Q5 2 7.6 3.6L21 11Q23 12 21 13L7.6 20.4Q5 22 5 19.4Z"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m5 5 11 7L5 19zM19 5v14"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M10 13 21 2M13 2h8v8M9 5H6a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 5h1m4 0h12M4 12h1m4 0h12M4 19h1m4 0h12"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m8 16 8-8m-6 0 3-3a5 5 0 0 1 7 7l-3 3m-3 1-3 3a5 5 0 0 1-7-7l3-3"/></symbol>
+  </svg>
+  <header><div class="bar wrap">
+    <a class="brand" href="#tap-01"><img src="assets/mit.webp" alt="" width="54" height="54"><span>Hẻm <b>Hay Cười</b></span></a>
+    <div class="nav"><a class="jump" href="#danh-sach"><svg><use href="#i-list"/></svg>Chọn tập</a><a href="https://github.com/shirmtry/hem-hay-cuoi" target="_blank" rel="noopener">GitHub <svg><use href="#i-share"/></svg></a></div>
+  </div></header>
+  <main class="wrap">
+    <div class="cinema">
+      <section id="xem" aria-label="Xem phim">
+        <div class="screen" id="screen">
+          <video playsinline preload="none" id="film" poster="assets/poster.webp" aria-label="Xem Hẻm Hay Cười"></video>
+          <button type="button" class="play" id="start" aria-label="Phát phim"><span><svg><use href="#i-play"/></svg> Xem phim</span></button>
+          <div class="load" id="load" hidden><span></span>Đang tải phim…</div>
+          <div class="error" id="error" hidden><p id="errorText">Chưa mở được video.</p><button id="retry">Thử lại</button> <a id="backup">Mở file MP4</a></div>
+        </div>
+        <div class="tools">
+          <button id="previous" aria-label="Tập trước"><svg class="flip"><use href="#i-next"/></svg><span>Trước</span></button>
+          <button id="next" aria-label="Tập tiếp theo"><span>Tiếp</span><svg><use href="#i-next"/></svg></button>
+          <label class="switch"><input id="auto" type="checkbox" checked><i></i>Tự chuyển tập</label>
+        </div>
+        <div class="info">
+          <div class="meta"><span id="number">TẬP 01</span><em></em><span id="runtime"></span><em></em>Tiếng Việt</div>
+          <h1 id="title">Mật khẩu Wi-Fi</h1>
+          <p id="description">Mít chỉ muốn xin mật khẩu để đặt xe về nhà. Cô Mơ cứ mời uống thêm một ly.</p>
+          <div class="actions">
+            <button id="share"><svg><use href="#i-link"/></svg> Sao chép link</button>
+            <a id="direct" target="_blank" rel="noopener">MP4 gốc <svg><use href="#i-share"/></svg></a>
+            <a id="sub" download>Phụ đề .vtt</a>
+          </div>
+          <p class="toast" id="toast" aria-live="polite"></p>
+        </div>
+      </section>
+      <aside id="danh-sach" aria-label="Tất cả các tập">
+        <div class="head"><h2>Danh sách tập</h2><b id="total">…</b></div>
+        <label class="search"><svg><use href="#i-search"/></svg><input type="search" id="filter" placeholder="Tìm tên hoặc số tập" aria-label="Tìm tên hoặc số tập"></label>
+        <div id="list"></div>
+        <div id="empty" hidden>Không tìm thấy tập này.</div>
+      </aside>
+    </div>
+    <noscript>Hãy bật JavaScript để chọn tập hoặc <a href="https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/tree/main/videos">mở kho video</a>.</noscript>
+  </main>
+  <footer class="wrap"><div><img src="assets/mo.webp" width="51" height="51" alt=""><span>Mít &amp; cô Mơ</span></div><a href="https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/tree/main/videos" target="_blank" rel="noopener">Kho phim trên Hugging Face <svg><use href="#i-share"/></svg></a></footer>
+</body>
+</html>
