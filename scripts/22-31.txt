@@ -1,0 +1,110 @@
+## 22 / Quán không tiền mặt / cafe / card / QUÉT Ở ĐÂY / Đã nhận một nụ cười
+V joy point wide .45 Từ hôm nay quán chị không dùng tiền mặt nữa nha!
+M joy open close .54 Hay quá! Em đợi ngày này lâu lắm rồi.
+V calm prop insert .38 Em quét cái mã chị để cạnh ly giùm.
+M smug point close .47 Dạ, em làm rồi. Sạch bong luôn.
+V doubt open wide .56 Mà sao điện thoại chị chưa báo tiền về?
+M calm prop close .46 Điện thoại gì? Em dùng cây chổi kia kìa!
+V shock point wide .51 Em quét cái bảng mã của chị đi đâu?
+M flat open close .64 Vô thùng rác. Em còn lau bàn cho chị rồi đó.
+V stern two punch 1.06 Tốt lắm. Ra sau quét thêm hai phòng nữa!
+M sad prop wide 1.4 Cho em trả tiền mặt lại được không?
+## 23 / Máy lạnh chạy bộ / home / fan / 18 °C / Mát từ bên trong
+M panic open wide .45 Nóng quá! Máy lạnh em mua bật cả tiếng vẫn nóng.
+V doubt point close .44 Em đóng cửa phòng chưa?
+M calm prop insert .52 Đóng rồi. Em còn lấy khăn bịt khe cửa nữa!
+V shock open close .5 Sao em lại bỏ cái quạt vào tủ lạnh?
+M smug point wide .54 Trên mạng họ chỉ. Lấy hơi lạnh thổi ra ngoài.
+V stern prop close .45 Nhưng em đóng luôn cửa tủ thì hơi ra kiểu gì?
+M flat open wide .56 Mở ra thì tốn điện. Em có cách hết rồi!
+V worry point close .42 Cách gì?
+M grin prop punch 1.21 Em mở tủ mỗi lần em cần hắt hơi.
+V flat point wide 1.33 Cái quạt vẫn còn quay là nó thương em lắm đó.
+## 24 / Hộp thư góp ý / office / mail / GÓP Ý ẨN DANH / Có ghi họ tên
+V joy prop wide .46 Hòm thư góp ý ẩn danh! Ai muốn góp gì cứ bỏ vô.
+M worry point close .54 Chị hứa không biết ai viết nha?
+V smug open wide .47 Chị hứa. Đưa đây chị đọc thử.
+M calm prop insert .66 Đề nghị chủ quán tăng lương cho nhân viên đẹp trai nhất.
+V flat point close .59 Chị biết người viết rồi.
+M shock open close .53 Sao chị biết? Em viết bằng chân trái mà!
+V calm prop wide .48 Em đọc tiếp dòng cuối coi.
+M sad point close .57 Tái bút. Đừng tăng cho con vịt.
+V stern two punch 1.21 Cái quán này có mỗi chị với em thôi Mít ơi!
+M smug open wide 1.31 Thế càng dễ chọn người đẹp trai nhất chứ sao!
+## 25 / Bí kíp bán hàng / market / banana / HÀNG MẪU / Nếm thử lần thứ tám
+V stern point wide .45 Chị thuê em đứng bán chuối. Chuối đâu hết rồi?
+M joy prop close .49 Hết sạch! Ai đi qua cũng được em mời nếm thử.
+V calm open close .42 Bữa nay kiếm được nhiêu?
+M flat prop insert .56 Dạ, ba ngàn. Tiền bán cái túi.
+V shock two wide .57 Cả buồng mà em cho ăn thử hết hả?
+M smug point close .52 Em nghe lời chị, tuyệt đối không ép khách mua!
+V sad open wide .47 Vậy có ai quay lại không?
+M grin two close .57 Có một bác quay lại tám lần.
+V doubt prop wide .59 Bác đó tên gì?
+M flat point punch 1.56 Ba em. Ổng bảo chiều nay khỏi nấu cơm.
+## 26 / Đổi trả miễn phí / street / shoe / BẢO HÀNH 30 NGÀY / Anh thử chân kia đi
+M worry prop wide .43 Đôi giày này bị lỗi. Em muốn đổi.
+V doubt point close .56 Mới mua hôm qua, lỗi chỗ nào?
+M stern two insert .54 Cả hai chiếc đều dành cho chân trái!
+V shock open wide .52 Đâu, đưa chị xem cái hộp.
+M sad prop close .55 Em đi vòng vòng cả buổi, người cứ lệch một bên.
+V flat point close .54 Trên hộp em viết chữ gì đây?
+M calm open wide .52 Bên trái. Để em khỏi mang lộn.
+V doubt two close .48 Rồi cái hộp ghi bên phải đâu?
+M shock point punch 1.04 À! Vẫn còn ở nhà.
+V flat prop wide 1.39 Về đi. Mai nhớ dẫn cả chân phải theo nha!
+## 27 / Bánh sinh nhật / kitchen / cake / THỔI MỘT LẦN / Sinh nhật lần thứ ba
+M joy prop wide .47 Sinh nhật vui vẻ! Chị ước đi rồi thổi nến!
+V doubt point insert .56 Chị có nói hôm nay sinh nhật chị đâu?
+M calm open close .45 Dạ, em biết. Chị cứ ước đi.
+V smug point wide .55 Chị ước được nghỉ một ngày.
+M grin two close .39 Xong! Giờ mình cắt bánh nha?
+V stern open close .43 Khoan. Tuần này em mua đến ba cái bánh rồi đó!
+M worry prop wide .55 Tiệm nó ghi không có dịp đặc biệt thì không giảm giá.
+V flat point close .59 Em khai sinh nhật ai lần này?
+M joy open punch 1.13 Cái tủ lạnh! Vừa hết hạn bảo hành sáng nay!
+V shock two wide 1.37 Bảo sao nó chảy nước mắt từ trưa!
+## 28 / Bắt sóng ngoài khơi / beach / antenna / MỘT VẠCH / Thu được sóng biển
+V doubt point wide .44 Mít, giơ điện thoại cao vậy làm gì?
+M worry prop close .46 Em tìm sóng. Muốn gọi mẹ báo đến nơi rồi.
+V calm open wide .49 Leo lên tảng đá kia thử xem!
+M joy prop insert .62 Có rồi! Một vạch rồi chị ơi!
+V smug point close .48 Giữ nguyên tư thế. Gọi liền đi!
+M panic open close .51 Không được, sóng đang tới mạnh quá!
+V doubt two wide .44 Mạnh là tốt chứ sao?
+M shock point punch .98 Sóng này cao hai mét! Chạy đi chị!
+V flat prop close .65 Thế điện thoại sao rồi?
+M sad open wide 1.38 Dạ, giờ nó chuyển sang chế độ lặn rồi.
+## 29 / Thang máy nói thật / office / lift / QUÁ TẢI / Bớt một cái tôi
+M worry point wide .52 Sao thang máy cứ báo quá tải hoài vậy?
+V doubt two close .52 Trong này có hai đứa mình với cái túi của em thôi mà.
+M smug open close .49 Em nhẹ tênh. Chị bước ra trước thử đi.
+V flat prop insert .55 Chị ra rồi. Nó còn kêu to hơn kìa.
+M panic prop wide .42 Em bỏ túi ra rồi vẫn kêu!
+V stern point close .49 Em có mang theo cái gì nặng nữa không?
+M calm open wide .58 Em mang theo trách nhiệm của cả công ty.
+V flat point punch .95 Bớt nổ đi em!
+M shock two close .58 Ủa, hết kêu rồi nè!
+V grin open wide 1.42 Thấy chưa. Cái tôi em nặng hơn chị tưởng!
+## 30 / Camera chống trộm / night / camera / PHÁT HIỆN CHUYỂN ĐỘNG / Thủ phạm có râu
+V worry prop wide .44 Đêm nào tủ bánh cũng mất một cái. Chị lắp camera rồi!
+M panic point close .54 Chị lắp hồi nào vậy?
+V smug prop insert .46 Tối qua. Máy còn tự bám theo người di chuyển nữa!
+M worry open wide .48 Rồi chị thấy mặt người ăn chưa?
+V flat two close .51 Có hai cái tai nhọn, đuôi sọc, mặc áo xanh.
+M stern point close .58 Chị nhìn kỹ coi, trên áo có ngôi sao không?
+V doubt prop wide .53 Có. Mà sao em biết?
+M smug open punch 1.13 Vậy là đồ giả! Đêm qua em cởi áo rồi mà!
+V flat point close .56 Cảm ơn em. Chị chưa gắn thẻ nhớ.
+M sad two wide 1.35 Để mai em mua đền chị hai cái bánh.
+## 31 / Chiếc ô đôi / street / umbrella / DÙ CHO HAI NGƯỜI / Một người cầm, một người ướt
+M joy prop wide .48 Em mới mua cây dù cho hai người, chị đi chung không?
+V calm open close .42 Dịch sang bên kia chút. Vai chị ướt rồi.
+M worry point wide .47 Em dịch nữa là cái túi của em ướt mất!
+V doubt prop insert .47 Trong túi có gì mà em che kỹ vậy?
+M smug two close .54 Cây dù thứ hai. Đề phòng cây này hư.
+V stern open close .51 Mở nó ra cho chị đi!
+M flat point wide .55 Không được. Em còn định trả lại lấy tiền.
+V shock open close .54 Thế em mua dù đôi làm gì?
+M joy prop punch 1.21 Người ta đang bán theo cặp. Mua lẻ mắc hơn!
+V flat point wide 1.41 Mở ra. Chị mua lại. Tính luôn tiền giặt áo cho chị!

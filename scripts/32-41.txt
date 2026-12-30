@@ -1,0 +1,111 @@
+## 32 / Cốc nước có ga / cafe / soda / XỊT! / Nước lên tận trần
+M joy point wide .42 Chị chỉ em cách mở nước ngọt mà không bị bắn đi!
+V calm prop close .44 Gõ nhẹ lên nắp ba cái cho bọt khí tan.
+M smug two insert .52 Một, hai, ba. Được chưa chị?
+V doubt point wide .46 Khoan, em vừa chạy từ đâu tới vậy?
+M joy prop close .52 Em đạp xe tới. Đường đang làm, nó xóc dữ lắm!
+V panic open close .33 Mít! Đừng có mở!
+M shock prop action 1.13 Ôi! Nước của em!
+V flat point wide .51 Chị vừa sơn lại cái trần sáng nay đó.
+M worry two close .46 Dạ, chị có cái thang nào không?
+V stern open wide .54 Giờ mới tính lau hả?
+M grin prop punch 1.35 Dạ không. Em có mang ống hút theo.
+## 33 / Thám tử mèo / night / lens / HIỆN TRƯỜNG / Phá án tại chỗ
+M stern prop wide .45 Mất nguyên con cá chiên. Đừng ai đụng vào hiện trường!
+V flat open close .52 Từ chiều giờ ở đây có mỗi em.
+M calm point insert .52 Trên bàn có dấu chân mèo. Hung thủ có bốn chân!
+V doubt point wide .46 Em có mấy chân?
+M smug two close .46 Em đang đứng bằng hai chân mà chị.
+V calm prop close .53 Vậy cái vệt dầu kéo từ bàn tới kia là sao?
+M shock open action .79 Hung thủ đang ở rất gần em!
+V flat point wide .47 Còn cái đuôi cá đang thò trong túi em?
+M worry prop close .58 Vật chứng. Em đang giữ để điều tra thêm.
+V stern open punch 1.34 Tốt. Mở miệng ra cho chị hỏi cung cái đầu cá!
+## 34 / Giặt áo siêu sạch / home / shirt / CHẾ ĐỘ NƯỚC NÓNG / Cỡ nhỏ bất ngờ
+V shock prop wide .45 Mít, cái áo đồng phục mới của chị đâu rồi?
+M joy open close .49 Em giặt, sấy, gấp, xong hết rồi!
+V doubt point insert .59 Sao lại có áo búp bê ở đây?
+M worry prop close .46 Chị đừng vội đánh giá. Nó sạch hơn trước nhiều đó!
+V stern two wide .53 Em giặt nóng bao nhiêu độ?
+M sad open close .6 Máy ghi chín mươi. Em tưởng chín mươi phần trăm sạch.
+V panic point action .82 Trời đất ơi, giờ cái áo chỉ vừa cái cánh chị!
+M smug prop wide .46 Em có một cách cứu vãn tình hình.
+V flat open close .51 Giãn áo ra nổi không?
+M grin point punch 1.38 Chị giặt luôn cái quần. Mình tặng nguyên bộ cho gấu bông!
+## 35 / Quạt tích điện / market / fan / GIÓ CẤP 3 / Bán luôn tờ hướng dẫn
+M joy prop wide .41 Quạt cầm tay ba tốc độ. Chị thử đi!
+V doubt point close .48 Bấm số một, sao chị không thấy gió?
+M calm open close .49 Số một là gió nhẹ. Phải đứng gần thêm.
+V flat prop insert .49 Chị dí sát mỏ rồi đây. Số hai đâu?
+M smug two wide .52 Số hai chị cầm chắc vô. Rồi bắt đầu lắc cổ tay!
+V stern prop action .72 Ủa? Chị tự quạt luôn hả?
+M joy point close .47 Còn số ba nữa. Mát cực kỳ!
+V worry open wide .52 Số ba làm gì?
+M grin two punch 1.16 Vừa quạt vừa chạy. Ngược chiều gió!
+V flat prop wide 1.33 Khỏi. Để chị đuổi em chạy cho mát!
+## 36 / Ảnh gia đình / studio / frame / CẢ NHÀ NHÌN ĐÂY / Ai cũng có mặt
+V calm prop wide .39 Mít ơi, em chỉnh hình gia đình giùm chị tí nha.
+M smug point close .49 Xóa mụn, làm sáng da, kéo chân dài ra hả?
+V flat open wide .47 Không. Thêm chị vào ảnh. Hôm ấy chị cầm máy.
+M joy prop insert .68 Xong! Chị đứng giữa, cả nhà vây quanh nha.
+V doubt point close .5 Sao ai cũng quay lưng về phía chị?
+M worry open wide .58 Tại chị bảo muốn xuất hiện đúng chỗ hôm ấy chị đứng.
+V shock prop action .78 Em ghép chị vô cái gương sau lưng cả nhà hả?
+M smug two close .45 Dạ. Chị còn cầm máy y như thật!
+V stern open wide .51 Vậy sao mặt chị bị che hết rồi?
+M grin point punch 1.39 Em tôn trọng quyền riêng tư của người chụp ảnh.
+## 37 / Bẫy muỗi / night / swatter / 0 CON / Muỗi cũng có lịch
+M tired prop wide .51 Chị mua vợt điện chi mà cả đêm không bắt được con muỗi nào?
+V doubt point close .49 Em sạc đầy chưa?
+M smug prop insert .49 Đầy pin. Em còn kê gối ngay dưới cái vợt.
+V shock open wide .45 Em ngủ ở đâu?
+M calm point close .59 Ở ghế. Em lấy cái gối giả làm em, để dụ muỗi.
+V flat two close .48 Thế muỗi có tới không?
+M panic open action .91 Có! Nó bay thẳng ra ghế!
+V smug point wide .57 Tại cái gối không thở, còn em thở.
+M worry prop close .57 Tối mai chị qua giúp em một việc nha?
+V stern open punch 1.38 Không. Chị không nằm lên cái gối đó đâu!
+## 38 / Tiền thừa / cafe / coin / THỐI LẠI 1.000 Đ / Kẹo có giá
+V joy prop wide .49 Cà phê mười chín ngàn. Chị hết tiền lẻ, thối em viên kẹo nha!
+M smug point close .43 Dạ được. Cho em thêm một ly nữa.
+V calm open wide .48 Cũng mười chín ngàn, em trả luôn nha!
+M joy prop insert .65 Chị đếm đi. Em xếp thành từng hàng rồi.
+V shock two close .53 Mười chín viên kẹo? Em giỡn hả Mít?
+M flat point close .51 Mỗi viên một ngàn. Chính chị đặt tỷ giá mà.
+V stern prop action .84 Kẹo này chị bán chứ chị đâu có thu lại!
+M doubt open wide .58 Chị coi lại đi, em đưa hai mươi viên lận á.
+V worry point close .61 Rồi giờ chị thối em cái gì?
+M grin prop punch 1.44 Dạ, thối em một ngàn tiền mặt. Em hết kẹo rồi.
+## 39 / Săn mây tại nhà / home / pillow / BÌNH MINH / Săn được một đống bông
+M joy prop wide .46 Chị ơi, mai bốn giờ sáng em rủ chị đi săn mây!
+V doubt open close .51 Leo núi nào? Chị phải chuẩn bị giày.
+M smug point wide .44 Không cần. Chị mặc đồ ngủ là được.
+V flat prop insert .57 Sao em đem mấy cái gối lên sân thượng?
+M calm two close .51 Đề phòng mai trời không có mây.
+V stern point close .41 Mít, em bỏ cái kéo xuống!
+M panic open action .94 Trễ rồi chị ơi! Gió thổi bay hết rồi!
+V shock open wide .52 Đằng kia có người giơ tay vẫy kìa!
+M grin point close .62 Chắc người ta thấy mây đẹp quá!
+V flat prop punch 1.45 Chủ tiệm gối đó. Người ta vẫy em xuống đền tiền.
+## 40 / Con cá thông minh / park / fish / BIỂU DIỄN LÚC 6 GIỜ / Cá huấn luyện mèo
+M smug prop wide .51 Con cá này em huấn luyện cả tháng rồi đó!
+V joy point close .43 Nó làm được trò gì? Nhảy qua vòng à?
+M calm two insert .46 Sáu giờ sáng, nó bơi tới thành bể, há miệng ba lần.
+V doubt open wide .51 Rồi sao nữa?
+M joy prop action .68 Em chạy ra cho nó ăn. Nhìn kìa! Lại làm nữa rồi!
+V flat point close .57 Nếu em không cho thì sao?
+M worry open close .53 Nó há thêm lần nữa. Em không nỡ đâu chị.
+V smug two wide .45 Ngày nào em cũng dậy lúc sáu giờ để làm vậy à?
+M grin point close .59 Dạ. Đúng giờ lắm!
+V flat prop punch 1.35 Cho chị hỏi. Đứa nào mới là đứa được huấn luyện?
+## 41 / Canh bí mật / kitchen / pot / CÔNG THỨC GIA TRUYỀN / Bí vẫn còn nguyên
+V joy prop wide .45 Hôm nay chị dạy em món canh bí gia truyền.
+M calm point close .48 Bí quyết là gì, chị truyền luôn cho em đi!
+V smug open wide .47 Để nồi đó, chị đi mua chút hành.
+M joy prop insert .55 Em đọc được rồi. Nước sôi thì cho bí vào.
+V shock two close .62 Trời ơi! Sao lại có cái ổ khóa trên nắp nồi?
+M stern point close .57 Chị dặn công thức bí mật, không cho ai mở mà!
+V worry open action .87 Chìa khóa đâu? Canh sắp trào rồi!
+M flat prop wide .56 Em giấu chỗ an toàn nhất. Chị yên tâm.
+V panic point close .42 Chỗ nào?
+M sad open punch 1.38 Trong nồi. Trước khi khóa em còn bỏ vô cái túi nhỏ.

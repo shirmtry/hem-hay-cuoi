@@ -6,6 +6,118 @@
     "seconds": 77.792,
     "poster": "assets/poster.webp",
     "vtt": "assets/tap-01-mat-khau-wifi.vtt",
-    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-01-mat-khau-wifi.mp4"
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-01-mat-khau-wifi.mp4",
+    "bytes": 96514594,
+    "sha256": "5b03873cc2d4afa3a3b538ed9a58bab1a49d02899d16527eddb3f5db286dee57"
+  },
+  {
+    "n": 2,
+    "title": "Báo thức biết điều",
+    "description": "Mít khoe đã tìm được cách dậy đúng sáu giờ mỗi sáng. Bí quyết nằm ở chiếc chuông kêu sớm một phút.",
+    "seconds": 36.583,
+    "poster": "assets/tap-02.webp",
+    "vtt": "assets/tap-02-bao-thuc-biet-dieu.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-02-bao-thuc-biet-dieu.mp4",
+    "bytes": 25679283,
+    "sha256": "e06779c3c964d79816fa18f1ba8919f2967dff53414f93e601008f0cbe8cf245"
+  },
+  {
+    "n": 3,
+    "title": "Ly trà tàng hình",
+    "description": "Một ly trà đào, một yêu cầu bỏ đá và một câu hỏi khó về dung tích thật của chiếc ly.",
+    "seconds": 31.917,
+    "poster": "assets/tap-03.webp",
+    "vtt": "assets/tap-03-ly-tra-tang-hinh.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-03-ly-tra-tang-hinh.mp4",
+    "bytes": 26573968,
+    "sha256": "b466b28b4563b310b45c606bed8ce2b031ed6a5f8895ddf7276b218feaf86047"
+  },
+  {
+    "n": 4,
+    "title": "Giao hàng siêu tốc",
+    "description": "Ngày đầu giao hàng, Mít lập kỷ lục hai phút một đơn. Khách nhận hàng lại chấm đúng một sao.",
+    "seconds": 32.792,
+    "poster": "assets/tap-04.webp",
+    "vtt": "assets/tap-04-giao-hang-sieu-toc.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-04-giao-hang-sieu-toc.mp4",
+    "bytes": 23229254,
+    "sha256": "b6a6719ad8f251b2a5f98b6c3d0b948502bad3782834e97a27c17ceebfbbcd54"
+  },
+  {
+    "n": 5,
+    "title": "Cân điện tử",
+    "description": "Sau một tuần chạy bộ, Mít tự tin bước lên cân. Chiếc cân có ý kiến khác.",
+    "seconds": 34.625,
+    "poster": "assets/tap-05.webp",
+    "vtt": "assets/tap-05-can-dien-tu.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-05-can-dien-tu.mp4",
+    "bytes": 23624630,
+    "sha256": "25637f5b8ede0a854715975fe3d1b451dc8a4050602272f67b2c6411e4363058"
+  },
+  {
+    "n": 6,
+    "title": "Máy in có tâm",
+    "description": "Máy in tầng hai chỉ chịu in đúng một lá đơn. Cô Mơ nhìn xuống chỗ ký tên thì hiểu chuyện.",
+    "seconds": 34.667,
+    "poster": "assets/tap-06.webp",
+    "vtt": "assets/tap-06-may-in-co-tam.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-06-may-in-co-tam.mp4",
+    "bytes": 25369446,
+    "sha256": "649742e3b16778535fcb38b7a08cc5d0cc376512521c6b59ee889f373cda2508"
+  },
+  {
+    "n": 7,
+    "title": "Trứng ốp la",
+    "description": "Mít mời cô Mơ một bữa sáng năm sao. Có lý do khiến cậu chỉ cho cô xem một mặt của quả trứng.",
+    "seconds": 31.208,
+    "poster": "assets/tap-07.webp",
+    "vtt": "assets/tap-07-trung-op-la.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-07-trung-op-la.mp4",
+    "bytes": 22776662,
+    "sha256": "7d17f5f8b69b36e4cf4a25e8c21782febb1bfb8f7d465c52bb5ce871f1290d9f"
+  },
+  {
+    "n": 8,
+    "title": "Tờ vé đi biển",
+    "description": "Hai cô cháu ra biển với đúng một tấm vé. Mít đã tính sẵn đường về, trừ một chi tiết nhỏ.",
+    "seconds": 32.458,
+    "poster": "assets/tap-08.webp",
+    "vtt": "assets/tap-08-to-ve-di-bien.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-08-to-ve-di-bien.mp4",
+    "bytes": 23962532,
+    "sha256": "7253065f0a10c77b2c8d303e622299a28457d9dc78c4c9eed001f56bd477304d"
+  },
+  {
+    "n": 9,
+    "title": "Chụp hình thẻ",
+    "description": "Cô Mơ phải chụp cho Mít một tấm hình thẻ nghiêm túc. Máy ảnh lại cứ đợi cậu cười.",
+    "seconds": 37.625,
+    "poster": "assets/tap-09.webp",
+    "vtt": "assets/tap-09-chup-hinh-the.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-09-chup-hinh-the.mp4",
+    "bytes": 24446528,
+    "sha256": "911c709590c2e71f2fac67aadab7a0a70270a22b8ef7c740b05b0d7acfd653c4"
+  },
+  {
+    "n": 10,
+    "title": "Sổ nợ thông minh",
+    "description": "Mít xung phong số hóa sổ nợ của quán. Việc đầu tiên cô Mơ làm là tìm tên cậu.",
+    "seconds": 30.75,
+    "poster": "assets/tap-10.webp",
+    "vtt": "assets/tap-10-so-no-thong-minh.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-10-so-no-thong-minh.mp4",
+    "bytes": 25192834,
+    "sha256": "d0942b1c5070ca800b4bc0e1992223d8c0b7141b9cd468755cdc1771c645ba92"
+  },
+  {
+    "n": 11,
+    "title": "Cây biết nghe",
+    "description": "Mít kể chuyện đời mình cho chậu cây nghe mỗi ngày. Thế mà cây cứ nghiêng về phía hàng xóm.",
+    "seconds": 34.667,
+    "poster": "assets/tap-11.webp",
+    "vtt": "assets/tap-11-cay-biet-nghe.vtt",
+    "video": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-11-cay-biet-nghe.mp4",
+    "bytes": 23527811,
+    "sha256": "d9ffbaa8b64f498052dea07cde202665baa6b74b06b410d63ce452bb19a949c2"
   }
 ]

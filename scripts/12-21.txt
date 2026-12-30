@@ -1,0 +1,110 @@
+## 12 / Robot bỏ việc / home / robot / ĐANG SẠC / Xin nghỉ vô thời hạn
+V doubt point wide .51 Con rô bốt hút bụi chị cho em đâu rồi?
+M sad prop close .41 Nó trốn dưới gầm giường ba ngày nay rồi chị.
+V worry open wide .44 Em coi có hết pin không?
+M stern point close .43 Em cắm sạc tận ổ của nó luôn.
+V doubt prop insert .65 Sao trên lưng dán miếng giấy này?
+M flat open close .45 Nó đòi chia lại khu vực làm việc.
+V calm point wide .50 Nhà em có mỗi một phòng, chia kiểu gì?
+M worry prop punch 1.12 Nó hút bụi. Còn lông mèo em tự nhặt.
+V flat open wide .54 Mỗi thế thôi à?
+M panic two close 1.38 Nó còn đề nghị em chuyển ra ngoài ở!
+## 13 / Tin nhắn thoại / office / phone / 08:42 / Nghe ở tốc độ gấp đôi
+M stern prop wide .43 Chị Mơ, em nhờ chị tóm tắt cái tin nhắn thoại này.
+V shock point insert .53 Tám phút bốn mươi hai giây? Ai gửi dài dữ vậy?
+M sad open close .45 Mẹ em. Em sợ có việc gấp.
+V calm prop wide .43 Tua lên gấp đôi thử coi.
+M worry point close .63 Toàn tiếng xe chạy. Rồi có tiếng chặt thịt.
+V doubt open wide .47 Cuối đoạn mẹ nói gì?
+M flat prop close .78 Mở cửa cho mẹ. Tay mẹ đang xách đồ.
+V shock open close .43 Mẹ về từ lúc nào vậy?
+M panic point punch 1.2 Tám phút bốn mươi hai giây trước!
+V stern prop wide 1.31 Để máy xuống! Chị nghe tiếng chặt cửa rồi đó!
+## 14 / Biển cấm đỗ / street / sign / CẤM ĐỖ XE / Mời anh đi vòng nữa
+V doubt point wide .46 Mít, sao cứ dắt xe lòng vòng trước quán chị vậy?
+M calm prop close .45 Ở đây cấm đỗ. Em tôn trọng luật.
+V flat open close .5 Thế vô uống cà phê kiểu gì?
+M joy point wide .49 Chị bưng ra, mỗi vòng em uống một ngụm.
+V worry prop insert .54 Còn cái bánh mì chị gói cho em?
+M smug open close .58 Chị đứng khúc cua, chìa ra cho em cắn!
+V stern point wide .59 Thôi được rồi. Quay lại đây xem cái biển!
+M shock open close .5 Còn dòng nhỏ bên dưới nữa hả?
+V flat prop punch 1.25 Cấm đỗ xe tải. Em đang dắt xe đạp.
+M grin two wide 1.2 Vậy em chạy thêm vòng nữa cho hết ổ bánh nha!
+## 15 / Mua một tặng một / market / melon / MUA 1 TẶNG 1 / Quà tặng có sẵn
+M joy prop wide .45 Dưa hấu mua một tặng một đúng không cô Mơ?
+V smug point close .4 Đúng rồi. Em lựa trái nào ngon nhất đi.
+M calm two wide .49 Em lấy trái này. Trái tặng đâu chị?
+V joy prop insert .58 Đây, chị bổ đôi rồi. Hai miếng bằng nhau luôn!
+M stern open close .39 Vậy là chơi chữ chứ khuyến mãi gì?
+V smug point wide .52 Không chịu thì em trả lại, chị hoàn tiền.
+M grin prop close .54 Thôi. Tiền của chị đây!
+V shock open close .58 Sao em xé tờ giấy làm hai vậy?
+M flat two punch 1.3 Em trả một nửa. Nửa kia chị tự tặng chị nha!
+V sad open wide 1.26 Hết khuyến mãi. Mời em về!
+## 16 / Nồi cơm biết dỗi / kitchen / rice / GIỮ ẤM / Cơm chín trong mơ
+V calm point wide .42 Cắm cơm từ trưa rồi, tối nay ăn được chưa em?
+M smug prop close .44 Nồi này xịn. Em bấm có một cái thôi!
+V worry prop insert .64 Mít ơi! Sao gạo còn sống, nước lạnh ngắt vậy?
+M shock open wide .39 Chị coi kỹ coi. Đèn vàng sáng cả buổi mà!
+V flat point close .58 Đó là nút giữ ấm. Em phải bật nút nấu.
+M doubt two close .56 Ơ, giữ ấm mà nước lạnh là sao?
+V stern open wide .49 Em cắm dây vào đâu?
+M calm point punch 1.10 Vào cái ổ nối dài. Em cắm gọn ghẽ lắm!
+V shock prop close .7 Sao đầu kia ổ nối dài… cắm vào chính nó?
+M grin open wide 1.31 Thì em đang thử nấu cơm tuần hoàn.
+## 17 / Bản đồ tự tin / beach / map / BẠN Ở ĐÂY / Vẫn ở đây
+M smug prop wide .43 Chị cứ tin em. Bản đồ này không cần mạng!
+V worry open close .52 Mà sao nãy giờ cứ đi vòng quanh cái nhà vệ sinh?
+M doubt point insert .46 Đây, cái chấm đỏ ghi bạn ở đây. Đúng mà.
+V flat prop close .55 Em cho chị xem mặt sau tờ bản đồ coi.
+M calm open wide .43 Trắng tinh. Họ in có một mặt à.
+V shock point close .54 Cái này em lấy ở đâu ra?
+M joy prop close .62 Em chụp lại bảng hướng dẫn ngay bãi giữ xe.
+V stern point wide .53 Vậy sao đi bộ cả tiếng chấm đỏ vẫn đứng yên?
+M sad open punch 1.11 Em tưởng nó đang chờ mình quay lại đón.
+V flat two wide 1.3 Giờ tới lượt cái xe chờ mình đó!
+## 18 / Quỹ đen / home / pig / KHÔNG CÓ TIỀN LẺ / Tiết kiệm có kế hoạch
+M joy prop wide .45 Hôm nay em đập heo đất mua cho mẹ cái máy giặt!
+V calm open close .46 Em dành dụm bao lâu rồi?
+M smug two wide .39 Hai năm. Ngày nào em cũng bỏ vào một tờ.
+V doubt prop insert .55 Sao lắc lên nghe nhẹ hều, không có đồng xu nào vậy?
+M calm point close .57 Em chỉ bỏ tiền giấy thôi.
+V shock open wide .59 Trời ơi. Sao toàn giấy ghi nợ?
+M worry prop close .47 Thỉnh thoảng em mượn tạm. Em ghi rất đầy đủ!
+V flat point close .63 Cộng lại đủ mua máy giặt rồi đó.
+M joy open punch .94 Vậy chiều nay đi mua nha chị!
+V stern point wide 1.38 Ừ. Để chị dắt con heo đi đòi nợ em trước.
+## 19 / Hợp đồng tập gym / park / weight / 90 NGÀY / Gói tập gia đình
+V joy open wide .46 Đóng tiền tập ba tháng, em giảm được nhiêu rồi?
+M smug prop close .48 Sáu ký. Mà em còn chưa đụng tới quả tạ nào.
+V shock point close .53 Vậy em tập máy chạy bộ hả?
+M flat open wide .44 Không. Em đi ngang thôi.
+V doubt prop insert .50 Vé này còn nguyên chín mươi buổi mà!
+M calm point close .46 Dạ, phòng tập ở trên tầng tám.
+V joy open wide .57 À, ngày nào em cũng leo thang bộ!
+M sad two close .62 Không. Tiền tập họ trừ một lần ba tháng.
+V doubt point wide .54 Rồi liên quan gì tới giảm cân?
+M flat prop punch 1.55 Em hết tiền ăn sáng từ bữa đó tới giờ.
+## 20 / Khách bàn số ba / cafe / bell / BÀN 03 / Lưu ý có mèo
+V stern point wide .38 Mít! Khách bàn số ba bấm chuông hoài, ra coi đi!
+M worry open close .40 Dạ em mới ra. Không thấy ai hết.
+V doubt prop insert .51 Rõ ràng chuông đang kêu mà. Ra lần nữa coi!
+M panic point wide .47 Chị đứng im! Chị nghe không?
+V shock open close .54 Ủa, chị đi tới đâu nó kêu tới đó.
+M calm prop close .49 Chị nhớ lúc lau bàn, chị cất cái chuông ở đâu không?
+V sad open wide .62 Trong túi tạp dề. Trời đất ơi!
+M smug point close .56 Dạ, vậy chị dùng gì ạ?
+V flat two punch 1.08 Cho chị xin hai phút yên tĩnh.
+M joy prop wide 1.34 Dạ, có gì chị cứ bấm chuông gọi em nha!
+## 21 / Mặt trăng bị mất / night / moon / ĐÊM 30 / Đền một mặt trăng
+M panic point wide .45 Chị Mơ ơi! Mất mặt trăng rồi!
+V flat open close .55 Tối nay trời nhiều mây, khuya nó ra thôi.
+M worry prop insert .59 Không, em biết ai lấy. Có dấu răng luôn!
+V shock point close .5 Dấu răng trên mặt trăng hả?
+M sad open wide .52 Dạ. Hôm qua còn nửa cái, hôm nay mất luôn.
+V doubt prop close .69 Mít, em đang nhìn ra cửa sổ hay nhìn vô cái đĩa?
+M flat point wide .55 Cái đĩa. Chị để bánh trung thu ở đó.
+V smug open close .57 À. Trăng đó chị ăn rồi.
+M stern two punch 1.15 Em yêu cầu chị đền hai cái trăng khác!
+V grin prop wide 1.36 Ra sân đi. Chị chiên cho hai cái trứng ốp la!

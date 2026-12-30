@@ -28,10 +28,10 @@ def normalize(x):
     return x/max(1e-6,np.max(abs(x)))
 
 
-def voice_data():
-    t = INTRO
+def voice_data(script=LINES, intro=INTRO, outro=OUTRO):
+    t = intro
     lines, takes = {}, []
-    for line in LINES:
+    for line in script:
         x, rate = sf.read(take_path(line))
         if x.ndim > 1:
             x = x.mean(1)
@@ -58,7 +58,7 @@ def voice_data():
         lines[line.key]={'start':round(t,4),'end':round(stop,4),'lips':lips,'actor':line.actor,'words':line.words}
         print('{:10s} {:6.2f} → {:6.2f}   {}'.format(line.key,t,stop,line.words))
         t=stop+line.gap
-    return lines, takes, ceil((t+OUTRO)*FPS)
+    return lines, takes, ceil((t+outro)*FPS)
 
 
 class Mix:
