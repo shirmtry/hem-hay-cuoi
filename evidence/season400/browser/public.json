@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "at": "2027-01-01T23:02:43+07:00",
+  "catalog_sha256": "13cddadc318226bf94dbc64df43721f793be35d0b721d51a2a6ade14dedc741b",
+  "scenarios": [
+    {
+      "status": "PASS",
+      "kind": "public",
+      "width": 1366,
+      "tested": [
+        {
+          "n": 21,
+          "seconds": 38.541667,
+          "decoded_frames": 9,
+          "source": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-21-mat-trang-bi-mat.mp4"
+        },
+        {
+          "n": 201,
+          "seconds": 20.666667,
+          "decoded_frames": 8,
+          "source": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-201-oc-vit-du-mot-con.mp4"
+        },
+        {
+          "n": 400,
+          "seconds": 27.666667,
+          "decoded_frames": 10,
+          "source": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-400-cau-ket-cuu-me-banh.mp4"
+        }
+      ],
+      "errors": [],
+      "search": true,
+      "retired_hidden": true,
+      "retired_url_redirect": true,
+      "seek": true,
+      "auto_next": true,
+      "resume": true,
+      "last_boundary": true
+    },
+    {
+      "status": "PASS",
+      "kind": "public",
+      "width": 390,
+      "tested": [
+        {
+          "n": 21,
+          "seconds": 38.541667,
+          "decoded_frames": 8,
+          "source": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-21-mat-trang-bi-mat.mp4"
+        },
+        {
+          "n": 201,
+          "seconds": 20.666667,
+          "decoded_frames": 8,
+          "source": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-201-oc-vit-du-mot-con.mp4"
+        },
+        {
+          "n": 400,
+          "seconds": 27.666667,
+          "decoded_frames": 8,
+          "source": "https://huggingface.co/datasets/SHIRMTRY/hem-hay-cuoi/resolve/main/videos/tap-400-cau-ket-cuu-me-banh.mp4"
+        }
+      ],
+      "errors": [],
+      "search": true,
+      "retired_hidden": true,
+      "retired_url_redirect": true,
+      "seek": true,
+      "auto_next": true,
+      "resume": true,
+      "last_boundary": true
+    }
+  ]
+}
