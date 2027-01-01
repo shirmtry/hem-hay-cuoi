@@ -5,3 +5,74 @@
 @media(max-width:620px){.wrap{width:100%}.bar{height:62px;padding:0 14px}.brand{font-size:25px;gap:6px}.brand img{width:39px;height:39px}.nav{gap:0;font-size:13px}.nav a:last-child{display:none}.cinema{padding:0 0 24px}.screen{border-radius:0}.play{padding-bottom:3.3%}.play span{font-size:16px;padding:.27em .91em;border-width:2px;box-shadow:0 2px #281d30}.tools{padding:11px 0;gap:16px;font-size:13px}.tools,.info{margin:0 16px}.info{padding-top:15px}.info p{font-size:15px}.meta{font-size:13px}.actions{gap:6px;margin-top:16px}.actions a,.actions button{padding:8px 11px;font-size:12px}.actions svg{width:14px;height:14px}aside{border-radius:15px;margin:0 10px;padding:17px 11px 12px}#list{display:block;max-height:68vh}.item{gap:14px}.item strong{font-size:19px}.thumbnail{flex-basis:38%}.search input{font-size:16px}footer.wrap{padding:15px;width:96%;font-size:12px}footer span{display:none}footer img{width:39px;height:39px}.load,.error{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media(max-width:620px){.play{justify-content:flex-start;padding-left:3.7%;padding-bottom:4%}.play span{font-size:15px}}
+
+/* Both formats keep the complete frame, including the burned-in Vietnamese captions. */
+.screen.portrait {
+  aspect-ratio: auto;
+  height: clamp(440px, 65vh, 820px);
+  background: #0d1523;
+}
+.screen.portrait::before {
+  content: "";
+  position: absolute;
+  inset: -36px;
+  background: var(--cover) center / cover no-repeat;
+  filter: blur(32px) brightness(.36);
+  opacity: .78;
+}
+.portrait .play { background: linear-gradient(transparent 74%, #08091e65) }
+.short .thumbnail {
+  aspect-ratio: 4 / 3;
+  background: radial-gradient(ellipse at top, #3b4358, #151522);
+}
+.short .thumbnail img { object-fit: contain }
+.item-text { min-width: 0; overflow-wrap: anywhere }
+.item.finished .episode, #series { color: var(--aqua) }
+#series { margin: 0 0 8px; font-size: 14px; font-weight: 600 }
+#watched { color: var(--dim); font-weight: 500 }
+.collections { display: flex; gap: 6px; margin: 0 3px 12px }
+.collections button {
+  flex: 1;
+  border-radius: 20px;
+  min-height: 36px;
+  font-size: 13px;
+  font-weight: 650;
+  white-space: nowrap;
+  color: #d7d1e2;
+  background: #312d3d;
+}
+.collections button[aria-pressed="true"] { background: var(--gold); color: #281d30 }
+.matches { color: var(--dim); font-size: 13px; margin: 0 6px 10px }
+#empty button { display: block; margin: 8px auto; color: var(--gold) }
+.tools button, .switch { min-height: 42px }
+.head b { white-space: nowrap }
+.thumbnail small { pointer-events: none }
+#list { overscroll-behavior: contain }
+@media (max-width: 1000px) {
+  .screen.portrait { height: min(68svh, 154vw) }
+  .collections button { min-height: 42px }
+  .switch, .tools button { min-height: 44px }
+  .collections { max-width: 480px }
+  .short .thumbnail { aspect-ratio: 16/10 }
+  .nav #watched { display: none }
+}
+@media (max-width: 620px) {
+  .nav .jump { display: flex; min-height: 44px }
+  .tools { padding-block: 6px }
+  .portrait .play { padding: 0 0 5%; justify-content: center }
+  .item .episode { font-size: 11px; letter-spacing: .01em }
+  .actions button, .actions a { min-height: 44px }
+  .thumbnail small { right: 2px; bottom: 2px }
+  #series { font-size: 13px }
+}
+@media (max-width: 365px) {
+  .brand { font-size: 21px }
+  .bar { padding: 0 10px }
+  .nav .jump { font-size: 12px; gap: 4px }
+  h2 { font-size: 23px }
+  .tools { gap: 10px; margin: 0 10px }
+  .tools button { gap: 2px }
+  .switch { gap: 5px }
+  .item { gap: 10px; padding: 8px 5px }
+  .item strong { font-size: 17px }
+}

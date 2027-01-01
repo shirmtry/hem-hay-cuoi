@@ -1,0 +1,225 @@
+## 251 / Vé bảo tàng còn góc / street / ticket / GIỮ VÉ ĐỂ QUA CỔNG / Kỷ niệm bị xé sớm
+M joy prop wide 0.34 Em giữ phần vé đẹp nhất.
+V doubt point close 0.37 Phần có mã vào cửa đâu?
+M smug open insert 0.42 Em cắt riêng cất rồi.
+V flat prop close 0.48 Em cất ở đâu vậy?
+M shock two action 0.65 Ở nhà cho khỏi rơi.
+V stern point close 0.40 Mình đang đứng ngoài cổng.
+M grin open punch 0.96 Vậy kỷ niệm đã tới trước.
+V flat prop wide 1.12 Còn em phải đợi người mang vé tới.
+## 252 / Tượng cổ chưa cười / street / statue / HIỆN VẬT XIN GIỮ KHOẢNG CÁCH / Chờ một ngàn năm
+V joy prop wide 0.34 Em chờ ai trước tượng?
+M doubt point close 0.37 Chờ bác ấy đổi nét mặt.
+V smug open insert 0.42 Đây là tượng cổ mà.
+M flat prop close 0.48 Em đã chụp vẻ nghiêm rồi.
+V shock two action 0.65 Tượng đứng thế ngàn năm.
+M stern point close 0.40 Vậy bác ấy rất chuyên nghiệp.
+V grin open punch 0.96 Mình sang phòng kế nhé?
+M flat prop wide 1.12 Khoan, em chụp thêm độ kiên nhẫn.
+## 253 / Chú thích nhỏ hơn tranh / street / frame / ĐỌC TỪ KHOẢNG CÁCH NÀY / Kính nhìn sai mục tiêu
+M joy prop wide 0.34 Em thấy nét vẽ tinh xảo.
+V doubt point close 0.37 Em đang soi khung gỗ.
+M smug open insert 0.42 Họa sĩ vẽ vân đẹp ghê.
+V flat prop close 0.48 Đó là vân cây thật.
+M shock two action 0.65 Vậy tác giả là cái cây?
+V stern point close 0.40 Chú thích nằm bên phải kìa.
+M grin open punch 0.96 Tranh có nhiều tác giả quá.
+V flat prop wide 1.12 Đọc tên trước khi viết bài cảm nhận.
+## 254 / Hướng dẫn nghe đảo chiều / street / phone / BẤM ĐÚNG SỐ HIỆN VẬT / Cái bình kể chuyện giày
+V joy prop wide 0.34 Em nghe được gì rồi?
+M doubt point close 0.37 Bình này dùng để đi bộ.
+V smug open insert 0.42 Em bấm số mấy thế?
+M flat prop close 0.48 Em nhìn số lộn chiều.
+V shock two action 0.65 Đó là mã đôi giày cổ.
+M stern point close 0.40 Thảo nào bình không có quai.
+V grin open punch 0.96 Quai liên quan gì đôi giày?
+M flat prop wide 1.12 Dạ, em đang cố tin bài giảng.
+## 255 / Phòng vọng tiếng thì thầm / street / sign / THỬ MỘT TIẾNG NHỎ / Tiếng xin lỗi có bạn
+M doubt prop wide 0.34 Em lỡ nói hơi lớn.
+V joy point close 0.37 Phòng này có tiếng vọng.
+M worry open insert 0.42 Em xin lỗi một lần thôi.
+V calm prop close 0.48 Tường đang nhắc lại giúp em.
+M shock two action 0.65 Sao nghe nhiều lỗi thế?
+V smug point close 0.40 Vì em nói thêm nữa đó.
+M joy open punch 0.96 Vậy em im một chút.
+V grin prop wide 1.12 Cuối cùng tường cũng được nghỉ cùng em.
+## 256 / Tranh chấm nhiều kiên nhẫn / home / pen / CHẤM TỪNG CHẤM MỘT / Chữ ký chiếm nửa tranh
+V joy prop wide 0.34 Tranh em vẽ gì vậy?
+M doubt point close 0.37 Một khu rừng chấm nhỏ.
+V smug open insert 0.42 Chị thấy toàn chữ Mít.
+M flat prop close 0.48 Em ký trước để giữ bản quyền.
+V shock two action 0.65 Cây cối nằm ở đâu?
+M stern point close 0.40 Em còn góc bé bên này.
+V grin open punch 0.96 Góc ấy đủ một cây thôi.
+M flat prop wide 1.12 Dạ, rừng em đang ở giai đoạn ươm.
+## 257 / Bảng màu thiếu màu trắng / home / frame / CHỪA LẠI PHẦN SÁNG / Tuyết chưa cần tô
+M joy prop wide 0.34 Em vẽ mùa đông đây.
+V doubt point close 0.37 Tuyết của em màu gì?
+M smug open insert 0.42 Em đang tìm màu trắng.
+V flat prop close 0.48 Giấy ban đầu trắng mà.
+M shock two action 0.65 Nhưng em tô nền hết rồi.
+V stern point close 0.40 Vậy chừa giấy cũng là vẽ.
+M grin open punch 0.96 Em chăm chỉ hơi quá tay.
+V flat prop wide 1.12 Lần sau cho khoảng trống được góp sức.
+## 258 / Gốm nặn bằng hai ý / home / pot / NẮN CÙNG MỘT HƯỚNG / Cái bình muốn thành đĩa
+V joy prop wide 0.34 Sao em ép đất thấp thế?
+M doubt point close 0.37 Em làm chiếc đĩa tròn.
+V smug open insert 0.42 Chị đang dựng cái bình.
+M flat prop close 0.48 Thảo nào nó cứ cao lên.
+V shock two action 0.65 Mình thống nhất trước nhé.
+M stern point close 0.40 Vậy làm bát được không?
+V grin open punch 0.96 Ở giữa hai ý đấy à?
+M flat prop wide 1.12 Dạ, món gốm biết thương lượng.
+## 259 / Triển lãm bóng bàn tay / night / lamp / ĐẶT TAY SAU NGUỒN SÁNG / Con thỏ mất đôi tai
+M joy prop wide 0.34 Thỏ của em sắp khổng lồ.
+V doubt point close 0.37 Em đứng chắn bóng đèn rồi.
+M smug open insert 0.42 Sao tường đen hết vậy?
+V flat prop close 0.48 Vì đèn không rọi qua người.
+M shock two action 0.65 Thỏ đang trốn trong tối.
+V stern point close 0.40 Dời sang cạnh đèn nhé.
+M grin open punch 0.96 Ồ, tai nó về rồi!
+V flat prop wide 1.12 Giờ thỏ có chỗ, chị cũng nhìn thấy.
+## 260 / Ống ngắm toàn ban ngày / park / lens / NGẮM XA TRÁNH MẶT TRỜI / Ngôi sao ở tấm bảng
+V doubt prop wide 0.34 Em ngắm gì trên phố?
+M joy point close 0.37 Em tìm được ngôi sao đỏ.
+V worry open insert 0.42 Nó ở biển tiệm bánh.
+M calm prop close 0.48 Vậy sao ở rất gần.
+V shock two action 0.65 Ban tối mình ngắm trời nhé.
+M smug point close 0.40 Có phải mang thang không?
+V joy open punch 0.96 Không, đứng đất vẫn thấy.
+M grin prop wide 1.12 Dạ, em để thang cho tiệm lấy bảng.
+## 261 / Bản đồ sao gấp nhỏ / night / map / MỞ HẾT RỒI ĐỌC / Vũ trụ thiếu ba góc
+M joy prop wide 0.34 Bản đồ này thiếu sao.
+V doubt point close 0.37 Em mở hết ra chưa?
+M smug open insert 0.42 Em mở chỗ vừa lòng bàn tay.
+V flat prop close 0.48 Ba phần còn gấp bên trong.
+M shock two action 0.65 Vũ trụ còn rộng vậy à?
+V stern point close 0.40 Ít nhất rộng bằng tờ giấy.
+M grin open punch 0.96 Để em dọn bàn trước.
+V flat prop wide 1.12 Đúng, khám phá cần thêm chỗ mở bản đồ.
+## 262 / Đồng hồ mặt trời trong túi / park / clock / CẦN NẮNG MỚI XEM / Giờ ngủ của chiếc bóng
+V joy prop wide 0.34 Mấy giờ rồi hả em?
+M doubt point close 0.37 Để em xem đồng hồ nắng.
+V smug open insert 0.42 Sao em giấu trong túi?
+M flat prop close 0.48 Sợ nắng phai chữ chị.
+V shock two action 0.65 Không có nắng lấy đâu bóng?
+M stern point close 0.40 Vậy nó đang ngủ ca.
+V grin open punch 0.96 Đặt xuống sân mới xem được.
+M flat prop wide 1.12 Dạ, giữ quá kỹ lại hết xem giờ.
+## 263 / Kính vạn hoa chia lượt / park / lens / XOAY NHẸ ĐỂ ĐỔI HÌNH / Khán giả xoay theo kính
+M joy prop wide 0.34 Hình này đứng yên hoài.
+V doubt point close 0.37 Em xoay ống kính thử.
+M smug open insert 0.42 Em xoay cả người rồi.
+V flat prop close 0.48 Giữ thân, chỉ xoay đầu ống.
+M shock two action 0.65 Ồ, hoa vừa nở thêm!
+V stern point close 0.40 Đâu cần quay cả công viên.
+M grin open punch 0.96 Em chóng mặt hơi oan.
+V flat prop wide 1.12 Nghỉ một chút rồi cho chị mượn lượt.
+## 264 / Bóng dài hơn chủ / park / statue / CHIỀU XUỐNG BÓNG DÀI / Chiều cao chưa đổi
+V joy prop wide 0.34 Em đứng lên ghế à?
+M doubt point close 0.37 Không, em cao ba mét rồi.
+V smug open insert 0.42 Em đo bằng cái bóng?
+M flat prop close 0.48 Dạ, dài qua cả gốc cây.
+V shock two action 0.65 Chị đo từ chân tới đầu.
+M stern point close 0.40 Cách ấy hơi truyền thống.
+V grin open punch 0.96 Bóng chị còn dài hơn kìa.
+M flat prop wide 1.12 Dạ, em xin đứng lại trong số đo cũ.
+## 265 / Lăng kính làm cầu vồng / park / lens / ĐỔI GÓC ĐÓN ÁNH SÁNG / Bảy màu không nằm trong túi
+M doubt prop wide 0.34 Em mang cầu vồng về nhé.
+V joy point close 0.37 Em bọc kính kín làm gì?
+M worry open insert 0.42 Sợ bảy màu bay mất.
+V calm prop close 0.48 Ánh sáng cần đi xuyên qua.
+M shock two action 0.65 Vậy mở túi là có màu?
+V smug point close 0.40 Đúng góc nắng mới xuất hiện.
+M joy open punch 0.96 Khó đóng gói ghê chị.
+V grin prop wide 1.12 Có những thứ mình ngắm ngay tại chỗ.
+## 266 / Nam châm chọn bạn / home / box / THỬ TỪNG CHẤT LIỆU / Đồng xu không nghe gọi
+V joy prop wide 0.34 Em thử nam châm sao rồi?
+M doubt point close 0.37 Nó chỉ thích vài món.
+V smug open insert 0.42 Không phải kim loại nào cũng hút.
+M flat prop close 0.48 Vậy nó có gu riêng.
+V shock two action 0.65 Miếng sắt kia thử xem.
+M stern point close 0.40 Ồ, bạn này dính ngay.
+V grin open punch 0.96 Ghi kết quả vào sổ nhé.
+M flat prop wide 1.12 Dạ, em bỏ dòng nam châm hư đi.
+## 267 / Mầm đậu sau tấm rèm / home / plant / ĐỂ CÂY ĐÓN ÁNH SÁNG / Hạt mầm tìm khe cửa
+M joy prop wide 0.34 Cây cúi chào em kìa.
+V doubt point close 0.37 Nó nghiêng về khe cửa.
+M smug open insert 0.42 Em che để cây bất ngờ.
+V flat prop close 0.48 Nhưng nó cần ánh sáng.
+M shock two action 0.65 Vậy bất ngờ làm cây mệt.
+V stern point close 0.40 Mở rèm cho cây trước nhé.
+M grin open punch 0.96 Ôi, cây chào nắng luôn.
+V flat prop wide 1.12 Lời chào đó giúp cây lớn mỗi ngày.
+## 268 / Giọt nước đua trên lá / park / bottle / NGHIÊNG LÁ MỚI LĂN / Trọng tài làm đổi đường
+V joy prop wide 0.34 Sao giọt của em thắng?
+M doubt point close 0.37 Em cổ vũ nhiệt tình.
+V smug open insert 0.42 Tay em đang nghiêng lá.
+M flat prop close 0.48 Em hỗ trợ tinh thần thôi.
+V shock two action 0.65 Giọt nước có nghe đâu.
+M stern point close 0.40 Nhưng nó hiểu hướng tay.
+V grin open punch 0.96 Đặt lá cố định nhé.
+M flat prop wide 1.12 Dạ, trọng tài phải giữ cả bàn tay.
+## 269 / Cân thăng bằng hai túi / home / scale / SO SÁNH CÙNG MỘT LÚC / Chiếc cân chờ vật thứ hai
+M joy prop wide 0.34 Cân này không bao giờ thẳng.
+V doubt point close 0.37 Em đặt gì bên còn lại?
+M smug open insert 0.42 Em đợi cân xong bên này.
+V flat prop close 0.48 Cân đòn cần so hai bên.
+M shock two action 0.65 Vậy nó thích làm việc đôi.
+V stern point close 0.40 Đặt cả hai túi lên nhé.
+M grin open punch 0.96 Ồ, kim đứng giữa rồi.
+V flat prop wide 1.12 Đôi lúc phải nhìn cả hai phía.
+## 270 / Ống nói chuyện bịt đầu / home / phone / MỞ LỐI CHO TIẾNG NÓI / Giữ bí mật quá chắc
+V doubt prop wide 0.34 Chị chẳng nghe em nói.
+M joy point close 0.37 Em bịt ống giữ bí mật.
+V worry open insert 0.42 Tiếng cũng bị chặn luôn.
+M calm prop close 0.48 Bảo mật này chắc quá.
+V shock two action 0.65 Mở hai đầu cho tiếng qua.
+M smug point close 0.40 Vậy em nói nhỏ thôi.
+V joy open punch 0.96 Chị nghe rồi, nói gì vậy?
+M grin prop wide 1.12 Em quên nội dung vì lo giữ kín.
+## 271 / Thuyền giấy có hành lý / park / mail / THẢ NHẸ TRÊN MẶT NƯỚC / Chuyến tàu chở sỏi
+M joy prop wide 0.34 Thuyền em không đi xa.
+V doubt point close 0.37 Vì em đặt sỏi lên à?
+M smug open insert 0.42 Dạ, làm neo rất chắc.
+V flat prop close 0.48 Nó đang ngấm nước rồi.
+M shock two action 0.65 Neo giữ luôn dưới đáy mất.
+V stern point close 0.40 Nhấc sỏi ra trước đã.
+M grin open punch 0.96 Ồ, thuyền chịu đi rồi.
+V flat prop wide 1.12 Giữ mọi thứ đôi khi làm chìm chuyến đi.
+## 272 / Bong bóng đo bằng thước / park / balloon / NGẮM TỪ XA THÔI / Số đo vừa chạm đã mất
+V joy prop wide 0.34 Em chọc bóng làm gì?
+M doubt point close 0.37 Em đo xem tròn bao nhiêu.
+V smug open insert 0.42 Thước vừa chạm là vỡ.
+M flat prop close 0.48 Chắc nó ngại công bố.
+V shock two action 0.65 Mình chụp hình rồi so nhé.
+M stern point close 0.40 Vậy đo bằng mắt trước.
+V grin open punch 0.96 Ít nhất giữ được quả bóng.
+M flat prop wide 1.12 Dạ, thước em hơi thiếu dịu dàng.
+## 273 / La bàn nằm cạnh loa / park / map / ĐẶT XA VẬT GÂY NHIỄU / Hướng bắc trong túi nhạc
+M joy prop wide 0.34 Hướng bắc chạy theo em.
+V doubt point close 0.37 Em để la bàn cạnh gì?
+M smug open insert 0.42 Cạnh loa nhỏ trong túi.
+V flat prop close 0.48 Mang loa ra xa thử nhé.
+M shock two action 0.65 Kim xoay về chỗ cũ rồi.
+V stern point close 0.40 Đừng kết luận khi chưa thử.
+M grin open punch 0.96 Dạ, bắc vẫn đứng nguyên.
+V flat prop wide 1.12 Chỉ có túi em làm mọi thứ rối.
+## 274 / Nhật ký mây không chép / park / book / GHI ĐIỀU MÌNH QUAN SÁT / Đám mây sửa bài
+V joy prop wide 0.34 Em vẽ con gì thế?
+M doubt point close 0.37 Đám mây hình con cá.
+V smug open insert 0.42 Giờ nó giống chiếc dép.
+M flat prop close 0.48 Gió sửa bản mẫu rồi.
+V shock two action 0.65 Em ghi cả giờ quan sát.
+M stern point close 0.40 Để mây khỏi chối hả chị?
+V grin open punch 0.96 Để nhớ lúc mình đã thấy.
+M flat prop wide 1.12 Dạ, tranh em giữ được một phút trời.
+## 275 / Bảo tàng những lần thử / cafe / frame / THỬ RỒI NHỚ ĐIỀU HỌC / Tấm nhãn cuối cùng
+M doubt prop wide 0.34 Em mở triển lãm thử nghiệm.
+V joy point close 0.37 Sao trưng cả thuyền méo?
+M worry open insert 0.42 Nó dạy em đừng chở sỏi.
+V calm prop close 0.48 Còn tờ giấy tô kín này?
+M shock two action 0.65 Dạy em chừa chỗ cho tuyết.
+V smug point close 0.40 Nhãn cuối em định ghi gì?
+M joy open punch 0.96 Cảm ơn chị đã thử cùng.
+V grin prop wide 1.12 Vậy chị đứng cạnh, khỏi cần đóng khung.

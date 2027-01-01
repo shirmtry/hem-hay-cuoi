@@ -1,0 +1,225 @@
+## 226 / Phiếu số lấy giùm / street / ticket / MỖI NGƯỜI MỘT SỐ / Xếp hàng cho khoảng trống
+M joy prop wide 0.34 Em lấy giúp cả hẻm rồi!
+V doubt point close 0.37 Có bao nhiêu người tới?
+M smug open insert 0.42 Chưa ai quyết định cả.
+V flat prop close 0.48 Vậy em cầm hai chục số?
+M shock two action 0.65 Chuẩn bị trước cho chu đáo.
+V stern point close 0.40 Người đứng sau chờ ai?
+M grin open punch 0.96 Dạ, chờ hàng xóm suy nghĩ.
+V flat prop wide 1.12 Trả số thừa, cho người đang có mặt.
+## 227 / Tủ sách đổi vai / street / book / ĐỔI SÁCH ĐỪNG ĐỔI BÌA / Cuốn cũ mặc áo mới
+V joy prop wide 0.34 Em góp sách gì vậy?
+M doubt point close 0.37 Hai cuốn hoàn toàn mới.
+V smug open insert 0.42 Ruột vẫn là truyện cũ.
+M flat prop close 0.48 Em đổi bìa cho nhau.
+V shock two action 0.65 Đọc lên có khác không?
+M stern point close 0.40 Có, bất ngờ ngay trang đầu.
+V grin open punch 0.96 Vì tiêu đề sai hết à?
+M flat prop wide 1.12 Dạ, em trả bìa về đúng nhà.
+## 228 / Hòm thư mất đồ / street / mail / NHẶT ĐƯỢC XIN GỬI / Mảnh giấy tự tìm chủ
+M joy prop wide 0.34 Em đã báo mất khăn.
+V doubt point close 0.37 Sao chẳng ai thấy tin?
+M smug open insert 0.42 Em bỏ vào hòm thất lạc.
+V flat prop close 0.48 Đó là chỗ gửi đồ nhặt được.
+M shock two action 0.65 Thông báo cũng cần người nhận.
+V stern point close 0.40 Vậy giờ phải tìm thông báo.
+M grin open punch 0.96 Để em viết thông báo nữa.
+V flat prop wide 1.12 Dán lên bảng, cho chữ được ra ngoài.
+## 229 / Buổi họp giơ hai tay / street / card / MỘT NGƯỜI MỘT PHIẾU / Ý kiến có hai cánh tay
+V joy prop wide 0.34 Ai chọn trồng hoa giấy?
+M doubt point close 0.37 Em chọn bằng cả hai tay.
+V smug open insert 0.42 Chị tính em một phiếu.
+M flat prop close 0.48 Nhưng em đồng ý gấp đôi.
+V shock two action 0.65 Đếm người, đâu đếm cánh tay.
+M stern point close 0.40 Vậy em vẫy đuôi thêm nhé?
+V grin open punch 0.96 Vẫn là một cậu Mít.
+M flat prop wide 1.12 Dạ, ý kiến em đông mà người ít.
+## 230 / Bảng thông báo di động / street / sign / ĐỌC TẠI ĐÂY / Thông tin đi dạo
+M doubt prop wide 0.34 Em giúp tin lan nhanh.
+V joy point close 0.37 Sao em đeo bảng thế?
+M worry open insert 0.42 Em mang đi khắp hẻm.
+V calm prop close 0.48 Chị đứng chờ đọc nãy giờ.
+M shock two action 0.65 Chị vừa đi vừa đọc.
+V smug point close 0.40 Còn cô bác mắt kém?
+M joy open punch 0.96 Em quay vòng chậm lại.
+V grin prop wide 1.12 Treo bảng xuống, để người đọc đứng yên.
+## 231 / Quyên góp đúng đôi / street / shoe / ĐỦ ĐÔI MỚI MANG / Hai chiếc khác hành trình
+V joy prop wide 0.34 Giày em góp sạch quá.
+M doubt point close 0.37 Em chọn hai chiếc đẹp nhất.
+V smug open insert 0.42 Một chiếc ba tám, một bốn hai.
+M flat prop close 0.48 Để người nhận chọn cỡ.
+V shock two action 0.65 Nhưng họ cần cả một đôi.
+M stern point close 0.40 Vậy mình tìm thêm hai chiếc?
+V grin open punch 0.96 Đúng, ghép theo từng cỡ nhé.
+M flat prop wide 1.12 Hóa ra tốt bụng cũng phải vừa chân.
+## 232 / Lối đi cho xe đẩy / street / chair / GIỮ LỐI THÔNG THOÁNG / Người canh chiếm lối
+M joy prop wide 0.34 Em giữ lối đi rồi.
+V doubt point close 0.37 Sao xe đẩy phải dừng?
+M smug open insert 0.42 Em đặt ghế để canh.
+V flat prop close 0.48 Ghế nằm giữa đường kìa.
+M shock two action 0.65 Không ai dám để đồ nữa.
+V stern point close 0.40 Kể cả xe cũng chẳng qua.
+M grin open punch 0.96 Vậy em canh hơi kín.
+V flat prop wide 1.12 Mang ghế sang bên, lối cần được mở.
+## 233 / Đổi chai nhận hạt / street / bottle / CHAI RỖNG HẠT MẦM / Đồ đổi vẫn còn đầy
+V joy prop wide 0.34 Chai đổi phải sạch rỗng.
+M doubt point close 0.37 Em mang bình mới tinh.
+V smug open insert 0.42 Nhưng còn đầy nước mà.
+M flat prop close 0.48 Em uống ngay cho chị.
+V shock two action 0.65 Từ từ, đừng cố uống hết.
+M stern point close 0.40 Vậy để em mang về.
+V grin open punch 0.96 Rồi lúc nào quay lại?
+M flat prop wide 1.12 Khi em khát tự nhiên, không khát vì hạt.
+## 234 / Người hướng dẫn lạc đoàn / street / map / ĐỢI ĐỦ MỚI ĐI / Mũi tên thiếu người theo
+M joy prop wide 0.34 Tour em đi đúng giờ.
+V doubt point close 0.37 Khách của em đâu hết?
+M smug open insert 0.42 Em đi nhanh để tiết kiệm.
+V flat prop close 0.48 Khách còn đang buộc giày.
+M shock two action 0.65 Vậy em tới đích trước.
+V stern point close 0.40 Hướng dẫn ai ở đích vậy?
+M grin open punch 0.96 Dạ, em hướng dẫn chính em.
+V flat prop wide 1.12 Quay lại, tour vui khi mọi người cùng tới.
+## 235 / Khay trả ly có tên / cafe / tea / LY BẨN ĐỂ ĐÂY / Chủ ly xếp nhầm chỗ
+V doubt prop wide 0.34 Sao ly mới vào khay bẩn?
+M joy point close 0.37 Em đã đặt chỗ rồi.
+V worry open insert 0.42 Khay này để ly dùng xong.
+M calm prop close 0.48 Có tên em trên đó mà.
+V shock two action 0.65 Tên ca trực rửa ly đó.
+M smug point close 0.40 Ơ, em tưởng bàn riêng.
+V joy open punch 0.96 Bàn riêng có bồn nước à?
+M grin prop wide 1.12 Dạ, phục vụ riêng cho chính em luôn.
+## 236 / Giờ yên tĩnh rất to / street / sign / XIN NÓI KHẼ / Lời nhắc vang cả hẻm
+M joy prop wide 0.34 Em nhắc mọi người ngủ.
+V doubt point close 0.37 Sao em gọi to vậy?
+M smug open insert 0.42 Để ai cũng nghe rõ.
+V flat prop close 0.48 Người ngủ rồi cũng dậy.
+M shock two action 0.65 Vậy họ biết giờ ngủ.
+V stern point close 0.40 Nhưng giờ họ lại thức.
+M grin open punch 0.96 Em nên nhắc bằng biển?
+V flat prop wide 1.12 Ừ, tấm biển không cần lấy hơi.
+## 237 / Ghế đá kể công / park / book / VIỆC CHUNG CỦA HẺM / Một trang chưa đủ tên
+V joy prop wide 0.34 Ghế đã lau xong chưa?
+M doubt point close 0.37 Em đang ghi người đóng góp.
+V smug open insert 0.42 Sổ dài cả ba trang rồi.
+M flat prop close 0.48 Có cả người cổ vũ từ xa.
+V shock two action 0.65 Còn mặt ghế vẫn bụi.
+M stern point close 0.40 Em chừa phần thực hành.
+V grin open punch 0.96 Vậy chị ghi em mục nào?
+M flat prop wide 1.12 Mục vừa nói xong và bắt đầu lau.
+## 238 / Phiếu góp ý quá kín / street / mail / GÓP Ý ĐỂ CÙNG SỬA / Bí mật không tới người đọc
+M joy prop wide 0.34 Em góp ý rất kín đáo.
+V doubt point close 0.37 Cho chị mở phong bì nhé.
+M smug open insert 0.42 Không được, bí mật mà.
+V flat prop close 0.48 Không đọc thì sửa gì đây?
+M shock two action 0.65 Chị cảm nhận qua phong bì.
+V stern point close 0.40 Chị cảm nhận toàn băng keo.
+M grin open punch 0.96 Đó là ý kiến chắc chắn.
+V flat prop wide 1.12 Vậy em gỡ sự chắc chắn ra giúp chị.
+## 239 / Danh sách không bỏ sót / street / book / KIỂM TRA TỪNG NHÀ / Tên người ghi hai lần
+V joy prop wide 0.34 Sao hẻm tăng một người?
+M doubt point close 0.37 Em thêm Mít ở quán.
+V smug open insert 0.42 Nhà em cũng ghi Mít.
+M flat prop close 0.48 Hai nơi em đều có mặt.
+V shock two action 0.65 Có mặt cùng lúc được à?
+M stern point close 0.40 Chắc phải chạy thật nhanh.
+V grin open punch 0.96 Gạch bớt một tên nhé.
+M flat prop wide 1.12 Dạ, một mình em đủ bận rồi.
+## 240 / Chậu hoa nhận ca / street / plant / TƯỚI THEO LƯỢT / Cây không đọc bảng
+M doubt prop wide 0.34 Cây có lịch chăm riêng.
+V joy point close 0.37 Hôm nay ai tưới vậy?
+M worry open insert 0.42 Em chờ nó báo nhận ca.
+V calm prop close 0.48 Cây làm gì biết nói.
+M shock two action 0.65 Nó có thể nghiêng lá.
+V smug point close 0.40 Lá rũ vì đang khát đó.
+M joy open punch 0.96 Ồ, tín hiệu tới rồi.
+V grin prop wide 1.12 Mang nước ngay, đừng bắt cây điểm danh.
+## 241 / Lễ cắt băng bằng nơ / street / scissors / MỞ LỐI MỪNG NGÀY MỚI / Sợi nơ chọn tháo nút
+V joy prop wide 0.34 Sao em tìm kéo mãi?
+M doubt point close 0.37 Em sắp cắt băng khánh thành.
+V smug open insert 0.42 Sợi này buộc nơ mà.
+M flat prop close 0.48 Nhưng phải trang trọng chứ.
+V shock two action 0.65 Chị tháo nút được rồi.
+M stern point close 0.40 Vậy kéo mất vai chính.
+V grin open punch 0.96 Để kéo dành cắt giấy.
+M flat prop wide 1.12 Dạ, khai trương tiết kiệm một sợi băng.
+## 242 / Đường kẻ thẳng một nửa / street / pen / ĐI ĐÚNG PHẦN ĐƯỜNG / Vạch dừng trước vũng nước
+M joy prop wide 0.34 Em kẻ lối đi thẳng.
+V doubt point close 0.37 Sao giữa đường uốn lượn?
+M smug open insert 0.42 Em né vũng nước đó.
+V flat prop close 0.48 Vạch dẫn người vào bụi cây.
+M shock two action 0.65 Em chỉ lo giày khô.
+V stern point close 0.40 Còn ai đẩy xe qua?
+M grin open punch 0.96 Dạ, họ phải giỏi đánh lái.
+V flat prop wide 1.12 Mình lau vũng nước rồi kẻ lại nhé.
+## 243 / Cốc nước cho bưu tá / cafe / tea / MỜI UỐNG LÚC NGHỈ / Địa chỉ trên chiếc cốc
+V joy prop wide 0.34 Cốc này mời ai vậy?
+M doubt point close 0.37 Anh giao thư, em ghi rõ.
+V smug open insert 0.42 Sao có số nhà bên dưới?
+M flat prop close 0.48 Em quen ghi địa chỉ rồi.
+V shock two action 0.65 Lát anh ấy mang đi mất.
+M stern point close 0.40 Thì giao đúng người nhận.
+V grin open punch 0.96 Đây là nước mời tại quán.
+M flat prop wide 1.12 À, em bỏ phí vận chuyển khỏi lời mời.
+## 244 / Mái hiên chia nắng / street / umbrella / CHE CHUNG MỘT KHOẢNG / Bóng mát đi theo chủ
+M joy prop wide 0.34 Em mở chỗ trú nắng.
+V doubt point close 0.37 Sao khách cứ chạy theo?
+M smug open insert 0.42 Em chọn chỗ mát hơn.
+V flat prop close 0.48 Ô cũng đi theo em kìa.
+M shock two action 0.65 Chị cứ theo bóng ô.
+V stern point close 0.40 Cả nhóm đang đi vòng tròn.
+M grin open punch 0.96 Vậy mình đang dạo mát.
+V flat prop wide 1.12 Đứng lại chút, bác phía sau cần nghỉ.
+## 245 / Sổ trực đổi ngày / street / calendar / ĐỔI CA PHẢI BÁO / Cả hai cùng nghỉ
+V doubt prop wide 0.34 Sáng nay ai mở cổng?
+M joy point close 0.37 Em đổi ca với anh Tư.
+V worry open insert 0.42 Anh Tư đã biết chưa?
+M calm prop close 0.48 Em dời tên anh trên lịch.
+V shock two action 0.65 Lịch nhà anh vẫn cũ.
+M smug point close 0.40 Vậy hai lịch bất đồng.
+V joy open punch 0.96 Em gọi anh ấy đi.
+M grin prop wide 1.12 Dạ, đổi giấy nhanh hơn đổi thông tin.
+## 246 / Bưu thiếp gửi sát vách / street / mail / GỬI LỜI CHÀO GẦN NHÀ / Con tem đi một bước
+M joy prop wide 0.34 Chị sắp nhận bưu thiếp.
+V doubt point close 0.37 Em gửi từ nơi nào?
+M smug open insert 0.42 Ngay bàn bên kia chị.
+V flat prop close 0.48 Sao chưa đưa cho chị?
+M shock two action 0.65 Em tìm chỗ mua tem.
+V stern point close 0.40 Chị đứng trước mặt đây.
+M grin open punch 0.96 Nhưng phải có hành trình.
+V flat prop wide 1.12 Đưa qua bàn, cũng là tới tay người nhận.
+## 247 / Cờ đánh dấu hàng người / street / sign / CUỐI HÀNG Ở ĐÂY / Cột mốc đứng nguyên
+V joy prop wide 0.34 Em đang đứng cuối à?
+M doubt point close 0.37 Dạ, em cầm biển đây.
+V smug open insert 0.42 Sau em còn năm người.
+M flat prop close 0.48 Biển ghi ở đây mà chị.
+V shock two action 0.65 Người mới phải đứng sau chứ.
+M stern point close 0.40 Vậy cuối hàng tự đi xa.
+V grin open punch 0.96 Em chuyển biển xuống nhé.
+M flat prop wide 1.12 Dạ, cái cuối không đứng yên chờ em.
+## 248 / Hàng đứng tính cả mũ / street / camera / XẾP THEO CHIỀU CAO / Chiếc mũ đổi vị trí
+M joy prop wide 0.34 Em cao nhất, đứng sau nhé!
+V doubt point close 0.37 Em tháo chiếc mũ ra xem.
+M smug open insert 0.42 Ơ, em thấp nhất rồi.
+V flat prop close 0.48 Chiều cao đâu tính cái mũ.
+M shock two action 0.65 Vậy em mất vị trí đẹp.
+V stern point close 0.40 Hàng trước mới thấy rõ em.
+M grin open punch 0.96 Thế em đội mũ cầm tay.
+V flat prop wide 1.12 Ừ, chiếc mũ không cần chen vào ảnh.
+## 249 / Bánh chia theo nhà / street / cake / CHIA PHẦN THEO NGƯỜI / Một cửa nhiều miệng ăn
+V joy prop wide 0.34 Sao nhà bác Tư ít bánh?
+M doubt point close 0.37 Mỗi cửa một miếng bằng nhau.
+V smug open insert 0.42 Nhà bác ấy có sáu người.
+M flat prop close 0.48 Nhà em chỉ có mình em.
+V shock two action 0.65 Vậy có công bằng chưa?
+M stern point close 0.40 Dạ, cái cửa ăn bằng nhau.
+V grin open punch 0.96 Mình đếm lại người nhé.
+M flat prop wide 1.12 Em sẽ hỏi trong nhà trước khi cắt.
+## 250 / Một hẻm nhiều cách giúp / street / book / AI CŨNG CÓ PHẦN / Ô trống dành cho nghỉ
+M doubt prop wide 0.34 Em nhận hết việc tuần này.
+V joy point close 0.37 Sổ kín tên em rồi.
+M worry open insert 0.42 Em muốn giúp thật nhiều.
+V calm prop close 0.48 Còn mọi người giúp vào đâu?
+M shock two action 0.65 Em quên để dòng trống.
+V smug point close 0.40 Và quên giờ nghỉ nữa.
+M joy open punch 0.96 Vậy chị ghi tên cùng em.
+V grin prop wide 1.12 Mỗi người một chút, hẻm vui được lâu.

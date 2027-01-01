@@ -1,0 +1,225 @@
+## 102 / Túi đi chợ rỗng / market / bag / NHỚ MANG DANH SÁCH / Quên đúng thứ cần nhớ
+M joy prop wide 0.38 Em chuẩn bị túi vải, đi chợ không dùng túi nhựa!
+V doubt point close 0.40 Tốt. Danh sách cần mua đâu?
+M smug open close 0.40 Em nhớ hết trong đầu.
+V flat prop insert 0.52 Vậy mình mua gì đầu tiên?
+M shock two action 0.68 Chị cho em một gợi ý.
+V stern point close 0.42 Hôm nay mình nấu canh.
+M grin open punch 1.02 À, mua cái túi đựng rau!
+V flat prop wide 1.18 Có túi rồi. Còn rau thì đầu em chưa nhớ.
+## 103 / Mặc cả với cân / market / scale / ĐỦ KÝ ĐỪNG BỚT / Bớt giá bớt luôn hàng
+M joy prop wide 0.38 Em mua được một ký mà chỉ trả nửa tiền!
+V doubt point close 0.40 Giỏi vậy. Đưa chị xem túi.
+M smug open close 0.40 Có hơi nhẹ nhưng giá rất đẹp.
+V flat prop insert 0.52 Người bán cân cho em bao nhiêu?
+M shock two action 0.68 Nửa ký. Bác nói thế mới công bằng.
+V stern point close 0.42 Vậy có giảm giá gì đâu.
+M grin open punch 1.02 Có chứ. Giảm một nửa số em cần mang.
+V flat prop wide 1.18 Còn bữa tối giảm một nửa phần em nhé.
+## 104 / Rau sạch từng lá / market / plant / LÁ NÀO CŨNG TƯƠI / Tươi từ trong chậu
+M joy prop wide 0.38 Rau em mua tươi tới tận tháng sau!
+V doubt point close 0.40 Sao em bê nguyên chậu cây về?
+M smug open close 0.40 Còn rễ, khỏi lo héo.
+V flat prop insert 0.52 Đây là chậu hoa của người bán mà.
+M shock two action 0.68 Em đã xin loại xanh nhất rồi.
+V stern point close 0.42 Em định nấu canh hoa hả?
+M grin open punch 1.02 Vậy để em trồng rau bên cạnh.
+V flat prop wide 1.18 Tốt. Bữa tối tháng sau chị chờ em.
+## 105 / Giỏ hàng tự đầy / market / phone / CHƯA BẤM THANH TOÁN / Mua bằng ngón tay
+M joy prop wide 0.38 Em sắp có cả bộ đồ bếp mới tinh!
+V doubt point close 0.40 Em mua bằng tiền nào?
+M smug open close 0.40 Em thêm hết vào giỏ rồi, chưa cần trả.
+V flat prop insert 0.52 Vậy hàng vẫn còn ở cửa hàng.
+M shock two action 0.68 Nhưng xe đẩy của em đầy rồi.
+V stern point close 0.42 Ứng dụng tặng gì cho đơn này?
+M grin open punch 1.02 Một cái muỗng miễn phí.
+V flat prop wide 1.18 Em để lại nguyên căn bếp để săn cái muỗng à?
+## 106 / Quầy dùng thử / market / bread / MỖI NGƯỜI MỘT MIẾNG / Bữa trưa vòng quanh chợ
+V joy prop wide 0.38 Sao em cứ đi qua quầy bánh bốn lần?
+M doubt point close 0.40 Em nghiên cứu chất lượng theo thời gian.
+V smug open close 0.40 Lần đầu bánh thế nào?
+M flat prop insert 0.52 Ngon. Lần hai cũng ngon.
+V shock two action 0.68 Lần ba em đổi mũ làm gì?
+M stern point close 0.42 Đổi góc nhìn cho khách quan.
+V grin open punch 1.02 Người bán đang nhìn em kìa.
+M flat prop wide 1.18 Chị đứng che em chút, em còn kết luận cuối.
+## 107 / Hạt dưa giữ chỗ / market / melon / NHỚ HỎI GIÁ TRƯỚC / Trả tiền phần ngọt
+M joy prop wide 0.38 Em chỉ mua dưa nếu phần giữa thật ngọt!
+V doubt point close 0.40 Thế sao em xin bổ năm quả rồi?
+M smug open close 0.40 Mỗi quả có độ ngọt khác nhau.
+V flat prop insert 0.52 Người bán bảo em mua hết năm quả.
+M shock two action 0.68 Em chỉ ăn phần kiểm định thôi.
+V stern point close 0.42 Ai mua phần còn lại bây giờ?
+M grin open punch 1.02 Chị mua vỏ để trồng cây được không?
+V flat prop wide 1.18 Chị mua cái muỗng, em ăn cho hết năm quả.
+## 108 / Phiếu giảm tiền / market / ticket / MUA THÊM ĐỂ TIẾT KIỆM / Tiết kiệm bằng cách về
+M joy prop wide 0.38 Chỉ thiếu một trăm ngàn là em được giảm mười ngàn!
+V doubt point close 0.40 Em định mua thêm gì?
+M smug open close 0.40 Gì cũng được, miễn đủ số.
+V flat prop insert 0.52 Đồ em đang cần mua hết bao nhiêu?
+M shock two action 0.68 Hai mươi ngàn.
+V stern point close 0.42 Vậy em bỏ thêm một trăm để bớt mười?
+M grin open punch 1.02 Em chưa nghĩ tới hướng đó.
+V flat prop wide 1.18 Đi về thôi. Chị giúp em tiết kiệm cả trăm.
+## 109 / Bảng giá nói nhỏ / market / sign / GIÁ TỪ MỘT NGÀN / Chữ nhỏ có tiếng lớn
+M joy prop wide 0.38 Chị ơi, cái quạt này chỉ có một ngàn!
+V doubt point close 0.40 Em đọc chữ nhỏ phía dưới chưa?
+M smug open close 0.40 Em thấy số to là đủ rồi.
+V flat prop insert 0.52 Một ngàn là tiền cho cái túi đựng quạt.
+M shock two action 0.68 Vậy quạt giá bao nhiêu?
+V stern point close 0.42 Ba trăm ngàn, chưa có túi.
+M grin open punch 1.02 Em mua cái túi thôi được không?
+V flat prop wide 1.18 Được. Cầm về quạt tay cũng có gió.
+## 110 / Cá tươi biết nằm / market / fish / CÁ NGHỈ TRƯA / Người mua cũng ngái ngủ
+M joy prop wide 0.38 Bác bán nói con cá này đang nghỉ trưa.
+V doubt point close 0.40 Em đứng canh nó làm gì?
+M smug open close 0.40 Đợi nó dậy để kiểm tra độ tươi.
+V flat prop insert 0.52 Em đợi bao lâu rồi?
+M shock two action 0.68 Từ lúc em bắt đầu thấy đói.
+V stern point close 0.42 Con này là cá đồ chơi mà!
+M grin open punch 1.02 Thảo nào bác bảo bảo hành một năm.
+V flat prop wide 1.18 Mua về đi. Nó ăn ít hơn em nhiều.
+## 111 / Chạy bộ đếm bước / park / phone / ĐỦ MƯỜI NGÀN BƯỚC / Tay khỏe chân nghỉ
+M joy prop wide 0.38 Em đủ mười ngàn bước rồi, chân vẫn khỏe!
+V doubt point close 0.40 Sao trán không có giọt mồ hôi nào?
+M smug open close 0.40 Em chọn phương pháp ít hao nước.
+V flat prop insert 0.52 Điện thoại em đang buộc vào quạt à?
+M shock two action 0.68 Dạ. Mỗi vòng tính được hai bước.
+V stern point close 0.42 Vậy người khỏe lên là cái quạt.
+M grin open punch 1.02 Nhưng tay em mỏi vì cầm nó.
+V flat prop wide 1.18 Tốt. Mai tập chân bằng cách đi mua quạt mới.
+## 112 / Ghế công viên riêng / park / sign / CHỖ NÀY CÓ NGƯỜI / Người giữ chỗ đi bộ
+M joy prop wide 0.38 Em giữ được ghế đẹp nhất công viên!
+V doubt point close 0.40 Sao không ngồi mà đứng cạnh?
+M smug open close 0.40 Em phải giải thích với mọi người là có chủ.
+V flat prop insert 0.52 Chị ngồi đợi em nhé?
+M shock two action 0.68 Khoan, tấm biển đang chiếm chỗ.
+V stern point close 0.42 Em nhấc tấm biển lên đi.
+M grin open punch 1.02 Nhấc lên thì ai biết em giữ ghế?
+V flat prop wide 1.18 Chị biết. Còn em đứng là cả công viên biết.
+## 113 / Diều thấp có lý / park / kite / AN TOÀN SÁT MẶT ĐẤT / Gió phải cúi xuống
+M joy prop wide 0.38 Lần này diều không thể bay mất nữa!
+V doubt point close 0.40 Sao dây có đúng một gang tay?
+M smug open close 0.40 Dài hơn dễ gặp sự cố.
+V flat prop insert 0.52 Diều đang kéo lê dưới đất kìa.
+M shock two action 0.68 Chắc gió hôm nay thổi cao quá.
+V stern point close 0.42 Em nới thêm dây xem.
+M grin open punch 1.02 Hay mình kê ghế cho em cao hơn?
+V flat prop wide 1.18 Diều cần thêm dây, em cần bớt lo thôi.
+## 114 / Cây tên là Mai / park / plant / NHỚ TƯỚI HÔM NAY / Đừng để mai mới tưới
+M joy prop wide 0.38 Em đặt tên cây là Mai, nghe dễ thương không?
+V doubt point close 0.40 Dễ thương. Hôm nay tưới chưa?
+M smug open close 0.40 Mai tưới chị ạ.
+V flat prop insert 0.52 Em gọi tên cây hay hẹn ngày tưới?
+M shock two action 0.68 Cả hai. Tiện một công nói.
+V stern point close 0.42 Lá nó rũ hết rồi kìa.
+M grin open punch 1.02 Chắc nó đang chờ tới tên mình.
+V flat prop wide 1.18 Đổi tên thành Hôm Nay rồi mang nước ra đi.
+## 115 / Chụp ảnh vận động / park / camera / CHẠY ĐÚNG LÚC BẤM / Ảnh rõ người đứng chụp
+M joy prop wide 0.38 Chị chụp em chạy thật nhanh, nhớ nét nha!
+V doubt point close 0.40 Được, em chạy qua đây.
+M smug open close 0.40 Khoan, em chạy thì ảnh bị nhòe.
+V flat prop insert 0.52 Máy chị có chế độ bắt chuyển động.
+M shock two action 0.68 Hay em đứng yên, chị chạy lùi đi.
+V stern point close 0.42 Thế ai đang tập thể dục?
+M grin open punch 1.02 Chị. Em đang tạo nội dung.
+V flat prop wide 1.18 Chị chụp rồi. Nội dung là em đứng chỉ tay.
+## 116 / Cầu lông một người / park / balloon / ĐỪNG ĐỂ RƠI / Đối thủ là cơn gió
+M joy prop wide 0.38 Em dùng bóng bay, đập kiểu gì cũng đỡ kịp!
+V doubt point close 0.40 Em có cột dây chưa?
+M smug open close 0.40 Cột thì không gọi là thi đấu tự do.
+V flat prop insert 0.52 Gió cuốn nó qua hàng cây rồi.
+M shock two action 0.68 Vậy em tính là cú giao xa.
+V stern point close 0.42 Đối thủ ở đâu mà em giao?
+M grin open punch 1.02 Chị giữ vợt, em chạy lấy bóng!
+V flat prop wide 1.18 Môn này đúng là em tập chạy nhiều hơn chị.
+## 117 / Đọc sách ngoài trời / park / book / GIÓ LẬT TRANG GIÙM / Đọc nhanh hơn mắt
+M joy prop wide 0.38 Em đọc xong cuốn này trong ba phút!
+V doubt point close 0.40 Em kể chị nghe nhân vật chính là ai.
+M smug open close 0.40 Chị đợi em xem lại bìa.
+V flat prop insert 0.52 Em vừa đọc mà không nhớ sao?
+M shock two action 0.68 Gió lật nhanh quá, em theo không kịp.
+V stern point close 0.42 Vậy là gió đọc, em cầm sách.
+M grin open punch 1.02 Ít nhất em đã đến trang cuối.
+V flat prop wide 1.18 Tốt. Giờ quay lại trang đầu, để gió nghỉ.
+## 118 / Bản đồ đường tắt / street / map / ĐƯỜNG NGẮN CẦN ĐI XA / Ngắn trên tờ giấy
+M joy prop wide 0.38 Theo em, đường này ngắn hơn nửa cây số!
+V doubt point close 0.40 Biển trước mặt ghi đang thi công.
+M smug open close 0.40 Mình vòng qua rào một chút.
+V flat prop insert 0.52 Qua rào là quay về đầu đường rồi.
+M shock two action 0.68 Vậy em xoay bản đồ hướng khác.
+V stern point close 0.42 Xoay giấy không làm đường hết sửa đâu.
+M grin open punch 1.02 Chị đi đường cũ đi, em nghiên cứu tiếp.
+V flat prop wide 1.18 Được. Chị mua nước xong quay lại đón nhà nghiên cứu.
+## 119 / Ô cho trời nắng / street / umbrella / MƯA TỚI THÌ XẾP Ô / Giữ ô khỏi ướt
+M joy prop wide 0.38 Ô mới này em giữ kỹ, chưa dính giọt nước nào!
+V doubt point close 0.40 Mưa rồi, mở ra đi em.
+M smug open close 0.40 Không được. Vải ô đang khô đẹp.
+V flat prop insert 0.52 Thế mua ô để làm gì?
+M shock two action 0.68 Để che nắng, mưa dễ làm bẩn.
+V stern point close 0.42 Em đang ướt hết tai rồi.
+M grin open punch 1.02 Tai em lau được, ô khó phơi.
+V flat prop wide 1.18 Vậy đưa ô chị. Chị giữ khô cái đầu mình trước.
+## 120 / Nón bảo hiểm của gió / street / bag / MANG ĐỦ ĐỪNG QUÊN / Đồ trong túi an toàn
+V joy prop wide 0.38 Mình chưa đi được, em còn thiếu gì?
+M doubt point close 0.40 Em mang đủ hết, kiểm tra ba lần rồi.
+V smug open close 0.40 Nón của em đâu?
+M flat prop insert 0.52 Trong túi, khỏi bị xước.
+V shock two action 0.68 Nón phải đội lên đầu chứ.
+M stern point close 0.42 Em đội túi lên luôn cho nhanh nhé?
+V grin open punch 1.02 Lấy nón ra, cài quai đàng hoàng.
+M flat prop wide 1.18 Dạ. Em bảo vệ nón hơi kỹ quá.
+## 121 / Bưu kiện rất nhẹ / street / box / KHÔNG ĐƯỢC LẮC / Bên trong là lời hứa
+M joy prop wide 0.38 Hộp quà này nhẹ, phí giao chắc rẻ!
+V doubt point close 0.40 Bên trong em bỏ gì?
+M smug open close 0.40 Một lời chúc thật to.
+V flat prop insert 0.52 Em viết lời chúc vào giấy chưa?
+M shock two action 0.68 Chưa. Em định gọi điện sau.
+V stern point close 0.42 Vậy gửi cái hộp rỗng làm gì?
+M grin open punch 1.02 Để bạn biết lời chúc đã tới nơi.
+V flat prop wide 1.18 Gọi ngay đi. Khỏi bắt cái hộp đi một chuyến.
+## 122 / Đèn đỏ thong thả / street / clock / CHỜ ĐÚNG PHẦN MÌNH / Vội cũng phải dừng
+M joy prop wide 0.38 Chờ đèn đỏ phí thời gian quá chị!
+V doubt point close 0.40 Em tranh thủ xem lại đường đi.
+M smug open close 0.40 Em xem rồi. Còn đủ giờ ghé mua bánh.
+V flat prop insert 0.52 Đèn dành cho người đi bộ chuyển xanh rồi.
+M shock two action 0.68 Khoan, em tính thêm quán nước.
+V stern point close 0.42 Mình qua đường trước rồi tính tiếp.
+M grin open punch 1.02 Ủa, hết xanh rồi hả chị?
+V flat prop wide 1.18 Đúng. Em dùng hết thời gian để tính tiết kiệm nó.
+## 123 / Ảnh không có mặt / studio / camera / NHỚ ĐỨNG TRONG KHUNG / Người chụp cũng muốn lên hình
+M joy prop wide 0.38 Chị đứng yên, em đặt máy chụp chung!
+V doubt point close 0.40 Mười giây là đủ chạy tới đây chứ?
+M smug open close 0.40 Dư sức. Em còn chỉnh được nụ cười.
+V flat prop insert 0.52 Máy sắp chụp rồi, chạy lại đi!
+M shock two action 0.68 Khoan, em về xem góc có lệch không.
+V stern point close 0.42 Lại chụp mỗi chị rồi kìa.
+M grin open punch 1.02 Sao em cứ biến mất trong ảnh?
+V flat prop wide 1.18 Vì em chăm cái máy hơn chăm chỗ đứng của mình.
+## 124 / Vẽ chân dung nhanh / studio / frame / MỘT PHÚT LÀ XONG / Giống từ phía sau
+M joy prop wide 0.38 Một phút là em vẽ xong chân dung chị!
+V doubt point close 0.40 Em vẽ nhanh thế, chị ngồi đây nhé.
+M smug open close 0.40 Chị quay lưng lại một chút.
+V flat prop insert 0.52 Để em vẽ góc nghiêng à?
+M shock two action 0.68 Không. Quay hẳn đi, đừng nhìn em.
+V stern point close 0.42 Xong chưa? Sao không có mắt mũi?
+M grin open punch 1.02 Chân dung phía sau, giống tuyệt đối!
+V flat prop wide 1.18 Được. Chị trả tiền mặt sau của tờ giấy này.
+## 125 / Khung tranh đắt giá / studio / frame / TÁC PHẨM ĐANG PHÁT TRIỂN / Khoảng trống có tương lai
+M joy prop wide 0.38 Chị xem tác phẩm mới, tên là Tương Lai!
+V doubt point close 0.40 Sao trong khung chỉ có bức tường?
+M smug open close 0.40 Tương lai chưa tới nên chưa có hình.
+V flat prop insert 0.52 Vậy em bán cái gì?
+M shock two action 0.68 Bán quyền tưởng tượng cho người xem.
+V stern point close 0.42 Chị tưởng tượng nó giá một đồng.
+M grin open punch 1.02 Chị tưởng tượng phong phú hơn chút được không?
+V flat prop wide 1.18 Được. Chị tưởng tượng em đã bán được rồi.
+## 126 / Kéo cắt lời hứa / studio / scissors / CẮT THEO ĐƯỜNG KẺ / Giấy thẳng tay đi vòng
+M joy prop wide 0.38 Em cắt chuẩn đường kẻ, không lệch chút nào!
+V doubt point close 0.40 Sao mép giấy uốn như con đường?
+M smug open close 0.40 Em vẽ đường kẻ theo vết cắt.
+V flat prop insert 0.52 Phải kẻ trước rồi mới cắt chứ.
+M shock two action 0.68 Thứ tự đó hơi gây áp lực.
+V stern point close 0.42 Vậy em cắt tấm thiệp này thử.
+M grin open punch 1.02 Chị muốn hình gì?
+V flat prop wide 1.18 Hình em làm đúng thứ tự một lần thôi.

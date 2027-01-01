@@ -1,7 +1,5 @@
 """Verify each encoded file before uploading, then publish a consistent, public manifest."""
 import argparse, json, hashlib, sys, os, subprocess, time, pathlib
-import requests
-from huggingface_hub import HfApi, CommitOperationAdd
 from story import ROOT, WEB, BUILD, SLUG, VIDEO, FPS
 from series import season
 from concurrent.futures import ThreadPoolExecutor
@@ -29,6 +27,7 @@ def validate(mp4,expected):
 
 
 def verify_remote(ep):
+    import requests
     url=ep['video']
     for retry in range(6):
         try:
@@ -64,6 +63,9 @@ def metadata(hi):
 
 
 def push(episodes):
+    if any(ep.get('id') for ep in episodes) or any(ep.get('id') for ep in json.loads(DATA.read_text(encoding='utf-8'))):
+        raise RuntimeError('This uploader is for the original online series only. The local library is excluded.')
+    from huggingface_hub import HfApi, CommitOperationAdd
     api=HfApi()
     assert api.whoami()['name'].lower()==REPO.split('/')[0].lower()
     info=api.dataset_info(REPO,files_metadata=True)

@@ -31,6 +31,11 @@ def streaks(s,t,side,col=CREAM):
 def motion(n,u,t,z):
     d=z['d']
     k=pulse(u,0,1,.19)
+    if n>51:
+        z['x']-=d*k*(24+7*sin(t*5+n))
+        z['tilt']-=d*k*(5+n%4)
+        if n%4==0:z['y']-=18*sin(pi*u)**2
+        z['eyes']=[-d*.86,.48 if n%3 else -.28]
     if n in [32,35,39,45,47,48,49]:
         z['x']+=k*d*(56+12*sin(37*t));z['tilt']+=d*k*(9+6*sin(38*t))
     if n in [33,36,40,42,44,46,50,51]:
@@ -49,6 +54,10 @@ def motion(n,u,t,z):
 
 
 def focal(s,e,t,u,zs):
+    if e.n>51:
+        from season_action import perform
+        perform(s,e,t,u,zs)
+        return
     n=e.n
     k=smooth(u,0,.36)
     w=pulse(u,0,1,.14)

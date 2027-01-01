@@ -92,6 +92,9 @@ def melon(s,t):
 
 
 def item(s,what,t,n=1,big=False):
+    if n>51:
+        from season_objects import draw_object
+        if draw_object(s,what,t,n,big):return
     c=PALETTES[n%8][1]
     if what=='clock':clock_face(s,t)
     elif what=='tea':

@@ -1,0 +1,216 @@
+## 177 / Cuốn sách mượn lâu / home / book / ĐỌC XONG NHỚ TRẢ / Kẹp trang ở lời hứa
+V joy prop wide 0.38 Cuốn sách chị cho mượn, em đọc tới đâu rồi?
+M doubt point close 0.40 Tới chỗ rất quan trọng, em chưa trả được.
+V smug open close 0.40 Trang nào?
+M flat prop insert 0.52 Trang ghi tên chị để lỡ quên còn nhớ chủ.
+V shock two action 0.68 Tức là trang đầu à?
+M stern point close 0.42 Dạ. Em đọc chậm để hiểu sâu.
+V grin open punch 1.02 Chị lấy lại đọc tiếp được không?
+M flat prop wide 1.18 Chị nhớ giữ chỗ giùm em ở trang đầu nha.
+## 178 / Đổi tên sổ nợ / cafe / book / SỔ KỶ NIỆM CỦA MÍT / Tên đổi số còn nguyên
+M joy prop wide 0.38 Em đổi tên sổ nợ thành sổ kỷ niệm rồi!
+V doubt point close 0.40 Thế hai trăm ngàn trong này là gì?
+M smug open close 0.40 Hai trăm ngàn đơn vị tình cảm.
+V flat prop insert 0.52 Tình cảm tới hạn thanh toán hôm nay.
+M shock two action 0.68 Chị đừng làm mất chất thơ.
+V stern point close 0.42 Chị đổi tên hóa đơn thành thư mời trả tiền nhé.
+M grin open punch 1.02 Nghe cũng hơi áp lực chị ạ.
+V flat prop wide 1.18 Vậy em trả đi. Mình giữ lại phần kỷ niệm.
+## 179 / Phong bì cầm nhầm / cafe / mail / MỞ RA MỚI BIẾT / Lời chúc hơi mỏng
+M joy prop wide 0.38 Em gửi chị chút lòng thành trong phong bì này!
+V doubt point close 0.40 Cảm ơn. Sao bên trong rỗng vậy?
+M smug open close 0.40 Em để tiền ở phong bì khác cho an toàn.
+V flat prop insert 0.52 Vậy phong bì kia đâu?
+M shock two action 0.68 Ở nhà. Cái này là bản giới thiệu.
+V stern point close 0.42 Lòng thành em chia thành nhiều phần à?
+M grin open punch 1.02 Dạ, chị nhận trước phần bao bì.
+V flat prop wide 1.18 Được. Tiền cà phê hôm nay chị tính trước phần cốt lõi.
+## 180 / Mít thử làm chủ / cafe / chair / NGỒI GHẾ CHỦ QUÁN / Chủ cũng phải rửa ly
+M joy prop wide 0.38 Hôm nay em làm chủ, chị cứ nghỉ đi!
+V doubt point close 0.40 Được. Chị gọi một ly cà phê.
+M smug open close 0.40 Chị tự pha giúp em nha.
+V flat prop insert 0.52 Chủ quán phải phục vụ khách chứ.
+M shock two action 0.68 Em tưởng chủ chỉ ngồi xem tiền vào.
+V stern point close 0.42 Tiền vào sau khi có người làm nước.
+M grin open punch 1.02 Vậy em tuyển chị làm quản lý.
+V flat prop wide 1.18 Quản lý phân công em rửa ly trước nhé.
+## 181 / Quán tự phục vụ / cafe / sign / TỰ LÀM TỰ TRẢ TIỀN / Khách pha chủ uống
+M joy prop wide 0.38 Quán tự phục vụ đi chị, đỡ tốn công!
+V doubt point close 0.40 Ý hay. Em tự pha ly của mình nhé.
+M smug open close 0.40 Em là người nghĩ ý tưởng mà cũng phải làm?
+V flat prop insert 0.52 Tất cả khách đều tự phục vụ.
+M shock two action 0.68 Thế chị làm gì?
+V stern point close 0.42 Chị làm khách để thử chất lượng.
+M grin open punch 1.02 Vậy ly chị ai pha?
+V flat prop wide 1.18 Em đang đứng trong quầy, tiện tay làm giúp chị.
+## 182 / Thực đơn đọc ngược / cafe / book / GIÁ Ở DÒNG KẾ BÊN / Đọc xong tỉnh ngủ
+M joy prop wide 0.38 Quán chị giảm giá mạnh quá! Cà phê có một ngàn!
+V doubt point close 0.40 Số một là thứ tự món, giá ở bên phải.
+M smug open close 0.40 Vậy trà hai ngàn cũng không phải hả?
+V flat prop insert 0.52 Không. Đó là món số hai.
+M shock two action 0.68 Em cứ tưởng càng uống về sau càng đắt.
+V stern point close 0.42 Em muốn gọi món nào?
+M grin open punch 1.02 Có món số không không chị?
+V flat prop wide 1.18 Có. Nước lọc chị mời, nhưng em tự lấy ly.
+## 183 / Cân bằng chi tiêu / home / scale / VÍ NHẸ KHÔNG PHẢI GIẢM CÂN / Thắt lưng cho cái ví
+M joy prop wide 0.38 Ví em nhẹ hơn tuần trước, kế hoạch có hiệu quả!
+V doubt point close 0.40 Kế hoạch gì?
+M smug open close 0.40 Giảm gánh nặng tài chính.
+V flat prop insert 0.52 Em tiêu hết tiền thì ví chẳng nhẹ.
+M shock two action 0.68 Nhưng số trên cân giảm rõ ràng.
+V stern point close 0.42 Số trong tài khoản cũng giảm rồi.
+M grin open punch 1.02 Vậy em nên cân cả hai cùng lúc?
+V flat prop wide 1.18 Em nên bớt mua đồ không nằm trong kế hoạch.
+## 184 / Lương trả bằng bánh / cafe / bread / LÀM XONG CÓ PHẦN / Lương chưa kịp lĩnh
+M joy prop wide 0.38 Em phụ quán một buổi, chị trả bằng bánh nhé!
+V doubt point close 0.40 Được. Xong việc chị đưa em hai cái.
+M smug open close 0.40 Em ăn thử cái này để biết mức lương.
+V flat prop insert 0.52 Em vừa thử hai cái rồi.
+M shock two action 0.68 Em còn phải kiểm tra chất lượng đồng đều.
+V stern point close 0.42 Vậy lương em lĩnh đủ từ đầu buổi.
+M grin open punch 1.02 Thế từ giờ em làm vì đam mê à?
+V flat prop wide 1.18 Đam mê nhớ rửa hết chỗ đĩa bánh vừa ăn.
+## 185 / Máy đếm khách quen / cafe / phone / RA VÀO CŨNG MỘT NGƯỜI / Đông khách theo số bước
+M joy prop wide 0.38 Hôm nay quán có năm mươi lượt khách, kỷ lục luôn!
+V doubt point close 0.40 Chị chỉ phục vụ có ba người.
+M smug open close 0.40 Máy đếm lượt qua cửa rất chính xác.
+V flat prop insert 0.52 Em đi ra đi vào bao nhiêu lần?
+M shock two action 0.68 Em đi lấy đá, lấy khăn, lấy đồ ăn.
+V stern point close 0.42 Vậy phần lớn khách là em.
+M grin open punch 1.02 Nhưng em đóng góp cho không khí đông vui.
+V flat prop wide 1.18 Đúng. Doanh thu thì chưa đông theo em đâu.
+## 186 / Ngày nghỉ có lịch / home / calendar / NGHỈ SAU KHI LÀM / Lịch trống mà vẫn bận
+M joy prop wide 0.38 Hôm nay em quyết tâm nghỉ ngơi thật khoa học!
+V doubt point close 0.40 Em làm gì từ sáng tới giờ?
+M smug open close 0.40 Lập lịch nghỉ, mua gối, chọn nhạc yên tĩnh.
+V flat prop insert 0.52 Chiều em định thế nào?
+M shock two action 0.68 Dọn phòng cho hợp không gian nghỉ.
+V stern point close 0.42 Còn tối?
+M grin open punch 1.02 Tổng kết xem nghỉ có hiệu quả không.
+V flat prop wide 1.18 Nhớ dành một ô trống để thực sự ngồi xuống.
+## 187 / Bóng bay mừng hội / street / balloon / BUỘC VÀO CHỖ CHẮC / Giữ chân người trang trí
+M joy prop wide 0.38 Lần này em buộc bóng cực chắc, không bay đi đâu!
+V doubt point close 0.40 Em buộc vào chân bàn rồi chứ?
+M smug open close 0.40 Em rút kinh nghiệm, buộc vào cổ chân mình.
+V flat prop insert 0.52 Thế sao em đứng giữa đường?
+M shock two action 0.68 Em kéo một bước là cả chùm đi theo.
+V stern point close 0.42 Mình cần treo bóng trước cửa quán.
+M grin open punch 1.02 Chị bế em đặt lên bậc thềm nha?
+V flat prop wide 1.18 Tháo dây ra, buộc vào cột. Em vẫn cần đi làm.
+## 188 / Thiệp mời cả hẻm / cafe / mail / MỜI ĐÚNG ĐỊA CHỈ / Chủ tiệc cũng có thiệp
+M joy prop wide 0.38 Em phát hết thiệp rồi, không sót ai!
+V doubt point close 0.40 Sao chị cũng nhận được một cái?
+M smug open close 0.40 Ai trong hẻm cũng phải được mời chứ.
+V flat prop insert 0.52 Chị là người tổ chức mà.
+M shock two action 0.68 Vậy chị nhớ đến đúng giờ.
+V stern point close 0.42 Chị ở quán từ sáng tới tối.
+M grin open punch 1.02 Thế phần quà khách tới sớm tính cho chị nha?
+V flat prop wide 1.18 Được. Em tới sớm rửa ly, quà của chị đó.
+## 189 / Bàn dài bất tận / cafe / chair / THÊM GHẾ NHỚ CHỪA LỐI / Đông vui cần đường đi
+M joy prop wide 0.38 Em xếp đủ ghế cho cả hẻm, sát nhau luôn!
+V doubt point close 0.40 Lối đi cho người bưng nước ở đâu?
+M smug open close 0.40 Em chừa một khe nhỏ giữa hai bàn.
+V flat prop insert 0.52 Cái khay lớn hơn cái khe rồi.
+M shock two action 0.68 Mình chuyền từng ly qua đầu nhau.
+V stern point close 0.42 Khách tới để nghỉ chứ không tập xiếc.
+M grin open punch 1.02 Vậy em bớt hai cái ghế nhé?
+V flat prop wide 1.18 Đúng rồi. Chỗ trống cũng là để chăm khách.
+## 190 / Trang trí không keo / studio / scissors / DÁN ĐÚNG MẶT GIẤY / Cầm tay tới cuối tiệc
+M joy prop wide 0.38 Em cắt xong hai trăm ngôi sao trang trí rồi!
+V doubt point close 0.40 Đẹp đó. Em dán lên dây giúp chị.
+M smug open close 0.40 Keo chị để ở đâu?
+V flat prop insert 0.52 Chị nhờ em mua từ sáng mà.
+M shock two action 0.68 Em mải cắt nên quên mất.
+V stern point close 0.42 Giờ mình treo bằng cách nào?
+M grin open punch 1.02 Chị cầm một đầu, em cầm một đầu.
+V flat prop wide 1.18 Tiệc ba tiếng đó em. Đi mua keo vẫn nhanh hơn.
+## 191 / Tổng duyệt lời chào / cafe / book / CHÀO XONG NHỚ MỜI NGỒI / Khách nghe cũng mỏi chân
+M joy prop wide 0.38 Kính thưa quý khách thân mến gần xa trong ngoài!
+V doubt point close 0.40 Khoan, em chào ngắn chút thôi.
+M smug open close 0.40 Phải tạo không khí trang trọng chứ chị.
+V flat prop insert 0.52 Khách còn đứng ngoài nắng.
+M shock two action 0.68 Em mới đọc xong phần mở đầu.
+V stern point close 0.42 Chị xin ghế ngồi nghe được không?
+M grin open punch 1.02 Được. Chị là khách đầu tiên ngồi.
+V flat prop wide 1.18 Vậy câu đầu cứ mời mọi người ngồi xuống đã nha.
+## 192 / Giấu bánh thật kỹ / kitchen / cake / ĐỂ DÀNH CHO KHÁCH / Người giấu cũng không biết
+V joy prop wide 0.38 Cất bánh chỗ kín nhé, lát khách tới mới mang ra.
+M doubt point close 0.40 Em giấu kỹ lắm, chính em cũng khó tìm.
+V smug open close 0.40 Thế em giấu ở đâu?
+M flat prop insert 0.52 Chị đợi em nhớ theo đường em đi.
+V shock two action 0.68 Khách sắp tới rồi đó.
+M stern point close 0.42 Em nhớ đã mở tủ, đóng hộp, nhấc khăn.
+V grin open punch 1.02 Bánh ngay sau lưng em kìa.
+M flat prop wide 1.18 À! Em đứng chắn để tự mình khỏi nhìn thấy.
+## 193 / Đổi vai một phút / cafe / mirror / THỬ LÀM NGƯỜI KIA / Ai cũng biết tính ai
+M joy prop wide 0.38 Em đóng cô Mơ, chị đóng Mít nha!
+V doubt point close 0.40 Chị Mơ ơi, cho em ghi nợ một ly.
+M smug open close 0.40 Em chưa kịp chuẩn bị mà chị vào vai rồi!
+V flat prop insert 0.52 Vai này quen, chị quan sát mỗi ngày.
+M shock two action 0.68 Vậy em nói: không được, em còn nợ cũ.
+V stern point close 0.42 Ôi, em đóng giống chị quá.
+M grin open punch 1.02 Chị trả lời tiếp đi.
+V flat prop wide 1.18 Dạ. Nhưng mai em trả, câu này em dạy chị mà.
+## 194 / Khách tới trước giờ / cafe / clock / SỚM QUÁ CÓ VIỆC LÀM / Khách quen thành người nhà
+M joy prop wide 0.38 Em tới sớm nhất, cho em chỗ tốt nhất nhé!
+V doubt point close 0.40 Có chỗ ngay cạnh quầy, tiện lắm.
+M smug open close 0.40 Em biết chị thương khách quen mà.
+V flat prop insert 0.52 Đứng đây giúp chị đón mọi người.
+M shock two action 0.68 Chỗ của em không có ghế à?
+V stern point close 0.42 Khách tới sớm được tham gia hậu trường.
+M grin open punch 1.02 Đó là cách nói khác của phụ quán hả?
+V flat prop wide 1.18 Em hiểu nhanh rồi. Đây là khăn lau bàn.
+## 195 / Mưa ghé ngày hội / street / umbrella / CÙNG CHE THÊM MỘT NGƯỜI / Quán nhỏ tiếng cười to
+M joy prop wide 0.38 Mưa rồi chị ơi, tiệc ngoài sân hỏng mất!
+V doubt point close 0.40 Mình kê gọn bàn, mời mọi người vào quán.
+M smug open close 0.40 Chật vậy ai cũng phải ngồi gần nhau.
+V flat prop insert 0.52 Thì kể chuyện nhỏ thôi, vẫn nghe được.
+M shock two action 0.68 Còn chỗ trang trí em làm ngoài kia?
+V stern point close 0.42 Em mang ô ra che giúp chị một chuyến.
+M grin open punch 1.02 Che mấy ngôi sao giấy hả?
+V flat prop wide 1.18 Che bác hàng xóm đang bưng bánh vào trước đã.
+## 196 / Chiếc ly thứ hai trăm / cafe / tea / RỬA XONG ĐỪNG ĐẾM LẠI / Đếm bằng đôi tay sạch
+M joy prop wide 0.38 Chị ơi, em sắp rửa chiếc ly thứ hai trăm!
+V doubt point close 0.40 Giỏi quá. Còn bao nhiêu cái nữa?
+M smug open close 0.40 Em không nhớ tới một trăm mấy rồi.
+V flat prop insert 0.52 Em đếm lại làm gì, cứ rửa tiếp.
+M shock two action 0.68 Phải có bằng chứng thành tích chứ.
+V stern point close 0.42 Cả quán đang dùng ly sạch là bằng chứng.
+M grin open punch 1.02 Vậy em xin nghỉ một cái để ăn bánh.
+V flat prop wide 1.18 Được. Ly của em rửa sau cùng, khỏi quên số.
+## 197 / Hóa đơn lời cảm ơn / cafe / ticket / HÔM NAY MỜI NHAU CƯỜI / Có thứ không ghi thành tiền
+M joy prop wide 0.38 Em làm hóa đơn cho cả hẻm, chị xem nhé!
+V doubt point close 0.40 Sao toàn ghi bác mang bánh, cô kê bàn?
+M smug open close 0.40 Em tính công mọi người giúp mình.
+V flat prop insert 0.52 Cuối cùng tổng cộng bao nhiêu?
+M shock two action 0.68 Em chưa cộng được. Có mục không có giá.
+V stern point close 0.42 Mục nào?
+M grin open punch 1.02 Chị cười với khách lúc mệt nhất.
+V flat prop wide 1.18 Mục đó em thanh toán bằng việc mang bánh mời mọi người nhé.
+## 198 / Ngày không ghi nợ / cafe / book / HÔM NAY TRẢ BẰNG CÔNG / Sổ trống quán thêm vui
+M joy prop wide 0.38 Hôm nay em không ghi nợ thêm một đồng!
+V doubt point close 0.40 Chị thấy em uống hai ly rồi.
+M smug open close 0.40 Ly đầu em đổi bằng quét sân.
+V flat prop insert 0.52 Ly thứ hai?
+M shock two action 0.68 Em phụ kê bàn với rửa khay.
+V stern point close 0.42 Vậy ly thứ ba em tính sao?
+M grin open punch 1.02 Em chưa uống. Em hỏi chị còn cần giúp gì.
+V flat prop wide 1.18 Chị cần em ngồi nghỉ. Ly này chị mời.
+## 199 / Chuyện chưa kể hết / cafe / book / CÒN MỘT TRANG TRỐNG / Để mai kể tiếp
+M joy prop wide 0.38 Sắp hai trăm tập rồi, mình hết chuyện chưa chị?
+V doubt point close 0.40 Em nhìn cuốn sổ này xem.
+M smug open close 0.40 Còn một trang trắng. Chị để dành tập cuối à?
+V flat prop insert 0.52 Chị để chỗ cho chuyện ngày mai.
+M shock two action 0.68 Nhỡ ngày mai chẳng có gì buồn cười?
+V stern point close 0.42 Em chỉ cần ghé quán như mọi hôm.
+M grin open punch 1.02 Vậy em mang theo ý tưởng mới nha.
+V flat prop wide 1.18 Nhớ mang theo ví. Chuyện đó chị chưa được thấy nhiều.
+## 200 / Hai trăm lần bật cười / cafe / cake / HẺM NHỎ CƯỜI THẬT TO / Hẹn gặp ngày mai!
+M joy prop wide 0.38 Đủ hai trăm tập Mít với cô Mơ rồi chị ơi!
+V joy point close 0.40 Ừ. Từ một lần xin mạng tới cả hẻm ngồi chung.
+M smug open close 0.40 Hôm nay em mang ví, mang quà, còn trả hết phần em.
+V calm prop insert 0.52 Chị thấy rồi. Em đã phụ từ sáng tới giờ.
+M plead two action 0.68 Vậy em xin điều ước: ngày mai mình vẫn ngồi đây nha.
+V joy point close 0.42 Được. Nhưng ngày mai em lại bày trò gì?
+M grin open punch 1.02 Em chưa nghĩ ra. Chị cứ pha hai ly trước.
+V joy prop wide 1.18 Một ly của em, một ly của chị. Mai kể tiếp!

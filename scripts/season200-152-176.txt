@@ -1,0 +1,225 @@
+## 152 / Giày chạy thật mới / park / shoe / ĐỪNG SỢ BẨN ĐẾ / Đôi giày thích nằm hộp
+M joy prop wide 0.38 Giày này chuyên chạy đường dài, đế rất tốt!
+V doubt point close 0.40 Em xỏ vào rồi chạy thử đi.
+M smug open close 0.40 Em muốn giữ nó mới thêm vài hôm.
+V flat prop insert 0.52 Mua một tuần rồi em còn ôm hộp.
+M shock two action 0.68 Đồ tốt phải được bảo quản chứ chị.
+V stern point close 0.42 Đúng. Nhưng chân em cũng cần vận động.
+M grin open punch 1.02 Vậy em mang hộp chạy cùng.
+V flat prop wide 1.18 Nhớ cho đôi giày được chạm đất một lần nha.
+## 153 / Cơ bắp trên áo / park / shirt / MẶC VÀO LÀ KHỎE / Áo mạnh hơn người
+M joy prop wide 0.38 Chị thấy cơ em không? Sáu múi rõ luôn!
+V doubt point close 0.40 Vậy xách giùm chị túi này.
+M smug open close 0.40 Khoan, cơ này chỉ hoạt động khi nhìn thẳng.
+V flat prop insert 0.52 Em mặc áo in hình thôi đúng không?
+M shock two action 0.68 Nhưng tinh thần em rất khỏe.
+V stern point close 0.42 Túi chỉ có hai chai nước mà.
+M grin open punch 1.02 Để em đổi sang áo có cơ tay.
+V flat prop wide 1.18 Chị cầm nước. Em cầm cái tinh thần đi bộ theo.
+## 154 / Uống nước sau chạy / park / bottle / NHỚ CHẠY TRƯỚC ĐÃ / Khởi động cái bụng
+M joy prop wide 0.38 Chạy bộ phải chuẩn bị nước, em biết hết!
+V doubt point close 0.40 Em uống gần hết bình rồi.
+M smug open close 0.40 Em dự trữ trong người, khỏi phải xách.
+V flat prop insert 0.52 Thế bắt đầu chạy nhé?
+M shock two action 0.68 Chị chờ em, bụng đang đầy.
+V stern point close 0.42 Vậy sao em uống nhiều trước khi chạy?
+M grin open punch 1.02 Em sợ khát dọc đường.
+V flat prop wide 1.18 Chưa ra đường mà em đã cần nghỉ rồi.
+## 155 / Huy chương tự trao / park / coin / HOÀN THÀNH MỘT VÒNG / Vòng quanh chiếc ghế
+M joy prop wide 0.38 Chúc mừng em! Người hoàn thành một vòng nhanh nhất!
+V doubt point close 0.40 Em vừa chạy vòng nào?
+M smug open close 0.40 Vòng quanh ghế. Ba giây kỷ lục.
+V flat prop insert 0.52 Có ai thi với em không?
+M shock two action 0.68 Có cái bóng, nó về sau nửa bước.
+V stern point close 0.42 Huy chương này là đồng tiền chị đánh rơi.
+M grin open punch 1.02 Vậy chị tài trợ giải rồi đó.
+V flat prop wide 1.18 Đúng. Giải tiếp theo là nhặt hết rác quanh ghế.
+## 156 / Huấn luyện viên cái ghế / home / chair / ĐỨNG LÊN NGỒI XUỐNG / Nghỉ giữa một lần
+M joy prop wide 0.38 Bài tập này hợp em, chỉ cần một cái ghế!
+V doubt point close 0.40 Đứng lên, ngồi xuống hai mươi lần nhé.
+M smug open close 0.40 Em vừa ngồi xuống rồi. Được nửa lần.
+V flat prop insert 0.52 Đứng lên là đủ một lần.
+M shock two action 0.68 Để em nghỉ giữa hai hiệp.
+V stern point close 0.42 Mới có nửa lần mà đã chia hiệp?
+M grin open punch 1.02 Phải lắng nghe cơ thể chứ chị.
+V flat prop wide 1.18 Cơ thể em đang nghe tiếng mở tủ đồ ăn kìa.
+## 157 / Cuộc thi im lặng / cafe / bell / AI NÓI TRƯỚC THUA / Chuông cũng tính là nói
+M joy prop wide 0.38 Mình thi im lặng nha, ai nói trước trả tiền!
+V doubt point close 0.40 Được. Bắt đầu từ bây giờ.
+M smug open close 0.40 Chị ơi, cho em ly nước nữa!
+V flat prop insert 0.52 Em vừa nói rồi nha.
+M shock two action 0.68 Chưa tính, câu đó dành cho phục vụ.
+V stern point close 0.42 Trong quán chỉ có chị là phục vụ.
+M grin open punch 1.02 Vậy em bấm chuông, không cần nói.
+V flat prop wide 1.18 Chuông không tự biết em muốn nước gì đâu.
+## 158 / Học tiếng chim / park / book / NGHE TRƯỚC BẮT CHƯỚC / Chim không cần phiên dịch
+M joy prop wide 0.38 Em học tiếng chim, mai nói chuyện với nó được rồi!
+V doubt point close 0.40 Em vừa kêu tiếng gì vậy?
+M smug open close 0.40 Tiếng gọi bạn. Trong video họ dạy thế.
+V flat prop insert 0.52 Sao em cứ nói pin yếu, pin yếu?
+M shock two action 0.68 Con chim trong máy nói vậy mà.
+V stern point close 0.42 Đó là loa báo hết pin.
+M grin open punch 1.02 Vậy em chưa gọi được bạn hả?
+V flat prop wide 1.18 Có. Em gọi chị ra cắm sạc giúp rồi đó.
+## 159 / Tập viết chữ đẹp / studio / pen / CHẬM MÀ CHẮC / Đẹp mỗi chữ đầu
+M joy prop wide 0.38 Chị xem chữ Chúc của em đẹp chưa?
+V doubt point close 0.40 Đẹp. Còn mừng sinh nhật đâu?
+M smug open close 0.40 Em đang chọn nét nối sang chữ tiếp.
+V flat prop insert 0.52 Chị phải mang thiệp đi ngay bây giờ.
+M shock two action 0.68 Để em viết chữ sau bằng kiểu nhanh.
+V stern point close 0.42 Sao chữ sau nhìn như sợi mì?
+M grin open punch 1.02 Đó là phong cách tự do.
+V flat prop wide 1.18 Người nhận phải tự do đoán em chúc gì.
+## 160 / Trồng cây bằng ảnh / home / plant / NHỚ TƯỚI CÂY THẬT / Ảnh xanh cây lại héo
+M joy prop wide 0.38 Cây của em ngày càng xanh, chị nhìn ảnh này!
+V doubt point close 0.40 Còn cây ngoài kia sao vàng hết lá?
+M smug open close 0.40 Em chỉnh ảnh cho đúng tinh thần tích cực.
+V flat prop insert 0.52 Tưới nước lần cuối khi nào?
+M shock two action 0.68 Lần cuối em thêm hiệu ứng mưa vào ảnh.
+V stern point close 0.42 Ảnh có ướt được đất đâu.
+M grin open punch 1.02 Vậy để em chụp luôn bình nước.
+V flat prop wide 1.18 Chụp xong nhớ nghiêng bình về phía cái chậu.
+## 161 / Quà sinh nhật sớm / home / box / MỞ ĐÚNG NGÀY NHÉ / Nóng lòng hơn người nhận
+M joy prop wide 0.38 Quà sinh nhật chị đây, đúng ngày mới được mở nha!
+V doubt point close 0.40 Còn hai tuần nữa, chị để trên kệ.
+M smug open close 0.40 Chị không tò mò bên trong có gì à?
+V flat prop insert 0.52 Có, nhưng em dặn chị chờ.
+M shock two action 0.68 Hay chị hé một chút thôi?
+V stern point close 0.42 Người tặng muốn mở hơn người nhận rồi đó.
+M grin open punch 1.02 Tại em quên bỏ thiệp vào.
+V flat prop wide 1.18 Đưa thiệp chị. Giữ nguyên cái bánh trong hộp à em?
+## 162 / Lời chúc không trùng / cafe / phone / GỬI ĐÚNG NGƯỜI NHẬN / Chúc nhầm thành thật
+M joy prop wide 0.38 Em gửi lời chúc riêng cho từng người, tình cảm lắm!
+V doubt point close 0.40 Sao tin chị nhận ghi chúc anh luôn khỏe?
+M smug open close 0.40 Em để anh như một danh từ chung.
+V flat prop insert 0.52 Còn câu chúc cửa hàng đông khách?
+M shock two action 0.68 Quán chị cũng là cửa hàng mà.
+V stern point close 0.42 Tên cuối thư sao là tên người khác?
+M grin open punch 1.02 Em mượn chút cảm hứng.
+V flat prop wide 1.18 Vậy chị mượn lời cảm ơn gửi lại đúng người đó nhé.
+## 163 / Bánh nến thổi mãi / cafe / cake / THỔI NHẸ MỘT LẦN / Ước xong nhớ chia bánh
+M joy prop wide 0.38 Chị chờ em ước nốt một điều nữa!
+V doubt point close 0.40 Em ước từ lúc nến còn dài.
+M smug open close 0.40 Em đang xếp thứ tự ưu tiên.
+V flat prop insert 0.52 Bánh chảy kem rồi kìa.
+M shock two action 0.68 Em ước có nhiều thời gian để ước.
+V stern point close 0.42 Chị ước em thổi nến ngay bây giờ.
+M grin open punch 1.02 Điều ước của chị hơi cụ thể.
+V flat prop wide 1.18 Và rất khả thi. Thổi đi, bánh cũng đang chờ.
+## 164 / Hẹn đúng giờ ăn / cafe / clock / ĐẾN SỚM HƠN MỘT BỮA / Đúng giờ theo cái bụng
+V joy prop wide 0.38 Hôm nay em tới sớm quá, mới sáu giờ sáng.
+M doubt point close 0.40 Chị bảo qua ăn sáng nên em không thể trễ.
+V smug open close 0.40 Hôm qua nhờ qua quét sân thì sao?
+M flat prop insert 0.52 Em nhầm sáu giờ sáng thành sáu giờ tối.
+V shock two action 0.68 Sao chuyện ăn lại không nhầm?
+M stern point close 0.42 Dạ dày em có đồng hồ riêng.
+V grin open punch 1.02 Vậy chị giao lịch quét sân cho dạ dày nhé.
+M flat prop wide 1.18 Chị ghi luôn sau khi ăn để nó dễ nhớ.
+## 165 / Chiếc ghế cho khách / cafe / chair / NHƯỜNG CHỖ MỘT CHÚT / Ghế nhớ khách quen
+M joy prop wide 0.38 Ghế này của em, em ngồi quen rồi!
+V doubt point close 0.40 Khách có em bé, em nhường chút nhé.
+M smug open close 0.40 Nhưng ghế khác ngồi không đúng tư thế.
+V flat prop insert 0.52 Chị có ghế trong quầy, ngồi giúp chị tính tiền.
+M shock two action 0.68 Em thấy ghế bên kia cũng khá tốt.
+V stern point close 0.42 Sao tự nhiên đổi ý nhanh vậy?
+M grin open punch 1.02 Ghế quen phải được nghỉ chứ chị.
+V flat prop wide 1.18 Ừ. Cảm ơn em đã cho cả khách lẫn ghế nghỉ.
+## 166 / Sổ ghi điều tốt / home / book / MỖI NGÀY MỘT VIỆC / Đừng ghi trước khi làm
+M joy prop wide 0.38 Em ghi được ba mươi việc tốt trong sổ!
+V doubt point close 0.40 Hôm nay em làm việc nào rồi?
+M smug open close 0.40 Em ghi trước cho có động lực.
+V flat prop insert 0.52 Dòng đầu là giúp chị quét nhà.
+M shock two action 0.68 Đúng. Em đang chuẩn bị tinh thần.
+V stern point close 0.42 Dòng thứ hai là bớt trì hoãn.
+M grin open punch 1.02 Dòng đó em để tuần sau bắt đầu.
+V flat prop wide 1.18 Chị đưa chổi rồi. Làm một việc, được luôn hai dòng.
+## 167 / Giữ giùm bí mật / cafe / mail / ĐỪNG KỂ VỚI AI / Cả quán đều biết nhỏ
+V joy prop wide 0.38 Món quà này bí mật, em đừng kể ai nhé.
+M doubt point close 0.40 Em hiểu, em nhờ cả hẻm giữ kín rồi.
+V smug open close 0.40 Em vừa nói gì?
+M flat prop insert 0.52 Mỗi người chỉ biết một chút thôi.
+V shock two action 0.68 Biết chút nào?
+M stern point close 0.42 Biết quà gì, cho ai, tặng lúc nào.
+V grin open punch 1.02 Vậy còn bí mật ở đâu?
+M flat prop wide 1.18 Ở chỗ chưa ai biết chị đã biết họ biết.
+## 168 / Lời xin lỗi có bánh / cafe / cake / NÓI TRƯỚC KHI ĂN / Bánh nhỏ lòng thành lớn
+M joy prop wide 0.38 Em mua bánh xin lỗi chị vì cái ly hôm qua.
+V doubt point close 0.40 Cảm ơn em. Sao bánh thiếu một góc?
+M smug open close 0.40 Em thử xem có xứng với lời xin lỗi không.
+V flat prop insert 0.52 Rồi thiếu thêm góc bên kia?
+M shock two action 0.68 Em kiểm tra độ chân thành.
+V stern point close 0.42 Chị nhận lời xin lỗi rồi, đặt xuống đi.
+M grin open punch 1.02 Chị cho em chia nửa được không?
+V flat prop wide 1.18 Được. Lần sau cứ nói xin lỗi trước khi đói.
+## 169 / Giúp bạn chuyển nhà / street / box / CẦM PHẦN NHẸ TRƯỚC / Nhẹ tới cuối cùng
+M joy prop wide 0.38 Chuyển nhà cứ gọi em, em khỏe lắm!
+V doubt point close 0.40 Vậy bê giúp chị thùng sách.
+M smug open close 0.40 Em đang giữ cái nắp thùng cho khỏi bay.
+V flat prop insert 0.52 Nắp để lên thùng được mà.
+M shock two action 0.68 Vậy em giữ chìa khóa, rất quan trọng.
+V stern point close 0.42 Chìa khóa bỏ vào túi chị rồi.
+M grin open punch 1.02 Thế em giữ tinh thần cho mọi người.
+V flat prop wide 1.18 Tốt. Cầm thùng sách lên, tinh thần sẽ đi cùng.
+## 170 / Cảm ơn bằng hành động / cafe / broom / LÀM XONG HẴNG KHOE / Quán sạch lời cũng gọn
+M joy prop wide 0.38 Em viết bài cảm ơn chị, dài ba trang luôn!
+V doubt point close 0.40 Cảm ơn vì chuyện gì?
+M smug open close 0.40 Chị cho em ăn khi em quên mang tiền.
+V flat prop insert 0.52 Chị đọc sau, giờ đang dọn quán.
+M shock two action 0.68 Em giúp chị rồi viết tiếp nha?
+V stern point close 0.42 Được. Em cầm cây chổi kia nhé.
+M grin open punch 1.02 Quét xong em thấy khỏi cần viết dài.
+V flat prop wide 1.18 Chị cũng thấy lời cảm ơn này sạch sẽ hơn nhiều.
+## 171 / Quạt quay đầu lại / home / fan / ĐỪNG ĐUỔI THEO GIÓ / Người xoay cùng quạt
+M joy prop wide 0.38 Quạt này kỳ ghê, cứ quay lưng với em!
+V doubt point close 0.40 Em bấm nút cho nó đứng yên.
+M smug open close 0.40 Em thích gió tự nhiên có chuyển động.
+V flat prop insert 0.52 Sao em kéo ghế xoay vòng theo nó?
+M shock two action 0.68 Để gió đừng đi lạc.
+V stern point close 0.42 Kéo ghế vậy còn nóng hơn.
+M grin open punch 1.02 Đúng rồi. Sao em càng quạt càng mệt?
+V flat prop wide 1.18 Ngồi xuống. Để cái quạt làm phần việc của nó.
+## 172 / Áo mưa cho cây / home / plant / CÂY CŨNG CẦN UỐNG / Che kỹ quá khát nước
+M joy prop wide 0.38 Em trùm áo mưa cho cây, khỏi sợ bão!
+V doubt point close 0.40 Mưa nhẹ thôi, cây cần nước mà.
+M smug open close 0.40 Nước trời lạnh, cây dễ cảm.
+V flat prop insert 0.52 Sáng em tưới chưa?
+M shock two action 0.68 Chưa. Em sợ ướt áo mưa.
+V stern point close 0.42 Vậy cây lấy nước ở đâu?
+M grin open punch 1.02 Em chưa nghĩ tới phần đó.
+V flat prop wide 1.18 Cởi áo cho cây, rồi mặc áo vào cho em đi.
+## 173 / Nhiệt kế rất nóng / kitchen / thermometer / ĐO ĐÚNG THỨ CẦN ĐO / Sốt ruột mới là bệnh
+M joy prop wide 0.38 Chị ơi, em nóng bốn mươi độ rồi!
+V doubt point close 0.40 Em đo ở đâu?
+M smug open close 0.40 Em để nhiệt kế cạnh ly trà cho tiện.
+V flat prop insert 0.52 Vậy là ly trà đang nóng.
+M shock two action 0.68 Nhưng em thấy lo nên nóng theo.
+V stern point close 0.42 Để nguội rồi đo lại đúng cách.
+M grin open punch 1.02 Nó xuống rồi, chắc em khỏi nhanh.
+V flat prop wide 1.18 Em khỏi lo thôi. Nhớ đọc cách dùng trước đã.
+## 174 / Đêm mất điện sáng trưng / night / lamp / PIN ĐỂ DÀNH LÚC CẦN / Thử hết trước khi dùng
+V joy prop wide 0.38 Mất điện rồi, lấy đèn pin mới ra em.
+M doubt point close 0.40 Em thử từ sáng, sáng lắm chị!
+V smug open close 0.40 Sao giờ bấm không lên?
+M flat prop insert 0.52 Em bật thử liên tục để kiểm tra độ bền.
+V shock two action 0.68 Từ sáng đến giờ hả?
+M stern point close 0.42 Dạ. Em muốn chắc nó không hỏng.
+V grin open punch 1.02 Nó không hỏng, nó hết pin.
+M flat prop wide 1.18 Vậy kết luận là bền, nhưng hơi mệt.
+## 175 / Phơi đồ theo dự báo / home / shirt / NHÌN TRỜI THÊM MỘT LẦN / Mưa chưa đọc ứng dụng
+M joy prop wide 0.38 Ứng dụng báo nắng, em phơi hết áo rồi!
+V doubt point close 0.40 Em nhìn ngoài cửa sổ chưa?
+M smug open close 0.40 Có mây nhưng ứng dụng chắc hơn mắt.
+V flat prop insert 0.52 Mưa rơi lên tay em rồi kìa.
+M shock two action 0.68 Chắc mây chưa cập nhật dự báo.
+V stern point close 0.42 Mau lấy áo vào đi.
+M grin open punch 1.02 Chị chờ em gửi phản hồi cho ứng dụng.
+V flat prop wide 1.18 Lấy áo trước. Áo em đang phản hồi bằng nước rồi.
+## 176 / Cái chăn mùa nóng / night / pillow / ĐẮP HAY KHÔNG ĐẮP / Một chân thương lượng
+M joy prop wide 0.38 Đắp chăn thì nóng, bỏ ra thì thiếu cái gì đó.
+V doubt point close 0.40 Em giảm quạt xuống thử.
+M smug open close 0.40 Giảm thì em thấy hơi nóng.
+V flat prop insert 0.52 Vậy bỏ cái chăn dày ra.
+M shock two action 0.68 Bỏ thì em lại thấy mình chưa đi ngủ.
+V stern point close 0.42 Thò một chân ra cho mát đi.
+M grin open punch 1.02 Chân này lạnh, chân kia nóng thì sao?
+V flat prop wide 1.18 Cho hai chân họp với nhau. Chị đi ngủ trước.

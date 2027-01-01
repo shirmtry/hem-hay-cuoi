@@ -1,0 +1,225 @@
+## 351 / Tiệm in màu lá thật / street / printer / MÀU IN TỪ HỘP MỰC / Chiếc lá chưa thành mực
+M joy prop wide 0.34 Em mang màu xanh tới rồi.
+V doubt point close 0.37 Đó là chiếc lá thật mà.
+M smug open insert 0.42 Máy lấy màu này in nhé.
+V flat prop close 0.48 Máy cần đúng loại hộp mực.
+M shock two action 0.65 Vậy lá chỉ làm mẫu thôi?
+V stern point close 0.40 Đúng, để mình chọn màu gần.
+M grin open punch 0.96 Em cứ tưởng cây cung cấp mực.
+V flat prop wide 1.12 Cây cung cấp bóng mát cho mình đợi in.
+## 352 / Tiệm giặt treo nhãn trước / street / shirt / ĐỒ KHÔ RỒI MỚI GẤP / Tấm nhãn sạch thay ca
+V joy prop wide 0.34 Áo này giặt rồi hả em?
+M doubt point close 0.37 Em mới treo nhãn hoàn thành.
+V smug open insert 0.42 Nhưng áo vẫn còn vết bẩn.
+M flat prop close 0.48 Em làm giấy tờ trước thôi.
+V shock two action 0.65 Người nhận sẽ hiểu nhầm đấy.
+M stern point close 0.40 Vậy nhãn chạy nhanh hơn áo.
+V grin open punch 0.96 Làm xong mới ghi hoàn thành.
+M flat prop wide 1.12 Dạ, áo không sạch bằng một tờ giấy.
+## 353 / Cúc áo đủ màu mới / home / shirt / CHỌN CÚC VỪA KHUY / Đẹp mà chưa chui lọt
+M joy prop wide 0.34 Cúc mới đẹp chưa chị?
+V doubt point close 0.37 Đẹp, em cài thử đi.
+M smug open insert 0.42 Nó hơi ngại cái khuy.
+V flat prop close 0.48 Vì cúc lớn hơn khuy rồi.
+M shock two action 0.65 Em chọn theo màu sắc.
+V stern point close 0.40 Chọn đúng cỡ rồi chọn màu.
+M grin open punch 0.96 Vậy áo cần vừa trước đẹp.
+V flat prop wide 1.12 Ừ, chị muốn mặc được chứ không chỉ ngắm.
+## 354 / Bó hoa có mặt trước / market / plant / BUỘC XONG NHÌN QUANH BÓ / Chỉ đẹp từ một hướng
+V joy prop wide 0.34 Bó này phía sau toàn giấy.
+M doubt point close 0.37 Em tối ưu góc chụp.
+V smug open insert 0.42 Người nhận xoay bó hoa mà.
+M flat prop close 0.48 Vậy em ghi mặt trước nhé?
+V shock two action 0.65 Hay mình xếp hoa đều quanh.
+M stern point close 0.40 Thế góc nào cũng chụp được.
+V grin open punch 0.96 Và người nhận ngắm thoải mái.
+M flat prop wide 1.12 Dạ, bó hoa vừa hết phụ thuộc máy ảnh.
+## 355 / Tiệm vá dép giữ dấu / street / shoe / ĐÁNH DẤU CẢ HAI CHIẾC / Một chiếc nhận tên
+M doubt prop wide 0.34 Em ghi tên không sợ lẫn.
+V joy point close 0.37 Chiếc bên kia mang tên ai?
+M worry open insert 0.42 Em chỉ ghi một chiếc thôi.
+V calm prop close 0.48 Còn lại mười chiếc giống nhau.
+M shock two action 0.65 Mình cho chúng đứng cạnh nhau.
+V smug point close 0.40 Lúc sửa phải tách ra mà.
+M joy open punch 0.96 Vậy mỗi chiếc cần danh tính.
+V grin prop wide 1.12 Đúng, ghi kín đáo cả đôi giúp chị.
+## 356 / Bảng giá phông quá bay / market / sign / DỄ ĐỌC RỒI HÃY ĐẸP / Số tám mặc áo hoa
+V joy prop wide 0.34 Khách hỏi ba hay tám kìa.
+M doubt point close 0.37 Em vẽ số có hoa lá.
+V smug open insert 0.42 Hoa che mất vòng dưới rồi.
+M flat prop close 0.48 Vậy tám đang giả làm ba.
+V shock two action 0.65 Mình viết lại nét rõ nhé.
+M stern point close 0.40 Em để hoa ra góc bảng.
+V grin open punch 0.96 Đẹp hơn mà vẫn đọc được.
+M flat prop wide 1.12 Dạ, con số vừa được trả lại khuôn mặt.
+## 357 / Gói quà dây dài hơn quà / market / box / THẮT NƠ VỪA TAY MỞ / Món quà nằm sau bảy nút
+M joy prop wide 0.34 Quà em chắc lắm chị.
+V doubt point close 0.37 Em thắt bao nhiêu nút vậy?
+M smug open insert 0.42 Bảy nút, mỗi nút một tình cảm.
+V flat prop close 0.48 Chị tìm mãi không mở được.
+M shock two action 0.65 Tình cảm hơi bền hả chị?
+V stern point close 0.40 Mình giữ nơ, bớt nút nhé.
+M grin open punch 0.96 Dạ, để niềm vui ra ngoài.
+V flat prop wide 1.12 Chứ quà không thể ở mãi trong lời buộc.
+## 358 / Dấu đóng chưa có mực / office / card / KIỂM TRA TRÊN GIẤY NHÁP / Xác nhận bằng tiếng cộp
+V joy prop wide 0.34 Giấy này chưa thấy dấu.
+M doubt point close 0.37 Em đóng nghe cộp rất rõ.
+V smug open insert 0.42 Người đọc đâu nghe tiếng lúc đó.
+M flat prop close 0.48 Vậy phải gửi kèm âm thanh?
+V shock two action 0.65 Chấm mực rồi thử giấy nháp.
+M stern point close 0.40 Ồ, tên quán hiện ra rồi.
+V grin open punch 0.96 Giờ giấy mới có bằng chứng.
+M flat prop wide 1.12 Dạ, tiếng chăm chỉ chưa thay được kết quả.
+## 359 / Thiệp cảm ơn in hai tên / office / mail / KIỂM TRA TÊN NGƯỜI NHẬN / Khách nào cũng thành cô Mơ
+M joy prop wide 0.34 Em sửa tên trên thiệp rồi.
+V doubt point close 0.37 Mặt sau vẫn kính gửi Mơ.
+M smug open insert 0.42 Em tưởng chỉ sửa mặt trước.
+V flat prop close 0.48 Khách sẽ tưởng chị nhận hết.
+M shock two action 0.65 Vậy chị được cảm ơn nhiều.
+V stern point close 0.40 Nhưng khách cần đúng tên họ.
+M grin open punch 0.96 Em kiểm tra cả hai mặt nhé.
+V flat prop wide 1.12 Và đọc thử trước khi bỏ vào phong bì.
+## 360 / Đặt lịch cho chiếc ghế / street / chair / ĐẶT GIỜ THEO NGƯỜI ĐẾN / Đồ vật kín lịch cả ngày
+V doubt prop wide 0.34 Ba giờ ai tới hả em?
+M joy point close 0.37 Ghế số hai được đặt rồi.
+V worry open insert 0.42 Chị hỏi tên người tới.
+M calm prop close 0.48 Em chỉ ghi tên chiếc ghế.
+V shock two action 0.65 Vậy gọi nhắc hẹn cho ai?
+M smug point close 0.40 Để em hỏi ghế thử.
+V joy open punch 0.96 Ghế không cầm điện thoại đâu.
+M grin prop wide 1.12 Dạ, em bổ sung phần khách vào lịch.
+## 361 / Giấy biên nhận gấp thuyền / office / mail / GIỮ PHẲNG PHẦN THÔNG TIN / Số đơn nằm dưới đáy thuyền
+M joy prop wide 0.34 Em giữ phiếu rất cẩn thận.
+V doubt point close 0.37 Sao phiếu thành con thuyền?
+M smug open insert 0.42 Để nhìn phát nhận ra ngay.
+V flat prop close 0.48 Số đơn nằm trong nếp gấp.
+M shock two action 0.65 Em mở ra hơi lâu.
+V stern point close 0.40 Giữ giấy phẳng dễ dùng hơn.
+M grin open punch 0.96 Vậy thuyền tạm lên bờ.
+V flat prop wide 1.12 Chị đợi em trải lại hành trình số đơn.
+## 362 / Đơn hàng có hai chữ ký / office / pen / ĐÚNG NGƯỜI MỚI KÝ / Chữ đẹp nhận nhầm việc
+V joy prop wide 0.34 Sao hai ô đều chữ Mít?
+M doubt point close 0.37 Em điền cho giấy đẹp.
+V smug open insert 0.42 Em giao hay em nhận hàng?
+M flat prop close 0.48 Dạ, em chỉ ngồi giữ bàn.
+V shock two action 0.65 Vậy đâu ký thay cả hai.
+M stern point close 0.40 Em tưởng ô trống cần giúp.
+V grin open punch 0.96 Có ô phải chờ đúng người.
+M flat prop wide 1.12 Dạ, em để khoảng trống làm đúng việc.
+## 363 / Giỏ hàng số lượng mặc định / market / phone / XEM LẠI SỐ LƯỢNG / Một lần bấm thành mười cái
+M joy prop wide 0.34 Khăn em mua tới rồi.
+V doubt point close 0.37 Sao có cả chồng vậy?
+M smug open insert 0.42 Em chỉ bấm mua một lần.
+V flat prop close 0.48 Số lượng đang ghi mười kìa.
+M shock two action 0.65 Một nút mà nhiều khăn thế.
+V stern point close 0.40 Mình xem trước khi xác nhận.
+M grin open punch 0.96 Để em hỏi đổi số lượng.
+V flat prop wide 1.12 Lần sau cái nhìn cần đi trước cái bấm.
+## 364 / Ảnh sản phẩm thêm bóng / market / camera / ẢNH PHẢI THẤY RÕ MÓN / Chiếc cốc sau màn sương
+V joy prop wide 0.34 Trong ảnh em bán thứ gì?
+M doubt point close 0.37 Chiếc cốc, có sương nghệ thuật.
+V smug open insert 0.42 Chị chỉ thấy mảng trắng.
+M flat prop close 0.48 Em thêm hiệu ứng huyền bí.
+V shock two action 0.65 Khách cần biết hình cái cốc.
+M stern point close 0.40 Vậy em chụp rõ một tấm.
+V grin open punch 0.96 Đúng, rồi thêm ảnh sáng tạo.
+M flat prop wide 1.12 Dạ, sản phẩm được ra chào trước làn sương.
+## 365 / Giao đúng tầng số nhà / street / box / ĐỌC ĐỦ ĐỊA CHỈ / Tầng ba không phải nhà ba
+M doubt prop wide 0.34 Em tới số ba rồi.
+V joy point close 0.37 Nhãn ghi tầng ba nhà tám.
+M worry open insert 0.42 Sao có hai con số vậy?
+V calm prop close 0.48 Một số nhà, một số tầng.
+M shock two action 0.65 Em tưởng chúng chọn một thôi.
+V smug point close 0.40 Đọc cả dòng rồi đối chiếu.
+M joy open punch 0.96 Vậy hộp đi thêm năm nhà.
+V grin prop wide 1.12 Và lên đúng tầng sau khi tìm đúng cửa.
+## 366 / Tem hàng dễ vỡ ở trong / street / box / DÁN CẢNH BÁO BÊN NGOÀI / Chiếc hộp tự biết bí mật
+V joy prop wide 0.34 Nhãn dễ vỡ em dán đâu?
+M doubt point close 0.37 Bên trong cho khỏi ướt.
+V smug open insert 0.42 Người bê ngoài sao biết?
+M flat prop close 0.48 Chiếc hộp biết rõ rồi.
+V shock two action 0.65 Hộp không nhắc được người giao.
+M stern point close 0.40 Vậy em dán thêm bên ngoài.
+V grin open punch 0.96 Đúng, bọc nhãn nếu cần nhé.
+M flat prop wide 1.12 Dạ, lời nhắc phải tới mắt người cầm.
+## 367 / Quầy thu ngân thiếu túi / market / bag / HỎI KHÁCH CẦN TÚI KHÔNG / Câu trả lời nói trước câu hỏi
+M joy prop wide 0.34 Em chuẩn bị túi hết rồi.
+V doubt point close 0.37 Khách có thể mang túi riêng.
+M smug open insert 0.42 Nhưng em sắp đủ mỗi phần.
+V flat prop close 0.48 Hỏi trước sẽ bớt dùng túi.
+M shock two action 0.65 Vậy em tập câu hỏi nhé.
+V stern point close 0.40 Chị cần túi không hả chị?
+M grin open punch 0.96 Chị có giỏ đây, cảm ơn.
+V flat prop wide 1.12 Dạ, chiếc túi được nghỉ một ca.
+## 368 / Thẻ nhân viên mặt sau / cafe / card / ĐEO TÊN HƯỚNG RA NGOÀI / Tên người ở gần ngực
+V joy prop wide 0.34 Khách không biết gọi em gì.
+M doubt point close 0.37 Em đeo thẻ đây mà chị.
+V smug open insert 0.42 Mặt tên quay vào người rồi.
+M flat prop close 0.48 Để em nhớ mình đi làm.
+V shock two action 0.65 Khách mới cần đọc tên em.
+M stern point close 0.40 Vậy em nhớ bằng trí nhớ.
+V grin open punch 0.96 Ừ, xoay bảng ra ngoài nhé.
+M flat prop wide 1.12 Dạ, hôm nay tên em bắt đầu phục vụ.
+## 369 / Danh thiếp ghi quá đủ / office / card / THÔNG TIN CHÍNH THẬT RÕ / Số điện thoại phải tìm đường
+M joy prop wide 0.34 Danh thiếp kể đủ đời em.
+V doubt point close 0.37 Số điện thoại nằm đâu vậy?
+M smug open insert 0.42 Sau đoạn em học mẫu giáo.
+V flat prop close 0.48 Người ta cần gọi em trước.
+M shock two action 0.65 Vậy đời em hơi dài dòng.
+V stern point close 0.40 Giữ tên, nghề, số liên lạc.
+M grin open punch 0.96 Còn chuyện mẫu giáo cất đâu?
+V flat prop wide 1.12 Để dành lúc người ta gọi hỏi thăm.
+## 370 / Báo giá có dấu sao / office / sign / GHI RÕ PHẦN ĐÃ BAO GỒM / Ngôi sao đòi chú thích
+V doubt prop wide 0.34 Dấu sao này dẫn tới đâu?
+M joy point close 0.37 Tới chỗ bảng nhìn đẹp.
+V worry open insert 0.42 Khách tưởng có điều kiện thêm.
+M calm prop close 0.48 Em chỉ thích bầu trời sao.
+V shock two action 0.65 Để sao sang phần trang trí.
+M smug point close 0.40 Vậy bảng giá trở về mặt đất.
+V joy open punch 0.96 Giá rõ thì khách dễ chọn.
+M grin prop wide 1.12 Dạ, em cho sao đứng ngoài con số.
+## 371 / Khuyến mãi hết giấy nháp / cafe / printer / IN THỬ MỘT TỜ / Một lỗi đi khắp hẻm
+M joy prop wide 0.34 Em in đủ trăm tờ rồi.
+V doubt point close 0.37 Ngày mở bán ghi hôm qua.
+M smug open insert 0.42 Em quên sửa mẫu thử.
+V flat prop close 0.48 Sao chưa in một tờ kiểm tra?
+M shock two action 0.65 Em muốn làm nhanh cả lượt.
+V stern point close 0.40 Giờ phải sửa cả trăm tờ.
+M grin open punch 0.96 Dạ, em trả tốc độ về bước đầu.
+V flat prop wide 1.12 Một lần đọc có thể cứu cả chồng giấy.
+## 372 / Khăn trải bàn theo chiều / cafe / shirt / THỬ TRẢI TRƯỚC KHI MAY / Hoa văn nhìn lên trần
+V joy prop wide 0.34 Khăn này thừa một bên.
+M doubt point close 0.37 Em xoay để hoa đứng thẳng.
+V smug open insert 0.42 Nhưng bàn dài theo hướng kia.
+M flat prop close 0.48 Vậy hoa và bàn bất đồng.
+V shock two action 0.65 Mình đo cả dài lẫn rộng.
+M stern point close 0.40 Em mới đo vẻ đẹp thôi.
+V grin open punch 0.96 Thử vải trước khi cắt nhé.
+M flat prop wide 1.12 Dạ, hoa cần vừa nhà rồi mới đứng đẹp.
+## 373 / Thẻ tích lượt cho cái kéo / street / scissors / GHI LƯỢT KHÁCH QUAY LẠI / Công cụ thành khách quen
+M joy prop wide 0.34 Hôm nay ba trăm lượt khách!
+V doubt point close 0.37 Tiệm mình có ba người thôi.
+M smug open insert 0.42 Em nghe kéo cắt ba trăm lần.
+V flat prop close 0.48 Lượt cắt khác lượt khách.
+M shock two action 0.65 Vậy cây kéo làm việc giỏi.
+V stern point close 0.40 Đúng, nhưng sổ cần đếm người.
+M grin open punch 0.96 Em tách cột cho công cụ nhé.
+V flat prop wide 1.12 Được, kéo xứng đáng nhận lời cảm ơn.
+## 374 / Quầy tư vấn có câu hỏi / market / sign / HỎI NHU CẦU TRƯỚC / Bài giới thiệu hụt món
+V joy prop wide 0.34 Khách hỏi gì mà em nói lâu?
+M doubt point close 0.37 Em giới thiệu bình năm phút.
+V smug open insert 0.42 Bác ấy cần mỗi chiếc nắp.
+M flat prop close 0.48 Em chưa tới phần lắng nghe.
+V shock two action 0.65 Phần đó nên đứng đầu.
+M stern point close 0.40 Vậy em đổi thứ tự bài nói.
+V grin open punch 0.96 Chào bác, bác cần gì ạ?
+M flat prop wide 1.12 Đúng rồi, nắp bình vừa được có cơ hội.
+## 375 / Tiệm nhỏ giữ lời hẹn / cafe / clock / HẸN ĐÚNG KHẢ NĂNG / Năm phút cần đủ việc
+M doubt prop wide 0.34 Đơn nào em cũng hẹn năm phút.
+V joy point close 0.37 Có đơn may cần cả buổi.
+M worry open insert 0.42 Em muốn khách thấy nhanh.
+V calm prop close 0.48 Nhanh trên lời hẹn thôi mà.
+M shock two action 0.65 Vậy em báo lại cho khách.
+V smug point close 0.40 Nói rõ khi nào xong nhé.
+M joy open punch 0.96 Dạ, chậm đúng giờ hơn nhanh hụt hẹn.
+V grin prop wide 1.12 Chị pha trà để em gọi từng người.

@@ -1,0 +1,225 @@
+## 301 / Khuôn bánh ăn được / kitchen / cake / NHẤC KHUÔN TRƯỚC KHI NƯỚNG / Chiếc khung ở lại quá lâu
+M joy prop wide 0.34 Bánh em có viền sáng bóng.
+V doubt point close 0.37 Em để khuôn trên khay à?
+M smug open insert 0.42 Để giữ hình ngôi sao.
+V flat prop close 0.48 Tạo hình xong phải nhấc ra.
+M shock two action 0.65 Vậy sao không đi cùng bánh?
+V stern point close 0.40 Vì khách ăn bánh, đâu ăn khuôn.
+M grin open punch 0.96 Em tháo phụ kiện ngay.
+V flat prop wide 1.12 Nhớ chờ nguội và mang găng nhé.
+## 302 / Túi bắt kem viết nháp / kitchen / cake / THỬ NÉT TRÊN ĐĨA / Tên dài hết mặt bánh
+V joy prop wide 0.34 Sao chữ nhỏ dần thế?
+M doubt point close 0.37 Em sắp viết hết lời chúc.
+V smug open insert 0.42 Còn tên cô Sáu ở đâu?
+M flat prop close 0.48 Em chừa một góc tí xíu.
+V shock two action 0.65 Lời chúc dài hơn cái bánh.
+M stern point close 0.40 Vậy em viết tên lên đĩa.
+V grin open punch 0.96 Thử bố cục trên giấy trước.
+M flat prop wide 1.12 Dạ, bánh không có nút xuống dòng.
+## 303 / Bột áo cho cái bàn / kitchen / bread / RẮC VỪA ĐỦ CHỐNG DÍNH / Cái bàn mặc quá dày
+M joy prop wide 0.34 Em cho bột mặc áo rồi.
+V doubt point close 0.37 Sao bàn trắng hết thế?
+M smug open insert 0.42 Trời lạnh, em cho áo dày.
+V flat prop close 0.48 Bột áo để khỏi dính thôi.
+M shock two action 0.65 Vậy bàn em hơi ấm quá.
+V stern point close 0.40 Gạt bớt phần thừa nhé.
+M grin open punch 0.96 Mình còn thấy khối bột rồi.
+V flat prop wide 1.12 Đúng, nhân vật chính vừa xuất hiện lại.
+## 304 / Rây bột giữ hạt to / kitchen / box / PHẦN MỊN RƠI XUỐNG / Kết quả nằm dưới rây
+V joy prop wide 0.34 Bột đã rây xong chưa?
+M doubt point close 0.37 Còn được có chút này.
+V smug open insert 0.42 Bột mịn ở bát dưới kia.
+M flat prop close 0.48 Em tưởng phần đó rơi mất.
+V shock two action 0.65 Mình cần chính phần mịn.
+M stern point close 0.40 Vậy rây chọn ngược em nghĩ.
+V grin open punch 0.96 Đổ phần vón riêng ra nhé.
+M flat prop wide 1.12 Dạ, kết quả tốt không phải thứ bị giữ lại.
+## 305 / Bánh cuộn nhiều lớp giấy / kitchen / bread / BỎ TỜ LÓT KHI CUỘN / Lớp nhân biết sột soạt
+M doubt prop wide 0.34 Bánh cuộn tròn đều chưa chị?
+V joy point close 0.37 Đều, nhưng sao có tiếng giấy?
+M worry open insert 0.42 Em giữ nguyên tấm lót.
+V calm prop close 0.48 Giấy lót cần bóc ra trước.
+M shock two action 0.65 Vậy đây là lớp ngoài hả?
+V smug point close 0.40 Lớp ngoài để bỏ, em ơi.
+M joy open punch 0.96 Em cuộn lại từ đầu nhé.
+V grin prop wide 1.12 Lần này giữ vị ngon, bỏ phần bao bì.
+## 306 / Hũ đường đổi chỗ muối / kitchen / card / DÁN NHÃN THEO THỨ BÊN TRONG / Tên đẹp chưa đúng vị
+V joy prop wide 0.34 Sao hũ đường ghi muối?
+M doubt point close 0.37 Em sắp nhãn theo màu.
+V smug open insert 0.42 Gia vị đâu đi theo nhãn.
+M flat prop close 0.48 Nhìn kệ bây giờ đẹp hơn.
+V shock two action 0.65 Nhưng nấu ăn sẽ nhầm hết.
+M stern point close 0.40 Vậy đẹp làm món ăn rối.
+V grin open punch 0.96 Mình kiểm tra rồi dán đúng.
+M flat prop wide 1.12 Dạ, màu sắc đứng sau vị thật.
+## 307 / Đồng hồ ướp chạy quanh / kitchen / clock / ĐẶT GIỜ RỒI CHỜ / Đổi phút không đổi vị
+M joy prop wide 0.34 Món này ướp xong rồi.
+V doubt point close 0.37 Mới được hai phút mà.
+M smug open insert 0.42 Em vặn đồng hồ về không.
+V flat prop close 0.48 Gia vị đâu theo kim đồng hồ.
+M shock two action 0.65 Vậy em vừa quay thời gian giả.
+V stern point close 0.40 Mình chờ đủ rồi nấu nhé.
+M grin open punch 0.96 Trong lúc chờ em rửa rau.
+V flat prop wide 1.12 Đó mới là cách tiết kiệm thời gian thật.
+## 308 / Rau cuốn dài hơn đĩa / kitchen / bread / CUỐN VỪA TAY CẦM / Một cuốn cần hai người
+V joy prop wide 0.34 Sao cuốn dài cả bàn?
+M doubt point close 0.37 Em gộp mười cuốn làm một.
+V smug open insert 0.42 Ai cầm nổi để ăn đây?
+M flat prop close 0.48 Mình ngồi hai đầu chị.
+V shock two action 0.65 Thế phần giữa dành cho ai?
+M stern point close 0.40 Dành người phụ nâng lên.
+V grin open punch 0.96 Cắt thành miếng nhỏ nhé.
+M flat prop wide 1.12 Dạ, tiện cho người làm chưa chắc tiện người ăn.
+## 309 / Mứt chờ nhãn khô / kitchen / card / ĐÓNG HŨ TRƯỚC DÁN SAU / Tờ nhãn ngọt hơn dự kiến
+M joy prop wide 0.34 Nhãn mứt em tự viết.
+V doubt point close 0.37 Sao chữ dính đầy đường?
+M smug open insert 0.42 Em dán trước cho nhanh.
+V flat prop close 0.48 Rót mứt xong hãy dán nhãn.
+M shock two action 0.65 Vậy nhãn em được nếm trước.
+V stern point close 0.40 Khăn sạch ở cạnh em kìa.
+M grin open punch 0.96 Em lau rồi dán lại nhé.
+V flat prop wide 1.12 Nhớ để hũ sạch khô thì chữ mới bền.
+## 310 / Cơm nắm theo hình mẫu / kitchen / rice / NẮM VỪA MỘT PHẦN / Núi nhỏ ăn cả buổi
+V doubt prop wide 0.34 Đây là cơm nắm à?
+M joy point close 0.37 Dạ, em mô phỏng ngọn núi.
+V worry open insert 0.42 Nó to bằng cái nồi.
+M calm prop close 0.48 Trong ảnh núi còn to hơn.
+V shock two action 0.65 Mình cần vừa tay người ăn.
+M smug point close 0.40 Vậy em làm núi con nhé.
+V joy open punch 0.96 Chia ra sáu phần trước.
+M grin prop wide 1.12 Dạ, phong cảnh cũng cần chia khẩu phần.
+## 311 / Bánh quy có số thứ tự / kitchen / cake / GHI SỐ TRÊN KHAY / Mẻ bánh toàn số một
+M joy prop wide 0.34 Em làm bánh theo số.
+V doubt point close 0.37 Sao cái nào cũng số một?
+M smug open insert 0.42 Em mới có khuôn này.
+V flat prop close 0.48 Vậy đếm thế nào cho đúng?
+M shock two action 0.65 Cứ cộng từng số một.
+V stern point close 0.40 Em làm toán trước bữa trà à?
+M grin open punch 0.96 Ít nhất không quên đơn vị.
+V flat prop wide 1.12 Chị đếm chiếc, em pha trà giúp nhé.
+## 312 / Mùi thơm đi qua cửa / kitchen / fan / QUẠT CHO THOÁNG BẾP / Quảng cáo tới trước bánh
+V joy prop wide 0.34 Sao ngoài cửa đông vậy?
+M doubt point close 0.37 Em quảng cáo bằng mùi bánh.
+V smug open insert 0.42 Bánh vẫn còn đang nướng.
+M flat prop close 0.48 Khách tới sớm vì tò mò.
+V shock two action 0.65 Em báo thời gian chờ chưa?
+M stern point close 0.40 Em quên mùi không nói giờ.
+V grin open punch 0.96 Treo bảng giờ ra lò nhé.
+M flat prop wide 1.12 Dạ, quảng cáo thơm vẫn cần thông tin.
+## 313 / Đĩa trang trí toàn lá / kitchen / bread / TRANG TRÍ SAU MÓN CHÍNH / Nhân vật chính bị che
+M joy prop wide 0.34 Đĩa này đẹp như vườn.
+V doubt point close 0.37 Bánh ở chỗ nào vậy?
+M smug open insert 0.42 Dưới lớp lá thứ ba.
+V flat prop close 0.48 Khách cần ăn bánh trước.
+M shock two action 0.65 Em xây không gian xanh.
+V stern point close 0.40 Mình giữ vài lá thôi nhé.
+M grin open punch 0.96 Ồ, bánh nhìn vui hẳn.
+V flat prop wide 1.12 Vì cuối cùng nó được lên sân khấu.
+## 314 / Nồi hấp gói lời nhắn / kitchen / pot / LỜI NHẮN ĐỂ NGOÀI NỒI / Chữ tan theo hơi nước
+V joy prop wide 0.34 Bánh hấp bao lâu nữa?
+M doubt point close 0.37 Để em đọc giấy nhắc.
+V smug open insert 0.42 Chữ nhòe hết rồi em.
+M flat prop close 0.48 Em đặt ngay cạnh hơi nước.
+V shock two action 0.65 Hẹn giờ ở chỗ khô nhé.
+M stern point close 0.40 Vậy giấy hết chịu áp lực.
+V grin open punch 0.96 Em nhớ thời gian bắt đầu không?
+M flat prop wide 1.12 Có, em ghi trong sổ ngoài bếp. May quá!
+## 315 / Cắt sợi bằng ánh mắt / kitchen / scissors / ĐO NHẸ RỒI CẮT / Sợi dài đứng riêng
+M doubt prop wide 0.34 Sợi em có nhiều phong cách.
+V joy point close 0.37 Sợi này dài bằng ba sợi.
+M worry open insert 0.42 Đó là bản đặc biệt.
+V calm prop close 0.48 Nấu sẽ chín khác nhau đấy.
+M shock two action 0.65 Vậy phong cách cần thống nhất.
+V smug point close 0.40 Mình cắt cùng một độ dài.
+M joy open punch 0.96 Em giữ bản đặc biệt chụp ảnh.
+V grin prop wide 1.12 Chụp xong cắt lại cho cả nồi ngon.
+## 316 / Nước chấm ở đĩa phẳng / kitchen / pot / CHỌN BÁT CÓ LÒNG / Trang trí chảy ra mép
+V joy prop wide 0.34 Sao nước chấm ra bàn?
+M doubt point close 0.37 Em chọn đĩa phẳng cho đẹp.
+V smug open insert 0.42 Nó không có lòng sâu.
+M flat prop close 0.48 Nhưng màu nhìn rõ lắm.
+V shock two action 0.65 Dùng bát trong cũng thấy mà.
+M stern point close 0.40 Em ưu tiên nhầm phần nhìn.
+V grin open punch 0.96 Lấy khăn rồi đổi bát nhé.
+M flat prop wide 1.12 Dạ, cái đẹp cũng cần thành bát giữ lại.
+## 317 / Tạp dề buộc vào ghế / kitchen / shirt / BUỘC DÂY VÀO ĐÚNG CHỖ / Đầu bếp có người theo
+M joy prop wide 0.34 Có ai giữ em lại!
+V doubt point close 0.37 Đằng sau em là cái ghế.
+M smug open insert 0.42 Em chưa mời nó đi theo.
+V flat prop close 0.48 Dây tạp dề buộc chân ghế.
+M shock two action 0.65 Em buộc lúc đang ngồi.
+V stern point close 0.40 Tháo ra rồi buộc sau lưng.
+M grin open punch 0.96 Giờ em tự do nấu rồi.
+V flat prop wide 1.12 Cái ghế cũng được ở lại nghỉ.
+## 318 / Mẻ bột nở nhận phòng / kitchen / box / CHỪA CHỖ CHO BỘT NỞ / Hộp đầy cần nhà rộng
+V joy prop wide 0.34 Hộp bột sắp tràn rồi.
+M doubt point close 0.37 Em đổ đầy cho tiết kiệm.
+V smug open insert 0.42 Bột cần chỗ để nở.
+M flat prop close 0.48 Nó không báo xin thêm chỗ.
+V shock two action 0.65 Công thức có nhắc rồi đó.
+M stern point close 0.40 Em đọc thiếu đoạn không gian.
+V grin open punch 0.96 Chuyển sang hộp lớn nhé.
+M flat prop wide 1.12 Dạ, muốn lớn lên phải có chỗ thở.
+## 319 / Chanh vắt gặp rổ / kitchen / bottle / LỌC HẠT GIỮ NƯỚC / Nước cốt đi mất
+M joy prop wide 0.34 Em lọc sạch hạt rồi.
+V doubt point close 0.37 Nước chanh nằm ở đâu?
+M smug open insert 0.42 Em chỉ nhìn phần hạt.
+V flat prop close 0.48 Phải kê bát hứng bên dưới.
+M shock two action 0.65 Vậy em giữ sai kết quả.
+V stern point close 0.40 Rửa lại rồi làm mẻ khác.
+M grin open punch 0.96 Lần này em đặt bát trước.
+V flat prop wide 1.12 Chị giữ rổ, mình cùng kiểm tra nhé.
+## 320 / Tủ mát có bản đồ / kitchen / map / XẾP ĐÚNG Ô ĐÃ GHI / Bản đồ chưa theo đồ ăn
+V doubt prop wide 0.34 Sữa chua không ở ô này.
+M joy point close 0.37 Trên bản đồ ghi ở đó.
+V worry open insert 0.42 Thực tế em để ngăn trên.
+M calm prop close 0.48 Vậy tủ không theo bản đồ.
+V shock two action 0.65 Em là người xếp mà Mít.
+M smug point close 0.40 Dạ, bản đồ em đi trước.
+V joy open punch 0.96 Sửa sơ đồ sau khi xếp nhé.
+M grin prop wide 1.12 Để người tìm không cần đi thám hiểm.
+## 321 / Bánh rán chờ chụp hình / kitchen / camera / ĂN NGON KHI CÒN ẤM / Ảnh nóng bánh nguội
+M joy prop wide 0.34 Chờ chút, ảnh sắp đẹp.
+V doubt point close 0.37 Mọi người chờ mười phút rồi.
+M smug open insert 0.42 Em đổi góc sáng lần nữa.
+V flat prop close 0.48 Bánh đang nguội dần đấy.
+M shock two action 0.65 Ảnh này trông nóng lắm.
+V stern point close 0.40 Bụng chị không ăn ảnh được.
+M grin open punch 0.96 Vậy mình ăn rồi chụp kỷ niệm.
+V flat prop wide 1.12 Chụp người vui cũng đẹp như món ngon.
+## 322 / Công thức có dấu phẩy / kitchen / book / ĐỌC CẢ CÂU HƯỚNG DẪN / Một nhịp nghỉ cứu món
+V joy prop wide 0.34 Sao em vừa trộn vừa đậy?
+M doubt point close 0.37 Sách ghi trộn đều đậy nắp.
+V smug open insert 0.42 Giữa hai ý có dấu phẩy.
+M flat prop close 0.48 Em đọc nhanh nên bỏ qua.
+V shock two action 0.65 Trộn xong rồi mới đậy nhé.
+M stern point close 0.40 Vậy dấu nhỏ mà việc lớn.
+V grin open punch 0.96 Đọc lại từng bước giúp chị.
+M flat prop wide 1.12 Dạ, món ăn vừa được nghỉ lấy hơi.
+## 323 / Hũ dưa mang lịch riêng / kitchen / calendar / GHI NGÀY LÀM TỪNG HŨ / Ngày mai chưa tới trong hũ
+M joy prop wide 0.34 Em dán ngày mai lên hũ.
+V doubt point close 0.37 Hôm nay mới làm mà em.
+M smug open insert 0.42 Để em chờ tới mai mở.
+V flat prop close 0.48 Nhưng ngày làm bị ghi sai.
+M shock two action 0.65 Vậy em thêm một tờ nhắc.
+V stern point close 0.40 Ghi đúng ngày, nhắc để riêng.
+M grin open punch 0.96 Thế hũ đỡ mang hai ngày.
+V flat prop wide 1.12 Người đọc sau cũng biết mình làm lúc nào.
+## 324 / Món cuối cùng còn đĩa / kitchen / cake / GIỮ PHẦN CHO NGƯỜI DỌN / Chiếc đĩa không thay phần bánh
+V joy prop wide 0.34 Phần chị em để đâu?
+M doubt point close 0.37 Đây, chiếc đĩa đẹp nhất.
+V smug open insert 0.42 Chị hỏi phần bánh mà.
+M flat prop close 0.48 Em tưởng giữ chỗ là đủ.
+V shock two action 0.65 Chỗ ngồi không thành đồ ăn.
+M stern point close 0.40 May em còn mẻ trong hộp.
+V grin open punch 0.96 Vậy lấy một phần nhé.
+M flat prop wide 1.12 Dạ, cảm ơn phải có cả phần thật.
+## 325 / Bữa cơm không thi thố / kitchen / pot / CÙNG NẤU CÙNG ĂN / Giải thưởng trên mâm
+M doubt prop wide 0.34 Em chuẩn bị phiếu chấm món.
+V joy point close 0.37 Chị chuẩn bị hai đôi đũa.
+M worry open insert 0.42 Mình không chọn đầu bếp giỏi à?
+V calm prop close 0.48 Mình chọn ăn khi còn ấm.
+M shock two action 0.65 Vậy giải nhất trao cho ai?
+V smug point close 0.40 Người nhớ mời nhau ngồi xuống.
+M joy open punch 0.96 Mời chị ăn cơm với em.
+V grin prop wide 1.12 Em cũng ngồi đi, giải thưởng đủ hai người.

@@ -1,0 +1,522 @@
+{
+  "retired": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "removed_files": [
+    {
+      "path": "docs/assets/poster.webp",
+      "sha256": "a8149074ef42285734f63829e07911d501f907fbd3e19f3f2d45bbf0118f814b",
+      "bytes": 92126
+    },
+    {
+      "path": "docs/assets/tap-01-mat-khau-wifi.vtt",
+      "sha256": "5f5f8745c726bda68f527c78380306034c97cbb1bb7711728f866b70f19a4580",
+      "bytes": 2080
+    },
+    {
+      "path": "docs/assets/tap-02-bao-thuc-biet-dieu.vtt",
+      "sha256": "de0d989c248857811cdb98bb093b643cd9dc21165e296b769f339043dc78ff72",
+      "bytes": 1012
+    },
+    {
+      "path": "docs/assets/tap-03-ly-tra-tang-hinh.vtt",
+      "sha256": "d2337392440a08955942f332efde5e8ae0d59a45c3c60c1c03f4adb8594859bb",
+      "bytes": 870
+    },
+    {
+      "path": "docs/assets/tap-04-giao-hang-sieu-toc.vtt",
+      "sha256": "d603ec14201fa9e868817e744f7c88cc3aaaf1b36fdcb5b23ef2efd30fc6d8cc",
+      "bytes": 913
+    },
+    {
+      "path": "docs/assets/tap-05-can-dien-tu.vtt",
+      "sha256": "5c49cc51fcb79e1e2f51e2ed692f320110af803408392ec7fcbaa2018807a2fe",
+      "bytes": 884
+    },
+    {
+      "path": "docs/assets/tap-06-may-in-co-tam.vtt",
+      "sha256": "6f6b702aa138cfc33a3a24aa7654f8f9fd700bbbdba086bc41d30409f5ee7512",
+      "bytes": 894
+    },
+    {
+      "path": "docs/assets/tap-07-trung-op-la.vtt",
+      "sha256": "2f0df523af2f4856a4444febea15879c5447a72786856de613d9da2c26166137",
+      "bytes": 894
+    },
+    {
+      "path": "docs/assets/tap-08-to-ve-di-bien.vtt",
+      "sha256": "9e5a139fc0a37783ea761f48f69191efe7a52f28ba0ec0cdd03f38813d40f5b6",
+      "bytes": 908
+    },
+    {
+      "path": "docs/assets/tap-09-chup-hinh-the.vtt",
+      "sha256": "510d93c8f1ad9ed2a65ad38fb847d7418461dd55b9e71f5b8d7294dab8c1c0a6",
+      "bytes": 952
+    },
+    {
+      "path": "docs/assets/tap-10-so-no-thong-minh.vtt",
+      "sha256": "d333462de27c2592068d83f8c20c30a0da8e946a12dc925ff9704812ca5bf8e3",
+      "bytes": 877
+    },
+    {
+      "path": "docs/assets/tap-11-cay-biet-nghe.vtt",
+      "sha256": "ead680a72314d8e90333b5b8dcba3d1b7b22b18064ebe83bf04d090e8c065a29",
+      "bytes": 938
+    },
+    {
+      "path": "docs/assets/tap-12-robot-bo-viec.vtt",
+      "sha256": "e38810bbcdeb4218ca96b154d71a428e5fc7ca27529a5c92ea70b2173b30858f",
+      "bytes": 902
+    },
+    {
+      "path": "docs/assets/tap-13-tin-nhan-thoai.vtt",
+      "sha256": "67c9e7559ba460374b24ac792551f48eebf41967515cb9c036b44804d3c7fef7",
+      "bytes": 937
+    },
+    {
+      "path": "docs/assets/tap-14-bien-cam-do.vtt",
+      "sha256": "ad29c38884a4a8066e5f6de514a2d69daaad75b97cc1a23b7b2f424f9bcf94a6",
+      "bytes": 958
+    },
+    {
+      "path": "docs/assets/tap-15-mua-mot-tang-mot.vtt",
+      "sha256": "c9f7f2005de035d46e3f713f93ac081f45637540c22999a515c024a8c13842a7",
+      "bytes": 953
+    },
+    {
+      "path": "docs/assets/tap-16-noi-com-biet-doi.vtt",
+      "sha256": "df525a0db8a64f362b33e5e91badc1cfea6ee543b83356d407c11870fe1b9e2b",
+      "bytes": 971
+    },
+    {
+      "path": "docs/assets/tap-17-ban-do-tu-tin.vtt",
+      "sha256": "cf7ba9e4d4a188813524c5345b4504e2c3d6e1e01b051f2a029ba60779f5c696",
+      "bytes": 986
+    },
+    {
+      "path": "docs/assets/tap-18-quy-den.vtt",
+      "sha256": "c34c579fb401138fa1aae82553d5ab37291277f8748fb8846f421707f909caf4",
+      "bytes": 955
+    },
+    {
+      "path": "docs/assets/tap-19-hop-dong-tap-gym.vtt",
+      "sha256": "67996105fd4ac3a4d5fa05db799743f9bb4effa186109025b4649f494c06beec",
+      "bytes": 933
+    },
+    {
+      "path": "docs/assets/tap-20-khach-ban-so-ba.vtt",
+      "sha256": "0405200d73b8b324112b836ed90c783de635bc11f9d129add2cac5964129abea",
+      "bytes": 940
+    },
+    {
+      "path": "docs/media/covers/tap-02.webp",
+      "sha256": "16966693e8a0f415af7c4249c4e5197cbca822f44d5ccf66e04cd606fbcdc5a1",
+      "bytes": 89550
+    },
+    {
+      "path": "docs/media/covers/tap-03.webp",
+      "sha256": "5e426b9ab2a24967e67213f5aeb53420f36e43f196de068d54003a5a166402c8",
+      "bytes": 86912
+    },
+    {
+      "path": "docs/media/covers/tap-04.webp",
+      "sha256": "cfdea51507bd7c04a8bfc8bd7fa60f1e2bd23f8da03d7dd49e2f45f6a46d9d5c",
+      "bytes": 93026
+    },
+    {
+      "path": "docs/media/covers/tap-05.webp",
+      "sha256": "618023e75e3432ec654d559b165ae61026ea8ea44e51605b7b494d1ba38f9656",
+      "bytes": 86696
+    },
+    {
+      "path": "docs/media/covers/tap-06.webp",
+      "sha256": "30959b4e6c1f666443ef4c6b075a41e9e6ec048bb40e4a338452d2c75f8f0d85",
+      "bytes": 85626
+    },
+    {
+      "path": "docs/media/covers/tap-07.webp",
+      "sha256": "582af44d8e0de8aa89767eebb31a52e2190086d414710a9e2749c8f101e9079e",
+      "bytes": 84096
+    },
+    {
+      "path": "docs/media/covers/tap-08.webp",
+      "sha256": "3f1543269b435f9d356173dca1417bd24decd22c47fa5fea90bf0306bdec2755",
+      "bytes": 88064
+    },
+    {
+      "path": "docs/media/covers/tap-09.webp",
+      "sha256": "7e74d4466925e3366fbecbaf9765650eb03c25157fd6375a89b1dadf31471989",
+      "bytes": 86498
+    },
+    {
+      "path": "docs/media/covers/tap-10.webp",
+      "sha256": "826faa42d91574ee62f8a099c2697f05d91b92e46523150f18e911b2aa55c707",
+      "bytes": 90936
+    },
+    {
+      "path": "docs/media/covers/tap-11.webp",
+      "sha256": "2cd6592e88c458d3bbe60fa52ce6b8867123ec7e29beae955ba4e8a018a0355a",
+      "bytes": 87540
+    },
+    {
+      "path": "docs/media/covers/tap-12.webp",
+      "sha256": "8fbb2669ccbbb3edf1a17f47f2f9f8c6e81d4a92d222acde86030061737017e4",
+      "bytes": 87008
+    },
+    {
+      "path": "docs/media/covers/tap-13.webp",
+      "sha256": "fc549452b0655cc969ac281319d3da9033693b32bfea6e751abed502cc46f84c",
+      "bytes": 79710
+    },
+    {
+      "path": "docs/media/covers/tap-14.webp",
+      "sha256": "f4ba554a82ce3b4b121cfd0ce46aafc6d83ca05100defc5c033e7ed24cbf5aab",
+      "bytes": 82132
+    },
+    {
+      "path": "docs/media/covers/tap-15.webp",
+      "sha256": "aaec1ee8bf4bb93951c6ed9e63789f98b77549cdb40fc696baf116f972db1013",
+      "bytes": 88418
+    },
+    {
+      "path": "docs/media/covers/tap-16.webp",
+      "sha256": "3af667862b18d30e954fc4ce7840d52a1978bf8f56a79116675fcc8f5068e140",
+      "bytes": 94132
+    },
+    {
+      "path": "docs/media/covers/tap-17.webp",
+      "sha256": "51474949cac1481d44dcf6ad2a101b9e076910256b026233226fc3e643b4bddb",
+      "bytes": 88026
+    },
+    {
+      "path": "docs/media/covers/tap-18.webp",
+      "sha256": "375337dfeec67c56e39538dd44500a0083dcc693ad12f3f3dc94a0acd8702236",
+      "bytes": 82990
+    },
+    {
+      "path": "docs/media/covers/tap-19.webp",
+      "sha256": "fc86f761677df21b5cb24279a8558c7f584b1e6fb127648f23553bfa43b60f6e",
+      "bytes": 85254
+    },
+    {
+      "path": "docs/media/covers/tap-20.webp",
+      "sha256": "abda0450749ac5fe23ff97e97eee17355ac448f2d8bbedf717e6f3e99f24b005",
+      "bytes": 86562
+    },
+    {
+      "path": "docs/media/videos/tap-01-mat-khau-wifi.mp4",
+      "sha256": "5b03873cc2d4afa3a3b538ed9a58bab1a49d02899d16527eddb3f5db286dee57",
+      "bytes": 96514594
+    },
+    {
+      "path": "docs/media/videos/tap-02-bao-thuc-biet-dieu.mp4",
+      "sha256": "e06779c3c964d79816fa18f1ba8919f2967dff53414f93e601008f0cbe8cf245",
+      "bytes": 25679283
+    },
+    {
+      "path": "docs/media/videos/tap-03-ly-tra-tang-hinh.mp4",
+      "sha256": "b466b28b4563b310b45c606bed8ce2b031ed6a5f8895ddf7276b218feaf86047",
+      "bytes": 26573968
+    },
+    {
+      "path": "docs/media/videos/tap-04-giao-hang-sieu-toc.mp4",
+      "sha256": "b6a6719ad8f251b2a5f98b6c3d0b948502bad3782834e97a27c17ceebfbbcd54",
+      "bytes": 23229254
+    },
+    {
+      "path": "docs/media/videos/tap-05-can-dien-tu.mp4",
+      "sha256": "25637f5b8ede0a854715975fe3d1b451dc8a4050602272f67b2c6411e4363058",
+      "bytes": 23624630
+    },
+    {
+      "path": "docs/media/videos/tap-06-may-in-co-tam.mp4",
+      "sha256": "649742e3b16778535fcb38b7a08cc5d0cc376512521c6b59ee889f373cda2508",
+      "bytes": 25369446
+    },
+    {
+      "path": "docs/media/videos/tap-07-trung-op-la.mp4",
+      "sha256": "7d17f5f8b69b36e4cf4a25e8c21782febb1bfb8f7d465c52bb5ce871f1290d9f",
+      "bytes": 22776662
+    },
+    {
+      "path": "docs/media/videos/tap-08-to-ve-di-bien.mp4",
+      "sha256": "7253065f0a10c77b2c8d303e622299a28457d9dc78c4c9eed001f56bd477304d",
+      "bytes": 23962532
+    },
+    {
+      "path": "docs/media/videos/tap-09-chup-hinh-the.mp4",
+      "sha256": "911c709590c2e71f2fac67aadab7a0a70270a22b8ef7c740b05b0d7acfd653c4",
+      "bytes": 24446528
+    },
+    {
+      "path": "docs/media/videos/tap-10-so-no-thong-minh.mp4",
+      "sha256": "d0942b1c5070ca800b4bc0e1992223d8c0b7141b9cd468755cdc1771c645ba92",
+      "bytes": 25192834
+    },
+    {
+      "path": "docs/media/videos/tap-11-cay-biet-nghe.mp4",
+      "sha256": "d9ffbaa8b64f498052dea07cde202665baa6b74b06b410d63ce452bb19a949c2",
+      "bytes": 23527811
+    },
+    {
+      "path": "docs/media/videos/tap-12-robot-bo-viec.mp4",
+      "sha256": "80f9383768e254b1d4500a6fe2b9cc9cfa49fce2866822e5a4b40b59d8ea1e5c",
+      "bytes": 21159342
+    },
+    {
+      "path": "docs/media/videos/tap-13-tin-nhan-thoai.mp4",
+      "sha256": "1c8cab6db53ed96b6c6679b392d4b9f23018f9fd4dd4b92d508d55843c52eca0",
+      "bytes": 25140752
+    },
+    {
+      "path": "docs/media/videos/tap-14-bien-cam-do.mp4",
+      "sha256": "0e55ae776983e66b035c30881dba066789d3f7f850902d8ded64f495d8929713",
+      "bytes": 24581268
+    },
+    {
+      "path": "docs/media/videos/tap-15-mua-mot-tang-mot.mp4",
+      "sha256": "43f82b0885a6b2189adc721f862b01a788bafde23b888f08cac759893762e554",
+      "bytes": 26967414
+    },
+    {
+      "path": "docs/media/videos/tap-16-noi-com-biet-doi.mp4",
+      "sha256": "161f31ce17fd14ddd81989bbab60b1e8f883981a5f2f8d23f16a0d0ee89311a2",
+      "bytes": 26997819
+    },
+    {
+      "path": "docs/media/videos/tap-17-ban-do-tu-tin.mp4",
+      "sha256": "e04df62bcb042b21e9d9fe61771284b531469ce97f0b9a226ddc4937a1117751",
+      "bytes": 26274554
+    },
+    {
+      "path": "docs/media/videos/tap-18-quy-den.mp4",
+      "sha256": "6a98368c11849ad04a8ce5d1df42b33c67da5e013e915dbd4427ce8abd4e8cc9",
+      "bytes": 23133361
+    },
+    {
+      "path": "docs/media/videos/tap-19-hop-dong-tap-gym.mp4",
+      "sha256": "47f6c4fe1a8b8b21d817e4b3412e84f7442ba477d4f982ecb3a92b4110ef73a9",
+      "bytes": 23603557
+    },
+    {
+      "path": "docs/media/videos/tap-20-khach-ban-so-ba.mp4",
+      "sha256": "f93193e043688e31d4f65fdf2af7e4b48c2c1909b01d49d7bfccff30f1912fe4",
+      "bytes": 29069772
+    },
+    {
+      "path": "video/tap-01-mat-khau-wifi.mp4",
+      "sha256": "5b03873cc2d4afa3a3b538ed9a58bab1a49d02899d16527eddb3f5db286dee57",
+      "bytes": 96514594
+    },
+    {
+      "path": "video/tap-02-bao-thuc-biet-dieu.mp4",
+      "sha256": "8b6a3613643fafa10139ed80a8171d94562f2f28150fd2bf85812843487c509a",
+      "bytes": 26568005
+    },
+    {
+      "path": "video/tap-03-ly-tra-tang-hinh.mp4",
+      "sha256": "6b16479bad4eee0bff9a39bb468fff6526c538ec861396ee6811d06f5c90a855",
+      "bytes": 26725628
+    },
+    {
+      "path": "video/tap-04-giao-hang-sieu-toc.mp4",
+      "sha256": "ab46602029bd0aa3edf286abd355d17bb359eccb0f9cdbff4502312aacbf5830",
+      "bytes": 23429109
+    },
+    {
+      "path": "video/tap-05-can-dien-tu.mp4",
+      "sha256": "a6d77ed0312bfbe7c74381416b34da8402f7b51bbd95d4b54bb20409f42acd97",
+      "bytes": 24148376
+    },
+    {
+      "path": "video/tap-06-may-in-co-tam.mp4",
+      "sha256": "decf4eaa90a0bdae79d77c77a101ac0c260de72a1624abb5b61dd9848222b951",
+      "bytes": 27630714
+    },
+    {
+      "path": "video/tap-07-trung-op-la.mp4",
+      "sha256": "a7edd84d0929b6771a37640ddae7864f885c57e0219a5141f2942d9b68df9b1b",
+      "bytes": 23456943
+    },
+    {
+      "path": "video/tap-08-to-ve-di-bien.mp4",
+      "sha256": "32ae81476dc330e8994968ff616744b1f965a74d7341ae57047ac9f24c326a86",
+      "bytes": 24496064
+    },
+    {
+      "path": "video/tap-09-chup-hinh-the.mp4",
+      "sha256": "c2598ff8cb4daafe8f03fc2e020e3fbdf0e16108d2809073cdf10507735baaed",
+      "bytes": 25276219
+    },
+    {
+      "path": "video/tap-10-so-no-thong-minh.mp4",
+      "sha256": "886e0f791e583f0bb0e6e6ff171ba21eaad5d3a5bcd379a1435dc51d26c858a7",
+      "bytes": 25882821
+    },
+    {
+      "path": "video/tap-11-cay-biet-nghe.mp4",
+      "sha256": "f70e3c943f5b7838a1c34f64d1c1bfdbf8d49c114edc249007f37481b092dae8",
+      "bytes": 24403575
+    },
+    {
+      "path": "video/tap-12-robot-bo-viec.mp4",
+      "sha256": "8c1b767763c3df71e38562b6d615b853f6f4099d2cdac90e2af1d8ab92c44131",
+      "bytes": 21753172
+    },
+    {
+      "path": "video/tap-13-tin-nhan-thoai.mp4",
+      "sha256": "f2b09c2a6abdce62dbfdc93f50e3dea7eb26b61fc63342dc7398d80f6c82771a",
+      "bytes": 25149232
+    },
+    {
+      "path": "video/tap-14-bien-cam-do.mp4",
+      "sha256": "80ed968092dbd4548c9e8c4e724345f884eeae58d6fb62cbe30aa6d5ec996c9c",
+      "bytes": 25970066
+    },
+    {
+      "path": "video/tap-15-mua-mot-tang-mot.mp4",
+      "sha256": "2c0204dd8e5be4d824fc903f40f39c349eb3163a03d094fe7d815e2e92b8a451",
+      "bytes": 28155659
+    },
+    {
+      "path": "video/tap-16-noi-com-biet-doi.mp4",
+      "sha256": "675d3f3dbb92a8966ddc6d8ba96a0e0f19339393d75570ec848e17ec3b0acf62",
+      "bytes": 27260062
+    },
+    {
+      "path": "video/tap-17-ban-do-tu-tin.mp4",
+      "sha256": "146224ec0328b8fc35615eec768d8c9bffe8b48db45daaf0f57ecfdfbb01b8f9",
+      "bytes": 26320749
+    },
+    {
+      "path": "video/tap-18-quy-den.mp4",
+      "sha256": "8499c9aa4cebfe8613c49e88f5a19415f381217977dcf00677b9083433f30ff0",
+      "bytes": 23784644
+    },
+    {
+      "path": "video/tap-19-hop-dong-tap-gym.mp4",
+      "sha256": "1e367b77278076f44bc84edb03d8d837809aa9aa1b82a47b1c999a326ee77a93",
+      "bytes": 23955178
+    },
+    {
+      "path": "video/tap-20-khach-ban-so-ba.mp4",
+      "sha256": "7ac4561ae4c27994fa9de3cb90100b7dff0034f4ebe976642f77025a0b8179e1",
+      "bytes": 29428702
+    },
+    {
+      "path": "docs/assets/tap-02.webp",
+      "sha256": "ba9a052d5b6ccce4470e596d67fd412b1a0f70dee4de6973cf6ef8576b23146e",
+      "bytes": 90380
+    },
+    {
+      "path": "docs/assets/tap-03.webp",
+      "sha256": "86b41a1e15667e520776f092fff61340a1359f1d9596faa473a29ad80b261be4",
+      "bytes": 86180
+    },
+    {
+      "path": "docs/assets/tap-04.webp",
+      "sha256": "fbd3ef3715324352cc30112fd6538e3c71137acea0efa12022cee1a37665f79f",
+      "bytes": 93078
+    },
+    {
+      "path": "docs/assets/tap-05.webp",
+      "sha256": "51e31a0b2b3681024976ef28042dd0f55cc9c60cfa4457f66eb6fd255ebca2dd",
+      "bytes": 86650
+    },
+    {
+      "path": "docs/assets/tap-06.webp",
+      "sha256": "124ddee065b0028d0217b7fe1d9024df4e0d78cc0fbc4544469d8fc13326e6e3",
+      "bytes": 85814
+    },
+    {
+      "path": "docs/assets/tap-07.webp",
+      "sha256": "d87254b2baaa5459d130864b9fc3c395413759765c13b701c0cbf25b931e8871",
+      "bytes": 83922
+    },
+    {
+      "path": "docs/assets/tap-08.webp",
+      "sha256": "00bdabc129370636e10fc3c60533370f342107295a28beb9132c3d6de6a7c5ed",
+      "bytes": 87974
+    },
+    {
+      "path": "docs/assets/tap-09.webp",
+      "sha256": "e40ef9092a90fe3211aea34c305e22834ce4ced4fd07fc866a14f712bb1da276",
+      "bytes": 86680
+    },
+    {
+      "path": "docs/assets/tap-10.webp",
+      "sha256": "78edfce7fd56fe94ab02f7a29124e8fe6d40eb19fd826fa163601ddf7038ac31",
+      "bytes": 90956
+    },
+    {
+      "path": "docs/assets/tap-11.webp",
+      "sha256": "203366756bc38e5010a7e2500f3efe1f1f748caaf50429460da96c77f24a810c",
+      "bytes": 86880
+    },
+    {
+      "path": "docs/assets/tap-12.webp",
+      "sha256": "9051eeecc1bf5225b2358a6beb3b378fa88b1309f8a1507e97bfecbb237f6e95",
+      "bytes": 86990
+    },
+    {
+      "path": "docs/assets/tap-13.webp",
+      "sha256": "2ece22154d3875ec5361fdc77b07f01077b304530d18d002c7fe34370e1ca0df",
+      "bytes": 80144
+    },
+    {
+      "path": "docs/assets/tap-14.webp",
+      "sha256": "426d5f5c3ad3aa0a8943b3034e59d3ef8ef214c57f04885859aa1cf446b44305",
+      "bytes": 82240
+    },
+    {
+      "path": "docs/assets/tap-15.webp",
+      "sha256": "615198bdd877b365d2219bfaaa6e222a196a1e3e9068af3ea7c0480c257eff3b",
+      "bytes": 88378
+    },
+    {
+      "path": "docs/assets/tap-16.webp",
+      "sha256": "3ed7bcf06c80b5fa9317103f9521274f32fb2042946acd63513eb7a50a7ec2e1",
+      "bytes": 94056
+    },
+    {
+      "path": "docs/assets/tap-17.webp",
+      "sha256": "d602195d59874902c0f92c7edea788f9f1769d644ef91435560fa297efa7094a",
+      "bytes": 87826
+    },
+    {
+      "path": "docs/assets/tap-18.webp",
+      "sha256": "8048a8d50eb5641dd93f4a8f645dacfc6871cd92b566d77d67f4b4e6c67fb379",
+      "bytes": 82986
+    },
+    {
+      "path": "docs/assets/tap-19.webp",
+      "sha256": "1ad41880aa4218961dae1025e664dd45f36246707481cc0ac4bc278d05e41118",
+      "bytes": 85188
+    },
+    {
+      "path": "docs/assets/tap-20.webp",
+      "sha256": "1b58574baf3ffd214253da9685b5a2da5c6c96c1ebd7a3236a64fc5840be9452",
+      "bytes": 86594
+    }
+  ],
+  "at": "2027-01-01T22:56:06+07:00"
+}

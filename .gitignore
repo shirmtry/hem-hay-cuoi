@@ -5,9 +5,11 @@ __pycache__/
 *.log
 build/
 video/
+docs/media/
 *.mp4
 *.mkv
 *.wav
 *.mp3
 .DS_Store
 Thumbs.db
+evidence/season400/browser/*.png

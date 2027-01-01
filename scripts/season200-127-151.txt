@@ -1,0 +1,225 @@
+## 127 / Trợ lý quá thật thà / home / phone / KHÔNG CÓ VIỆC NÀO XONG / Máy không biết nể
+M joy prop wide 0.38 Em nhờ trợ lý đọc thành tích hôm nay cho chị nghe!
+V doubt point close 0.40 Nó bảo em đi được hai mươi bước.
+M smug open close 0.40 Đó mới là phần khởi động.
+V flat prop insert 0.52 Rồi mua hai ly trà, xem sáu tiếng video.
+M shock two action 0.68 Nó quên ghi em đã suy nghĩ rất nhiều.
+V stern point close 0.42 Nó còn ghi: chưa có việc nào hoàn thành.
+M grin open punch 1.02 Máy móc không hiểu nỗ lực tinh thần.
+V flat prop wide 1.18 Chị hiểu. Giờ dùng hai mươi bước nữa đi rửa ly.
+## 128 / Ảnh đại diện mới / studio / phone / NHÌN RẤT GIỐNG AI ĐÓ / Nhận nhau qua giọng nói
+M joy prop wide 0.38 Ảnh đại diện mới của em đẹp không chị?
+V doubt point close 0.40 Ai vậy? Bạn em hả?
+M smug open close 0.40 Em đó! Em chỉnh mắt to, mặt nhỏ, ria gọn.
+V flat prop insert 0.52 Sao lông màu xanh luôn rồi?
+M shock two action 0.68 Màu này đang nổi trên ứng dụng.
+V stern point close 0.42 Chị tưởng cửa hàng rau nhắn tin.
+M grin open punch 1.02 Vậy làm sao chị biết em?
+V flat prop wide 1.18 Nhìn tin xin ghi nợ là chị nhận ra ngay.
+## 129 / Bộ nhớ toàn kỷ niệm / home / phone / KHÔNG CÒN CHỖ CHỤP / Lưu cả lúc xóa
+M joy prop wide 0.38 Máy đầy rồi, em sẽ xóa bớt ảnh cũ!
+V doubt point close 0.40 Tốt. Em xóa được mấy tấm?
+M smug open close 0.40 Chưa. Em chụp màn hình trước khi xóa.
+V flat prop insert 0.52 Để làm gì?
+M shock two action 0.68 Giữ kỷ niệm những ảnh sắp mất.
+V stern point close 0.42 Vậy máy lại đầy thêm rồi.
+M grin open punch 1.02 Thế em quay video quá trình dọn cho gọn.
+V flat prop wide 1.18 Đưa máy đây. Chị cất giúp cả quá trình lẫn người dọn.
+## 130 / Sạc không dây / home / phone / ĐẶT ĐÚNG CHỖ MỚI SẠC / Xa quá thành không sạc
+M joy prop wide 0.38 Cục sạc này không cần dây, hiện đại ghê!
+V doubt point close 0.40 Em đặt điện thoại lên đế đi.
+M smug open close 0.40 Không dây thì em để trên giường được chứ?
+V flat prop insert 0.52 Nó phải chạm đúng đế mới sạc.
+M shock two action 0.68 Vậy vẫn cần đưa máy lại gần.
+V stern point close 0.42 Đúng. Bớt một sợi dây thôi.
+M grin open punch 1.02 Em tưởng bớt luôn công đi lấy máy.
+V flat prop wide 1.18 Cái chân em vẫn chưa có bản không dây đâu.
+## 131 / Mã vuông trên bàn / cafe / card / QUÉT ĐÚNG TẤM THẺ / Thực đơn thành lời chào
+M joy prop wide 0.38 Em làm mã vuông, khách quét là thấy thực đơn!
+V doubt point close 0.40 Chị quét thử xem món mới nào.
+M smug open close 0.40 Sao chị cười vậy?
+V flat prop insert 0.52 Máy mở ảnh em đang ngủ há miệng.
+M shock two action 0.68 Chết rồi, em in nhầm liên kết.
+V stern point close 0.42 Khách vẫn biết quán có gì hấp dẫn.
+M grin open punch 1.02 Có gì đâu ngoài mặt em ngủ?
+V flat prop wide 1.18 Có chỗ nghỉ rất ngon, em quảng cáo bằng mặt mình.
+## 132 / Tin nhắn trả lời sẵn / office / phone / EM ĐANG LÀM NGAY / Trả lời nhanh hơn làm
+M joy prop wide 0.38 Em cài trả lời sẵn, ai nhắn em cũng phản hồi ngay!
+V doubt point close 0.40 Sếp hỏi em nhận thêm việc được không.
+M smug open close 0.40 Máy trả lời gì?
+V flat prop insert 0.52 Em đang làm ngay, sếp cứ giao.
+M shock two action 0.68 Khoan! Câu đó dành cho việc dễ.
+V stern point close 0.42 Máy đâu có biết việc nào dễ.
+M grin open punch 1.02 Vậy em tắt trước khi sếp hỏi tiếp.
+V flat prop wide 1.18 Muộn rồi. Nó vừa nhận giúp em việc cuối tuần.
+## 133 / Đọc điều khoản / home / laptop / ĐỒNG Ý NHỚ ĐỌC / Đến cuối vẫn phải đọc
+M joy prop wide 0.38 Cài xong rồi! Em bấm đồng ý nhanh nhất nhà.
+V doubt point close 0.40 Em có đọc nó hỏi gì không?
+M smug open close 0.40 Toàn chữ dài, đọc mất thời gian.
+V flat prop insert 0.52 Sao màn hình đổi thành hình con vịt?
+M shock two action 0.68 Chắc máy muốn giống chị.
+V stern point close 0.42 Em vừa đồng ý dùng ảnh mẫu cả tháng.
+M grin open punch 1.02 Có nút quay lại không?
+V flat prop wide 1.18 Có. Nó nằm ở cuối trang điều khoản em chưa đọc.
+## 134 / Đồng hồ nhắc đứng / office / clock / ĐẾN GIỜ ĐỨNG DẬY / Đứng để ngồi tiếp
+M joy prop wide 0.38 Đồng hồ nhắc vận động là em đứng ngay!
+V doubt point close 0.40 Sao đứng lên rồi ngồi xuống liền vậy?
+M smug open close 0.40 Máy hết rung nghĩa là em đạt rồi.
+V flat prop insert 0.52 Em mới đứng được hai giây.
+M shock two action 0.68 Em ưu tiên tính chính xác.
+V stern point close 0.42 Nó nhắc đi lại cho người khỏe.
+M grin open punch 1.02 Vậy em mang đồng hồ đi một vòng.
+V flat prop wide 1.18 Nhớ mang theo cả người em nữa nha.
+## 135 / Tai nghe chống việc / office / phone / NGHE ĐƯỢC TIẾNG GÌ / Tiếng ăn vẫn lọt qua
+M joy prop wide 0.38 Tai nghe em chặn hết âm thanh, chị gọi cũng vô ích.
+V doubt point close 0.40 Vậy chị mang bánh này cho người khác nhé.
+M smug open close 0.40 Khoan! Bánh gì chị?
+V flat prop insert 0.52 Ủa, em nghe được à?
+M shock two action 0.68 Tiếng bánh thuộc tần số đặc biệt.
+V stern point close 0.42 Thế tiếng nhờ dọn bàn thuộc tần số nào?
+M grin open punch 1.02 Tần số em chưa cập nhật.
+V flat prop wide 1.18 Tháo tai nghe ra. Chị cập nhật bằng cây chổi.
+## 136 / Dự báo trong nhà / home / thermometer / NẮNG Ở NGOÀI CỬA / Máy đo đúng chỗ đặt
+M joy prop wide 0.38 Hôm nay nóng ba mươi tám độ, em mặc mát nhé!
+V doubt point close 0.40 Ngoài kia ai cũng khoác áo.
+M smug open close 0.40 Nhiệt kế không biết nói dối.
+V flat prop insert 0.52 Em để nhiệt kế ở đâu?
+M shock two action 0.68 Ngay cạnh nồi nước đang sôi.
+V stern point close 0.42 Nó đo cái bếp, không đo ngoài trời.
+M grin open punch 1.02 Vậy chị mang cái bếp ra cửa thử.
+V flat prop wide 1.18 Mang áo vào trước đi. Nhiệt kế không hắt hơi hộ em.
+## 137 / Mua đồ lúc nửa đêm / night / phone / SÁNG MAI HẴNG BẤM / Giảm giá tăng buồn ngủ
+M joy prop wide 0.38 Đúng nửa đêm em chốt đơn, giá rẻ lắm!
+V doubt point close 0.40 Em định mua thứ gì?
+M smug open close 0.40 Cà phê, gối, đồng hồ báo thức.
+V flat prop insert 0.52 Mua cà phê để thức săn gối à?
+M shock two action 0.68 Gối giúp em ngủ sau khi săn.
+V stern point close 0.42 Rồi đồng hồ làm gì?
+M grin open punch 1.02 Đánh thức em săn đợt tiếp theo.
+V flat prop wide 1.18 Chị tắt mạng nhé. Khỏi mua cả ba món.
+## 138 / Tìm điện thoại bằng đèn / night / phone / TÌM Ở CHỖ ĐANG CẦM / Đèn soi ra sự thật
+M joy prop wide 0.38 Chị né ra cho em soi, điện thoại mất rồi!
+V doubt point close 0.40 Em đang dùng đèn gì vậy?
+M smug open close 0.40 Đèn pin. Em soi cả dưới ghế rồi.
+V flat prop insert 0.52 Đèn pin đó nằm ở đâu?
+M shock two action 0.68 Trong điện thoại chứ đâu chị.
+V stern point close 0.42 Vậy em đang cầm cái gì?
+M grin open punch 1.02 À! Em tìm được rồi! Công chị lớn ghê.
+V flat prop wide 1.18 Chị chỉ đứng yên, công của cái đèn đó.
+## 139 / Ứng dụng đếm việc / office / laptop / ĐÁNH DẤU SAU KHI XONG / Danh sách của danh sách
+M joy prop wide 0.38 Ứng dụng báo em hoàn thành mười việc hôm nay!
+V doubt point close 0.40 Kể chị ba việc xem.
+M smug open close 0.40 Tạo danh sách, đặt tên, đổi màu danh sách.
+V flat prop insert 0.52 Còn bảy việc kia?
+M shock two action 0.68 Chọn biểu tượng, chỉnh chữ, thêm lời nhắc.
+V stern point close 0.42 Có việc nào nằm ngoài ứng dụng không?
+M grin open punch 1.02 Có. Tải ứng dụng nữa chị.
+V flat prop wide 1.18 Vậy việc thứ mười một là gấp máy và làm thật.
+## 140 / Bản sao trong mây / home / laptop / SAO LƯU ĐÚNG TỆP / Rỗng cũng được hai bản
+M joy prop wide 0.38 Máy có hỏng em cũng không sợ, em sao lưu rồi!
+V doubt point close 0.40 Mở bản sao chị xem bài của em.
+M smug open close 0.40 Sao trang giấy trắng tinh vậy?
+V flat prop insert 0.52 Bản gốc em viết được bao nhiêu?
+M shock two action 0.68 Em mới đặt tên tệp xong.
+V stern point close 0.42 Vậy em sao lưu một trang trắng.
+M grin open punch 1.02 Ít nhất em không mất dữ liệu.
+V flat prop wide 1.18 Đúng. Vì em chưa làm ra dữ liệu để mất.
+## 141 / Vé du lịch quanh hẻm / street / ticket / KHÁM PHÁ NƠI CHƯA NHÌN / Đi xa bằng mắt mới
+M joy prop wide 0.38 Em mở tour khám phá, vé có mười ngàn!
+V doubt point close 0.40 Đi đâu mà rẻ vậy?
+M smug open close 0.40 Từ đầu hẻm đến cuối hẻm, hướng dẫn tận tình.
+V flat prop insert 0.52 Chị sống ở đây hai mươi năm rồi.
+M shock two action 0.68 Vậy chị dẫn giúp em đoạn giữa nha.
+V stern point close 0.42 Em không biết đường à?
+M grin open punch 1.02 Biết, nhưng phải nhường người có kinh nghiệm.
+V flat prop wide 1.18 Được. Hướng dẫn viên trả chị tiền công trước.
+## 142 / Va li một ngày / beach / bag / CHỈ MANG ĐỒ CẦN / Nặng vì phòng xa
+V joy prop wide 0.38 Đi nửa ngày sao em mang túi to thế?
+M doubt point close 0.40 Đồ dự phòng. Lỡ nắng, mưa, lạnh, đói.
+V smug open close 0.40 Cái chăn bông để làm gì?
+M flat prop insert 0.52 Lỡ biển chuyển sang mùa đông.
+V shock two action 0.68 Còn nồi cơm?
+M stern point close 0.42 Lỡ nhà hàng nghỉ.
+V grin open punch 1.02 Lỡ không có ai xách túi giúp thì sao?
+M flat prop wide 1.18 Trường hợp đó em chưa có phương án dự phòng.
+## 143 / Chai cát kỷ niệm / beach / bottle / MANG VỀ MỘT CHÚT THÔI / Kỷ niệm nặng tay
+M joy prop wide 0.38 Em lấy một ít cát làm kỷ niệm nhé.
+V doubt point close 0.40 Một chai nhỏ thôi, nhớ giữ bãi sạch.
+M smug open close 0.40 Em chọn từng hạt đẹp nhất.
+V flat prop insert 0.52 Sao em bê luôn cái xô?
+M shock two action 0.68 Chai không đủ chứa tiêu chuẩn của em.
+V stern point close 0.42 Em có ảnh bãi biển rồi mà.
+M grin open punch 1.02 Ảnh đâu có cảm giác nặng tay.
+V flat prop wide 1.18 Cầm túi đồ mình về đi, cảm giác đó đủ nặng.
+## 144 / Lâu đài trước sóng / beach / box / XÂY XA MÉP NƯỚC / Địa chỉ thay đổi liên tục
+M joy prop wide 0.38 Nhà em có hồ bơi ngay trước cửa!
+V doubt point close 0.40 Em xây sát mép nước quá.
+M smug open close 0.40 Vậy mới được ngắm biển tận giường.
+V flat prop insert 0.52 Sóng đang tới kìa!
+M shock two action 0.68 Chị chặn giúp em cái cổng!
+V stern point close 0.42 Cổng của em vừa trôi qua đây rồi.
+M grin open punch 1.02 Thôi, em đổi thành nhà di động.
+V flat prop wide 1.18 Nhà đi rồi. Em nhớ mang cái xô về.
+## 145 / Kem chống nắng cho ô / beach / umbrella / CHE ĐÚNG NGƯỜI / Cái ô không biết rát
+V joy prop wide 0.38 Em ngồi nắng thế không nóng à?
+M doubt point close 0.40 Có. Nhưng túi đồ không được phơi nắng.
+V smug open close 0.40 Em đặt túi vào bóng ô rồi ngồi cạnh đi.
+M flat prop insert 0.52 Em sợ bóng không đủ rộng.
+V shock two action 0.68 Nhích ô sang một chút là đủ.
+M stern point close 0.42 À, em cứ ngồi chờ bóng tự qua.
+V grin open punch 1.02 Mặt trời đâu có chạy theo em.
+M flat prop wide 1.18 Hèn chi em nóng mà túi đồ mát quá chị.
+## 146 / Nghe sóng trong vỏ / beach / tea / ĐƯA ĐÚNG BÊN TAI / Tiếng bụng ở bên trong
+M joy prop wide 0.38 Em áp cốc vào tai, nghe được tiếng biển!
+V doubt point close 0.40 Em đang đứng ngay ngoài biển mà.
+M smug open close 0.40 Nhưng trong cốc có tiếng khác.
+V flat prop insert 0.52 Tiếng gì?
+M shock two action 0.68 Ùng ục, ùng ục. Rất đều.
+V stern point close 0.42 Đó là bụng em đang đói.
+M grin open punch 1.02 Sao tiếng bụng chui vào cốc được?
+V flat prop wide 1.18 Tại em mải nghe sóng mà quên ăn sáng.
+## 147 / Câu chuyện con ốc / beach / phone / NHỚ NGHE NGƯỜI KỂ / Ảnh rõ chuyện mất
+V joy prop wide 0.38 Chị vừa kể vì sao hồi nhỏ chị thích biển.
+M doubt point close 0.40 Chị giữ nguyên nét mặt, em chụp thêm tấm!
+V smug open close 0.40 Em có nghe chị nói gì không?
+M flat prop insert 0.52 Có. Biển đẹp, ánh sáng rất hợp.
+V shock two action 0.68 Chị kể chuyện đi lạc cơ mà.
+M stern point close 0.42 Vậy chị diễn lại đoạn đi lạc nhé.
+V grin open punch 1.02 Mít, cất điện thoại đi.
+M flat prop wide 1.18 Dạ. Em muốn giữ kỷ niệm mà quên tham gia kỷ niệm.
+## 148 / Bóng chuyền không bóng / beach / balloon / NHỚ MANG ĐÚNG ĐỒ / Khởi động hơi lâu
+M joy prop wide 0.38 Chị sẵn sàng chưa? Em khởi động xong rồi!
+V doubt point close 0.40 Rồi. Em phát bóng đi.
+M smug open close 0.40 Bóng chị cất trong túi nào?
+V flat prop insert 0.52 Chị tưởng em mang.
+M shock two action 0.68 Em mang lưới. Chị mang đồ ăn.
+V stern point close 0.42 Vậy mình thi ai ăn xong trước?
+M grin open punch 1.02 Không được, môn đó em quá mạnh.
+V flat prop wide 1.18 Thế chơi nhặt rác bãi biển. Ai đầy túi trước thắng.
+## 149 / Mặt trời không chờ / beach / camera / CHỤP TRƯỚC KHI LẶN / Tấm ảnh của ngày mai
+M joy prop wide 0.38 Khoan, mặt trời lệch sang trái một chút nữa là đẹp!
+V doubt point close 0.40 Nó đang lặn, em chụp nhanh đi.
+M smug open close 0.40 Em chỉnh độ sáng chút thôi.
+V flat prop insert 0.52 Chỉnh xong chưa?
+M shock two action 0.68 Xong rồi. Sao mặt trời biến mất?
+V stern point close 0.42 Nó không đợi em chỉnh máy.
+M grin open punch 1.02 Chị gọi nó quay lại được không?
+V flat prop wide 1.18 Được. Hẹn em sáng mai, nhớ đặt báo thức.
+## 150 / Quà biển cho quán / cafe / bottle / MANG VỀ TIẾNG CƯỜI / Kỷ niệm không cần tính tiền
+M joy prop wide 0.38 Em đem quà biển về cho quán chị nè!
+V doubt point close 0.40 Cái chai rỗng này à?
+M smug open close 0.40 Em đựng không khí biển trong đó.
+V flat prop insert 0.52 Chị vừa mở rồi, bay hết mất.
+M shock two action 0.68 Không sao. Em nhớ cách làm đầy lại.
+V stern point close 0.42 Em thổi vào chai làm gì?
+M grin open punch 1.02 Cho thêm tiếng cười của em, hàng đặc biệt.
+V flat prop wide 1.18 Vậy để lên kệ. Món này chị giữ riêng.
+## 151 / Tập thể dục bằng lời / park / weight / NÓI ÍT NÂNG NHIỀU / Cơ miệng rất khỏe
+M joy prop wide 0.38 Bài này nâng lên hạ xuống, tác động toàn thân!
+V doubt point close 0.40 Em làm mẫu một lần đi.
+M smug open close 0.40 Đầu tiên phải hiểu nguyên lý cơ bắp.
+V flat prop insert 0.52 Chị đứng nghe mười phút rồi.
+M shock two action 0.68 Kiến thức nền rất quan trọng.
+V stern point close 0.42 Quả tạ của em vẫn còn trong túi.
+M grin open punch 1.02 Em đang khởi động bằng lời nói.
+V flat prop wide 1.18 Cơ miệng khỏe rồi. Tới lượt hai cánh tay.

@@ -1,0 +1,225 @@
+## 276 / Ga đến nằm trên vé / street / ticket / ĐỌC CẢ HAI CHIỀU / Hành trình mới một nửa
+M joy prop wide 0.34 Vé đúng ngày rồi chị.
+V doubt point close 0.37 Em xem lại ga khởi hành.
+M smug open insert 0.42 Ga này là nơi mình tới.
+V flat prop close 0.48 Vé em mua chiều ngược rồi.
+M shock two action 0.65 Em chuẩn bị đường về sớm.
+V stern point close 0.40 Còn đường đi hôm nay đâu?
+M grin open punch 0.96 Đang đợi em nghĩ tiếp.
+V flat prop wide 1.12 Mình đổi vé trước khi nghĩ tới hành lý.
+## 277 / Hành lý có bánh mà kẹt / street / bag / ĐẨY ĐÚNG MẶT BÁNH / Va li đang nằm nghỉ
+V joy prop wide 0.34 Sao kéo va li nặng thế?
+M doubt point close 0.37 Bánh xe này lười quá.
+V smug open insert 0.42 Em đang đặt nằm ngang.
+M flat prop close 0.48 Nằm vậy giữ đồ thẳng.
+V shock two action 0.65 Nhưng bánh quay lên trời.
+M stern point close 0.40 Thảo nào nó chỉ quay gió.
+V grin open punch 0.96 Dựng va li lên đi.
+M flat prop wide 1.12 Ồ, hành lý đi trước kéo em theo!
+## 278 / Chỗ ngồi theo cửa sổ / street / card / SỐ GHẾ Ở TRÊN VÉ / Cửa kính không bán vé
+M joy prop wide 0.34 Em chọn chỗ ngắm cảnh.
+V doubt point close 0.37 Vé em ghế bên kia.
+M smug open insert 0.42 Nhưng bên này có cửa sổ.
+V flat prop close 0.48 Có người đã đặt chỗ đó.
+M shock two action 0.65 Mình đổi cửa sổ được không?
+V stern point close 0.40 Cửa sổ gắn vào xe rồi.
+M grin open punch 0.96 Vậy em hỏi đổi ghế.
+V flat prop wide 1.12 Đúng, hỏi người ngồi trước khi xách đồ.
+## 279 / Bản tin tàu nghe thiếu / street / phone / NGHE HẾT MỘT THÔNG BÁO / Số sân ga còn phía sau
+V joy prop wide 0.34 Sao em chạy qua đây?
+M doubt point close 0.37 Loa nói chuyến mình sắp đi.
+V smug open insert 0.42 Loa có đọc sân ga mà.
+M flat prop close 0.48 Em nghe sắp là chạy rồi.
+V shock two action 0.65 Mình còn mười phút cơ.
+M stern point close 0.40 Vậy đôi chân nghe hơi vội.
+V grin open punch 0.96 Quay lại bảng giờ nhé.
+M flat prop wide 1.12 Dạ, lần này em cho tai nghe hết.
+## 280 / Dấu vali giống cả nhóm / street / bag / GHI TÊN ĐỂ NHẬN RA / Dải nơ không độc quyền
+M doubt prop wide 0.34 Va li em buộc nơ đỏ.
+V joy point close 0.37 Ở đây mười chiếc nơ đỏ.
+M worry open insert 0.42 Vậy mọi người cùng gu.
+V calm prop close 0.48 Em ghi tên vào thẻ chưa?
+M shock two action 0.65 Em tưởng nơ là đủ.
+V smug point close 0.40 Mở thẻ tên bên hông nhé.
+M joy open punch 0.96 Ồ, em còn giữ nhãn cũ.
+V grin prop wide 1.12 Thay tên mình, đừng cho va li đóng giả.
+## 281 / Tấm biển chào quay lưng / street / sign / CHÀO NGƯỜI TỪ PHÍA TRƯỚC / Lời chào dành cho người cầm
+V joy prop wide 0.34 Em thấy khách chưa vậy?
+M doubt point close 0.37 Em giơ tên rất rõ rồi.
+V smug open insert 0.42 Chữ quay vào ngực em.
+M flat prop close 0.48 Để em kiểm tra chính tả.
+V shock two action 0.65 Khách chỉ nhìn lưng bảng.
+M stern point close 0.40 Vậy họ chưa biết em giỏi.
+V grin open punch 0.96 Xoay bảng ra trước đi.
+M flat prop wide 1.12 Dạ, lời chào cần nhìn đúng người.
+## 282 / Bình nước qua trạm / street / bottle / KIỂM TRA TRƯỚC KHI ĐI / Nắp kín trong túi áo
+M joy prop wide 0.34 Em đã vặn nắp kỹ.
+V doubt point close 0.37 Sao đáy túi đang ướt?
+M smug open insert 0.42 Nắp em cầm trong tay.
+V flat prop close 0.48 Vậy em vặn nắp vào đâu?
+M shock two action 0.65 Vào chai khác ở nhà.
+V stern point close 0.40 Lấy khăn lau rồi châm lại.
+M grin open punch 0.96 Lần này em nhìn đúng chai.
+V flat prop wide 1.12 Chị sẽ kiểm tra trước khi mình xuất phát.
+## 283 / Con đường có mùi rơm / street / map / HỎI ĐƯỜNG NHỚ CẢ ĐOẠN / Cây xoài nào cũng xanh
+V joy prop wide 0.34 Nhà bác ở chỗ nào?
+M doubt point close 0.37 Rẽ cạnh cây xoài xanh.
+V smug open insert 0.42 Chỗ này cả vườn xoài.
+M flat prop close 0.48 Bác dặn cây có lá.
+V shock two action 0.65 Cây nào cũng có lá em.
+M stern point close 0.40 Bác mô tả hơi rộng.
+V grin open punch 0.96 Mình gọi hỏi số cổng nhé.
+M flat prop wide 1.12 Dạ, chiếc lá không đủ làm địa chỉ.
+## 284 / Gà gáy khác múi giờ / street / clock / NGHE GÀ ĐỪNG ĐỔI GIỜ / Chuông báo có đôi cánh
+M joy prop wide 0.34 Em chỉnh về sáng rồi.
+V doubt point close 0.37 Giờ đang giữa trưa mà.
+M smug open insert 0.42 Gà vừa gáy bên kia.
+V flat prop close 0.48 Gà có thể gáy nhiều lúc.
+M shock two action 0.65 Vậy đồng hồ em chạy oan.
+V stern point close 0.40 Xem giờ chuẩn rồi giữ nguyên.
+M grin open punch 0.96 Em hết trách con gà nhé.
+V flat prop wide 1.12 Ừ, nó đâu nhận việc báo giờ cho em.
+## 285 / Bù nhìn được mời cơm / street / shirt / NGƯỜI GIỮ RUỘNG BẰNG RƠM / Khách đứng cả bữa
+V doubt prop wide 0.34 Em mang cơm cho ai?
+M joy point close 0.37 Bác đứng ruộng cả sáng.
+V worry open insert 0.42 Đó là bù nhìn bằng rơm.
+M calm prop close 0.48 Thảo nào mời không trả lời.
+V shock two action 0.65 Mình đem cơm về ăn nhé.
+M smug point close 0.40 Bác ấy không cần nghỉ à?
+V joy open punch 0.96 Bác ấy cần áo bền hơn.
+M grin prop wide 1.12 Dạ, em tặng cái áo thay lời mời.
+## 286 / Luống rau đo bằng dép / street / shoe / KHOẢNG CÁCH CHO CÂY LỚN / Cỡ chân thành tiêu chuẩn
+M joy prop wide 0.34 Luống rau cách đều nhau.
+V doubt point close 0.37 Hàng này sao rộng hơn?
+M smug open insert 0.42 Em thay đôi dép lớn.
+V flat prop close 0.48 Em lấy bàn chân làm thước?
+M shock two action 0.65 Dạ, thước em biết đi.
+V stern point close 0.40 Dùng một cỡ thôi nhé.
+M grin open punch 0.96 Vậy dép nhỏ giữ ca.
+V flat prop wide 1.12 Cây sẽ cảm ơn cách đo nhất quán.
+## 287 / Bắp ngô đếm từng hạt / street / bread / ĐẾM BẮP ĐỂ ĐỦ PHẦN / Bữa chiều chờ phép đếm
+V joy prop wide 0.34 Đủ mười bắp chưa em?
+M doubt point close 0.37 Em mới đếm ba trăm hạt.
+V smug open insert 0.42 Chị nhờ đếm bắp thôi.
+M flat prop close 0.48 Em làm chi tiết hơn.
+V shock two action 0.65 Nồi nước sắp cạn rồi.
+M stern point close 0.40 Vậy em rút gọn báo cáo.
+V grin open punch 0.96 Cứ đếm từng bắp giúp chị.
+M flat prop wide 1.12 Dạ, có việc không cần nhỏ tới hạt.
+## 288 / Rổ trứng đi đường vòng / street / egg / ĐI CHẬM GIỮ RỔ NGANG / Đường êm dài hơi lâu
+M joy prop wide 0.34 Trứng em không quả nào vỡ.
+V doubt point close 0.37 Tốt, mình tới nhà chưa?
+M smug open insert 0.42 Em toàn chọn đường êm.
+V flat prop close 0.48 Đây vẫn là cổng chợ.
+M shock two action 0.65 Em tránh xóc vòng về luôn.
+V stern point close 0.40 Mình đi chậm đường chính nhé.
+M grin open punch 0.96 Vậy trứng cũng kịp bữa.
+V flat prop wide 1.12 Và người ôm rổ không phải đi cả chiều.
+## 289 / Dê ăn bản thuyết trình / street / book / GIỮ GIẤY XA MIỆNG DÊ / Bài giới thiệu biến thành bữa
+V joy prop wide 0.34 Em giới thiệu tới đâu?
+M doubt point close 0.37 Tới phần dê ăn cỏ.
+V smug open insert 0.42 Sao tờ giấy mất góc?
+M flat prop close 0.48 Dê góp ý bằng miệng.
+V shock two action 0.65 Đừng đưa giấy gần nó.
+M stern point close 0.40 Vậy em kết bài sớm nhé.
+V grin open punch 0.96 Còn phần chăm sóc đâu?
+M flat prop wide 1.12 Dạ, bắt đầu bằng chăm sóc bản thảo.
+## 290 / Túi hạt có nhãn ngược / street / bag / GHI NHÃN TRƯỚC KHI TRỘN / Vườn rau nhiều bất ngờ
+M doubt prop wide 0.34 Em chụp túi hạt đẹp rồi.
+V joy point close 0.37 Nhãn phân loại đâu hết?
+M worry open insert 0.42 Em tháo cho khung hình sạch.
+V calm prop close 0.48 Giờ đâu là cải, đâu là rau?
+M shock two action 0.65 Mình chờ cây lớn sẽ biết.
+V smug point close 0.40 Vậy lịch trồng tính sao?
+M joy open punch 0.96 Dạ, em hỏi lại bác bán.
+V grin prop wide 1.12 Hỏi xong gắn nhãn trước khi cầm máy.
+## 291 / Cầu gỗ đếm bước nhỏ / street / map / ĐI CHẬM NHƯNG ĐÚNG LỐI / Nửa bước nhân đôi đường
+V joy prop wide 0.34 Sao em bảo cầu dài thêm?
+M doubt point close 0.37 Hôm qua em đi hai chục bước.
+V smug open insert 0.42 Hôm nay em đếm bao nhiêu?
+M flat prop close 0.48 Bốn chục, cầu nở gấp đôi.
+V shock two action 0.65 Vì hôm nay em bước ngắn.
+M stern point close 0.40 Vậy chân em làm thước sai.
+V grin open punch 0.96 Dùng cùng độ dài bước nhé.
+M flat prop wide 1.12 Dạ, cầu không lớn chỉ vì em rón rén.
+## 292 / Sương trong chiếc lọ / street / bottle / NGẮM SƯƠNG LÚC SỚM / Quà tan thành giọt
+M joy prop wide 0.34 Em mang sương về tặng chị.
+V doubt point close 0.37 Chị thấy giọt nước trong lọ.
+M smug open insert 0.42 Sáng nó mờ như mây.
+V flat prop close 0.48 Giờ trời ấm hơn rồi.
+M shock two action 0.65 Vậy quà em đổi hình.
+V stern point close 0.40 Nhưng câu chuyện vẫn còn.
+M grin open punch 0.96 Mai chị đi ngắm cùng nhé?
+V flat prop wide 1.12 Được, lần này mình tới lúc sương còn.
+## 293 / Giỏ dâu giữ nguyên lá / street / bag / HÁI NHẸ TỪNG QUẢ / Giỏ đầy cả khu vườn
+V joy prop wide 0.34 Giỏ em được mấy ký?
+M doubt point close 0.37 Hai ký, em hái giỏi ghê.
+V smug open insert 0.42 Lá lót nặng gần một ký.
+M flat prop close 0.48 Em chăm cả phần đệm.
+V shock two action 0.65 Mình trừ giỏ với lá nhé.
+M stern point close 0.40 Kỷ lục em đang nhẹ dần.
+V grin open punch 0.96 Dâu là phần cần đếm mà.
+M flat prop wide 1.12 Dạ, phần ngon thật vẫn đáng mang về.
+## 294 / Cối xay chờ nguyên liệu / street / rice / CHO HẠT VÀO TRƯỚC / Động tác rất chăm
+M joy prop wide 0.34 Cối này quay nhẹ ghê.
+V doubt point close 0.37 Em đã cho hạt vào chưa?
+M smug open insert 0.42 Em quay khởi động trước.
+V flat prop close 0.48 Em khởi động nửa buổi rồi.
+M shock two action 0.65 Chắc máy đủ nóng chị.
+V stern point close 0.40 Cối đá đâu cần làm nóng.
+M grin open punch 0.96 Vậy em mới làm nóng tay.
+V flat prop wide 1.12 Giờ nghỉ chút rồi xay mẻ thật nhé.
+## 295 / Bình tưới được bịt kín / street / bottle / LỖ TƯỚI ĐỂ NƯỚC RA / Sửa xong hết tưới
+M doubt prop wide 0.34 Bình tưới hư rồi chị.
+V joy point close 0.37 Sao em nghĩ nó hư?
+M worry open insert 0.42 Nước ra từ nhiều lỗ.
+V calm prop close 0.48 Đó là đầu phun mưa mà.
+M shock two action 0.65 Em dán kín để sửa rồi.
+V smug point close 0.40 Vậy nước còn ra được không?
+M joy open punch 0.96 Không, em sửa rất chắc.
+V grin prop wide 1.12 Gỡ ra nhé, cái bình cần được làm mưa.
+## 296 / Tấm ảnh chụp mùi hoa / street / camera / ẢNH GIỮ HÌNH HOA / Mùi thơm cần chuyến trở lại
+M joy prop wide 0.34 Chị ngửi thử ảnh này.
+V doubt point close 0.37 Ảnh chỉ có hình thôi.
+M smug open insert 0.42 Em chụp hoa rất gần mà.
+V flat prop close 0.48 Gần máy vẫn không giữ mùi.
+M shock two action 0.65 Vậy em chụp thêm được không?
+V stern point close 0.40 Thêm ảnh cũng chỉ là hình.
+M grin open punch 0.96 Mai em dẫn chị tới vườn.
+V flat prop wide 1.12 Đó là lời mời thơm nhất hôm nay.
+## 297 / Dép rửa chờ người về / street / shoe / RỬA BÙN Ở ĐÚNG CHỖ / Đôi dép sạch sau bờ ruộng
+V joy prop wide 0.34 Sao em đứng cạnh vòi nước?
+M doubt point close 0.37 Em vừa rửa sạch đôi dép.
+V smug open insert 0.42 Mình còn phải qua bờ ruộng.
+M flat prop close 0.48 Qua đó dép lại dính bùn.
+V shock two action 0.65 Tham quan xong mình rửa nhé.
+M stern point close 0.40 Vậy em rửa hơi sớm.
+V grin open punch 0.96 Bùn đâu có biết em vừa rửa.
+M flat prop wide 1.12 Dạ, em xin hẹn vòi nước lúc về.
+## 298 / Chuyến xe qua giấc ngủ / street / pillow / NHỜ NHẮC TRƯỚC ĐIỂM DỪNG / Người nhắc cũng ngủ
+M joy prop wide 0.34 Tới nơi chị gọi em nhé.
+V doubt point close 0.37 Chị cũng nhờ em gọi.
+M smug open insert 0.42 Vậy ai thức canh đường?
+V flat prop close 0.48 Chị tưởng em xem biển.
+M shock two action 0.65 Em tưởng chị ngắm cảnh.
+V stern point close 0.40 Mình đặt báo nhắc cùng nhé.
+M grin open punch 0.96 Và nói bác tài điểm xuống.
+V flat prop wide 1.12 Đúng, giao việc cho người đang thức trước đã.
+## 299 / Quà quê phân theo mùi / cafe / bag / GHI RÕ TÊN TỪNG TÚI / Một mùi chung hành lý
+V joy prop wide 0.34 Túi nào là trà hoa?
+M doubt point close 0.37 Em phân loại theo mùi.
+V smug open insert 0.42 Sao túi nào cũng mùi mít?
+M flat prop close 0.48 Em để chung cạnh quả mít.
+V shock two action 0.65 Vậy trà nhận mùi hàng xóm.
+M stern point close 0.40 Quà em thân thiết quá.
+V grin open punch 0.96 Mở từng túi rồi ghi nhãn.
+M flat prop wide 1.12 Dạ, tình làng xóm không thay được nhãn tên.
+## 300 / Một chuyến về nhiều chuyện / cafe / book / KỂ LẠI ĐIỀU MÌNH NHỚ / Trang dành cho người đi cùng
+M doubt prop wide 0.34 Em ghi đủ chuyến đi rồi.
+V joy point close 0.37 Địa danh nào em nhớ nhất?
+M worry open insert 0.42 Em nhớ lúc chị chia bánh.
+V calm prop close 0.48 Còn vườn hoa và cây cầu?
+M shock two action 0.65 Có, nhưng bánh tới đúng lúc.
+V smug point close 0.40 Vậy trang cuối ghi điều gì?
+M joy open punch 0.96 Đi đâu có chị cũng vui.
+V grin prop wide 1.12 Chị cũng vậy. Giờ mình pha trà kể tiếp.

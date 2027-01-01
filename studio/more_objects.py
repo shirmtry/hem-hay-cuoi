@@ -90,6 +90,8 @@ def fish(s,t):
 
 
 def extra_item(s,what,t,n,big=False):
+    from season_objects import draw_object
+    if draw_object(s,what,t,n,big):return
     c=PALETTES[n%8][1]
     if what=='card':card(s,t)
     elif what=='fan':fan(s,t)

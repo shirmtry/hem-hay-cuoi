@@ -1,0 +1,225 @@
+## 201 / Ốc vít dư một con / home / box / LẮP XONG MỚI DƯ / Chiếc ghế có ý kiến
+M joy prop wide 0.34 Em ráp xong ghế rồi!
+V doubt point close 0.37 Sao còn một con ốc?
+M smug open insert 0.42 Hãng tặng thêm đó chị.
+V flat prop close 0.48 Vậy sao ghế nghiêng?
+M shock two action 0.65 Thiết kế để ngắm trời.
+V stern point close 0.40 Chị thấy nó ngắm đất.
+M grin open punch 0.96 Chắc em hiểu nhầm quà.
+V flat prop wide 1.12 Vặn vào đi, trước khi ghế tặng em xuống sàn.
+## 202 / Thước dây biết co / home / box / ĐO LẠI CHO CHẮC / Cái tủ không nhỏ
+V joy prop wide 0.34 Tủ rộng bao nhiêu em?
+M doubt point close 0.37 Bốn mươi, vừa khít cửa.
+V smug open insert 0.42 Sao lúc nãy tám mươi?
+M flat prop close 0.48 Em bấm nút, nó thu lại.
+V shock two action 0.65 Thước thu, tủ có thu không?
+M stern point close 0.40 Em đang chờ nó hợp tác.
+V grin open punch 0.96 Chờ tới bao giờ?
+M flat prop wide 1.12 Chắc phải mở cửa lớn trước chị ạ.
+## 203 / Sơn còn chỗ ngồi / home / chair / SƠN ƯỚT XIN CHỜ / Dấu kiểm tra khó xóa
+M joy prop wide 0.34 Ghế khô rồi chị ơi.
+V doubt point close 0.37 Em thử bằng cách nào?
+M smug open insert 0.42 Em ngồi thử một chút.
+V flat prop close 0.48 Sao lưng quần màu xanh?
+M shock two action 0.65 Ghế tặng mẫu màu đó.
+V stern point close 0.40 Vậy ghế còn ướt rồi.
+M grin open punch 0.96 Em xác nhận rất chắc.
+V flat prop wide 1.12 Lần sau xác nhận bằng mắt giúp chị.
+## 204 / Bản hướng dẫn úp ngược / home / book / MẶT NÀY HƯỚNG LÊN / Kệ sách tập trồng chuối
+V joy prop wide 0.34 Sao chân kệ ở trên?
+M doubt point close 0.37 Em làm đúng hình mà.
+V smug open insert 0.42 Đưa chị xem tờ giấy.
+M flat prop close 0.48 Đây, giống hệt luôn nha.
+V shock two action 0.65 Chữ này đọc ngược kìa.
+M stern point close 0.40 Vậy nhà sản xuất viết khó.
+V grin open punch 0.96 Xoay giấy lại xem.
+M flat prop wide 1.12 Ôi, kệ em đang tập trồng chuối!
+## 205 / Keo dính hai đầu / home / sign / DÁN ĐÚNG CHỖ / Biển nhắc giữ tay
+M doubt prop wide 0.34 Biển cảnh báo xong rồi.
+V joy point close 0.37 Sao em cứ giơ tay?
+M worry open insert 0.42 Biển dính tay em luôn.
+V calm prop close 0.48 Em bóc lớp giấy nào?
+M shock two action 0.65 Em bóc cả hai mặt.
+V smug point close 0.40 Cảnh báo hiệu quả thật.
+M joy open punch 0.96 Không ai chạm được nữa.
+V grin prop wide 1.12 Ừ, vì người làm đang giữ biển suốt.
+## 206 / Hộp dụng cụ biết hát / home / box / TÌM KÌM TRONG HỘP / Tiếng chuông của cây kìm
+V joy prop wide 0.34 Em tìm cái gì vậy?
+M doubt point close 0.37 Cây kìm, mất nãy giờ.
+V smug open insert 0.42 Để chị gọi máy em.
+M flat prop close 0.48 Kìm làm gì có số?
+V shock two action 0.65 Hộp đồ nghề đang reo.
+M stern point close 0.40 À, điện thoại nằm trong.
+V grin open punch 0.96 Rồi cây kìm ở đâu?
+M flat prop wide 1.12 Trong tay em, em cầm để tìm máy.
+## 207 / Móc treo thử sức / home / bag / TỐI ĐA HAI KÝ / Chia tải bằng miệng
+M joy prop wide 0.34 Móc này chịu hai ký.
+V doubt point close 0.37 Túi em nặng bốn ký.
+M smug open insert 0.42 Em dán thêm tờ nhãn.
+V flat prop close 0.48 Dán nhãn để làm gì?
+M shock two action 0.65 Hai tờ là bốn ký.
+V stern point close 0.40 Sức chịu không cộng vậy.
+M grin open punch 0.96 Vậy phải thêm cái móc?
+V flat prop wide 1.12 Đúng, lần này cộng đồ thật giúp chị.
+## 208 / Chân bàn có thư / cafe / mail / GỬI NGƯỜI CẦN ĐỌC / Bức thư hết cập kênh
+V joy prop wide 0.34 Thư mời họp đâu em?
+M doubt point close 0.37 Em giữ chỗ chắc lắm.
+V smug open insert 0.42 Chỗ nào mà chị không thấy?
+M flat prop close 0.48 Dưới chân bàn bên trái.
+V shock two action 0.65 Sao em kê bằng thư?
+M stern point close 0.40 Nó giải quyết việc cấp bách.
+V grin open punch 0.96 Còn cuộc họp tối nay?
+M flat prop wide 1.12 Dạ, em xin rút kinh nghiệm từ dưới bàn.
+## 209 / Cọ nhỏ cho việc lớn / home / pen / MỖI LẦN MỘT CHÚT / Tường chờ tới mùa sau
+M joy prop wide 0.34 Em sơn không lem đâu.
+V doubt point close 0.37 Sao dùng cọ bé vậy?
+M smug open insert 0.42 Để từng nét thật chuẩn.
+V flat prop close 0.48 Nãy giờ được mấy phân?
+M shock two action 0.65 Ba phân, rất đều chị.
+V stern point close 0.40 Tường dài những bốn mét.
+M grin open punch 0.96 Em có đủ kiên nhẫn.
+V flat prop wide 1.12 Chị cần đủ sơn trước khi hết năm.
+## 210 / Gạch lát bàn cờ / home / card / XẾP XONG MỚI ĐI / Ngôi nhà vào thế bí
+V doubt prop wide 0.34 Sao em chặn cửa bếp?
+M joy point close 0.37 Em đang lát bàn cờ.
+V worry open insert 0.42 Chị đi qua được chưa?
+M calm prop close 0.48 Khoan, vua đang bị chiếu.
+V shock two action 0.65 Vua nào ở giữa nhà?
+M smug point close 0.40 Con mèo giấy em đặt.
+V joy open punch 0.96 Vậy chị đi nước này.
+M grin prop wide 1.12 Ơ, chị nhấc vua để vào nấu cơm!
+## 211 / Dấu khoan bằng bánh / home / bread / ĐÁNH DẤU TRƯỚC ĐÃ / Mốc đo biến mất
+M joy prop wide 0.34 Em đánh dấu đủ rồi.
+V doubt point close 0.37 Dấu ở đâu trên tường?
+M smug open insert 0.42 Em gắn bằng vụn bánh.
+V flat prop close 0.48 Sao chị chẳng thấy gì?
+M shock two action 0.65 Em đói nên lấy lại.
+V stern point close 0.40 Thế khoan vào chỗ nào?
+M grin open punch 0.96 Chỗ em nhớ ngon nhất.
+V flat prop wide 1.12 Chị lấy bút. Trí nhớ em ăn được.
+## 212 / Cửa mới cần tay nắm / home / keys / ĐẨY HAY KÉO ĐÂY / Đọc trước khi đẩy
+V joy prop wide 0.34 Cửa này mở kiểu gì?
+M doubt point close 0.37 Tùy chị, kéo hay đẩy.
+V smug open insert 0.42 Sao dán cả hai nhãn?
+M flat prop close 0.48 Để khách được lựa chọn.
+V shock two action 0.65 Nhưng nó chỉ mở ra ngoài.
+M stern point close 0.40 Vậy kéo dành người bên kia.
+V grin open punch 0.96 Nhãn cũng ở bên này mà.
+M flat prop wide 1.12 Dạ, em quên cho chữ đi qua cửa.
+## 213 / Giấy nhám giữ chữ / home / book / ĐỪNG CHÀ VÀO CHỮ / Bài học nhẵn thín
+M joy prop wide 0.34 Mặt gỗ mịn rồi chị.
+V doubt point close 0.37 Tờ hướng dẫn sửa đâu?
+M smug open insert 0.42 Em dùng nó chà gỗ.
+V flat prop close 0.48 Đó đâu phải giấy nhám.
+M shock two action 0.65 Nhưng chữ biến mất rồi.
+V stern point close 0.40 Em chà luôn ghi chú à?
+M grin open punch 0.96 Dạ, giờ sửa bước mấy?
+V flat prop wide 1.12 Bước đầu: nhớ đừng mài mất trí nhớ.
+## 214 / Đèn soi ban ngày / home / lamp / SOI ĐÚNG VIỆC / Công tắc ở phía sáng
+V joy prop wide 0.34 Sao đèn sát cửa sổ?
+M doubt point close 0.37 Em cần nhìn rõ công tắc.
+V smug open insert 0.42 Bật đèn lên mà tìm.
+M flat prop close 0.48 Tìm được em mới bật.
+V shock two action 0.65 Ở ngay dưới tay em.
+M stern point close 0.40 Ồ, sáng rồi chị ơi!
+V grin open punch 0.96 Giờ mang vào góc tối.
+M flat prop wide 1.12 Khoan chị, em đang khen nắng ngoài cửa.
+## 215 / Đo góc bằng miếng bánh / kitchen / cake / MỘT GÓC VỪA MIỆNG / Dụng cụ bị giảm chuẩn
+M doubt prop wide 0.34 Em có thước đo góc.
+V joy point close 0.37 Sao nó thơm mùi kem?
+M worry open insert 0.42 Miếng bánh vuông chuẩn lắm.
+V calm prop close 0.48 Em vừa cắn một góc.
+M shock two action 0.65 Chỉ một tí cho gọn.
+V smug point close 0.40 Vậy góc vuông còn đâu?
+M joy open punch 0.96 Đang ở trong bụng em.
+V grin prop wide 1.12 Từ giờ đo xong mới ăn dụng cụ.
+## 216 / Hộp phân loại nắp / home / box / NẮP NÀO HỘP NẤY / Chiếc nắp chung cư
+V joy prop wide 0.34 Nắp hộp này đâu rồi?
+M doubt point close 0.37 Trong hộp đựng nắp chị.
+V smug open insert 0.42 Hộp đó mở được không?
+M flat prop close 0.48 Không, em khóa rất kín.
+V shock two action 0.65 Chìa khóa nằm chỗ nào?
+M stern point close 0.40 Em bỏ chung cho khỏi mất.
+V grin open punch 0.96 Trong hộp khóa kín ấy à?
+M flat prop wide 1.12 Dạ, đồ thất lạc đã đoàn tụ trong đó.
+## 217 / Khung ảnh ngay ngắn / home / frame / THẲNG THEO CÁI GÌ / Cái đầu làm chuẩn
+M joy prop wide 0.34 Tranh thẳng tuyệt đối rồi.
+V doubt point close 0.37 Chị thấy lệch bên trái.
+M smug open insert 0.42 Chị nghiêng đầu giống em.
+V flat prop close 0.48 Nhưng chị muốn đứng thẳng.
+M shock two action 0.65 Vậy tranh sẽ trông lệch.
+V stern point close 0.40 Thế mình sửa tranh nhé?
+M grin open punch 0.96 Sửa đầu nhìn nhanh hơn.
+V flat prop wide 1.12 Chị mời em đặt lại thước thủy.
+## 218 / Lịch bảo dưỡng cái chổi / cafe / broom / CHỔI CŨNG CẦN NGHỈ / Người quét nhận ca
+V joy prop wide 0.34 Sao sàn còn lá thế?
+M doubt point close 0.37 Chổi đang nghỉ bảo dưỡng.
+V smug open insert 0.42 Em bảo dưỡng thế nào?
+M flat prop close 0.48 Cho nó dựa tường thư giãn.
+V shock two action 0.65 Còn em đang làm gì?
+M stern point close 0.40 Em giám sát giờ nghỉ.
+V grin open punch 0.96 Chị đổi công cụ nhé.
+M flat prop wide 1.12 Ơ, cây chổi khác không có lịch nghỉ!
+## 219 / Sợi dây dài hơn / home / kite / NỐI CHO ĐÚNG ĐẦU / Một vòng khép kín
+M joy prop wide 0.34 Em xử lý dây ngắn rồi.
+V doubt point close 0.37 Em nối thêm đoạn nào?
+M smug open insert 0.42 Em nối hai đầu lại.
+V flat prop close 0.48 Vậy thành vòng tròn thôi.
+M shock two action 0.65 Nhưng không còn đầu ngắn.
+V stern point close 0.40 Cũng không còn đầu buộc.
+M grin open punch 0.96 Em giải quyết hơi triệt để.
+V flat prop wide 1.12 Tháo nút ra, mình cần buộc rèm.
+## 220 / Tủ ngăn kéo một chiều / home / box / KÉO RA PHẢI ĐẨY VÀO / Căn phòng mất lối
+V doubt prop wide 0.34 Sao em đứng yên vậy?
+M joy point close 0.37 Em mở ngăn tìm đinh.
+V worry open insert 0.42 Tìm được chưa hả Mít?
+M calm prop close 0.48 Rồi, nhưng hết đường ra.
+V shock two action 0.65 Đẩy ngăn lại từng cái.
+M smug point close 0.40 Em sợ quên chỗ vừa tìm.
+V joy open punch 0.96 Cầm đinh theo là được.
+M grin prop wide 1.12 À, em có thể mang kết quả đi!
+## 221 / Bảo hành lời hứa / market / card / GIỮ LẠI PHIẾU NÀY / Tờ phiếu hết trí nhớ
+M joy prop wide 0.34 Bảo hành em còn mãi.
+V doubt point close 0.37 Phiếu ghi ngày nào vậy?
+M smug open insert 0.42 Em xóa ngày cũ rồi.
+V flat prop close 0.48 Xóa ngày đâu gia hạn được.
+M shock two action 0.65 Nhưng phiếu trông mới tinh.
+V stern point close 0.40 Hóa đơn vẫn ghi ngày mua.
+M grin open punch 0.96 Vậy giấy nhớ lâu hơn em.
+V flat prop wide 1.12 Nhất là những điều em muốn quên.
+## 222 / Búa cao su im lặng / home / pillow / GÕ NHẸ TAY THÔI / Cây đinh ngủ tiếp
+V joy prop wide 0.34 Em ôm gối làm gì?
+M doubt point close 0.37 Đóng đinh êm ru chị.
+V smug open insert 0.42 Đinh vào tường được chưa?
+M flat prop close 0.48 Chưa, nó thấy êm quá.
+V shock two action 0.65 Gối đâu thay được búa.
+M stern point close 0.40 Nhưng hàng xóm ngủ ngon.
+V grin open punch 0.96 Còn tranh của chị treo đâu?
+M flat prop wide 1.12 Dạ, tạm nằm cạnh cây đinh.
+## 223 / Biển chỉ chỗ cất / home / sign / ĐỒ NGHỀ Ở ĐÂY / Mũi tên đi theo hộp
+M joy prop wide 0.34 Giờ chẳng ai lạc đồ.
+V doubt point close 0.37 Mũi tên chỉ về đâu?
+M smug open insert 0.42 Chỉ ngay hộp dụng cụ.
+V flat prop close 0.48 Em vừa mang hộp đi đâu?
+M shock two action 0.65 Đi cùng bảng chỉ dẫn.
+V stern point close 0.40 Thế ai ở nhà tìm được?
+M grin open punch 0.96 Họ phải đi theo em.
+V flat prop wide 1.12 Vậy em là hướng dẫn viên đồ nghề.
+## 224 / Chiếc thang trên giấy / home / book / VẼ CAO HƠN CHƯA ĐỦ / Bản vẽ chẳng với tới
+V joy prop wide 0.34 Thang chưa chạm bóng đèn.
+M doubt point close 0.37 Em thêm hai bậc rồi.
+V smug open insert 0.42 Chị vẫn thấy thấp thế?
+M flat prop close 0.48 Em thêm trong bản vẽ.
+V shock two action 0.65 Em thử trèo bản vẽ xem.
+M stern point close 0.40 Giấy hơi mềm chị ạ.
+V grin open punch 0.96 Vậy lấy thang đúng cỡ.
+M flat prop wide 1.12 Dạ, lần này sửa đồ thật luôn.
+## 225 / Ngày mở xưởng tí hon / cafe / sign / SỬA ĐƯỢC MỚI NHẬN / Món đồ đầu tiên
+M doubt prop wide 0.34 Xưởng em nhận sửa mọi thứ!
+V joy point close 0.37 Chữ mọi thứ rộng quá.
+M worry open insert 0.42 Em có tinh thần học hỏi.
+V calm prop close 0.48 Vậy sửa bảng trước nhé.
+M shock two action 0.65 Bảng mới em làm mà?
+V smug point close 0.40 Nó rơi mất chữ sửa rồi.
+M joy open punch 0.96 Giờ còn nhận mọi thứ.
+V grin prop wide 1.12 Đúng, khách đang mang đồ tới gửi luôn.

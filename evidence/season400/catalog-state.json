@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "target": 380,
+  "first": 21,
+  "last": 400,
+  "retired": 20,
+  "retained": 180,
+  "new": 200,
+  "verified_unique": 380,
+  "catalog_sha256": "13cddadc318226bf94dbc64df43721f793be35d0b721d51a2a6ade14dedc741b",
+  "updated": "2027-01-01T22:56:06+07:00"
+}

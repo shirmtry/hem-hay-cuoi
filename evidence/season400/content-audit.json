@@ -1,0 +1,1131 @@
+{
+  "status": "PASS",
+  "checked_at": "2027-01-01T22:55:59+07:00",
+  "new_scripts": 200,
+  "dialogue_turns": 1600,
+  "unique_titles": 400,
+  "duplicate_dialogue_scripts": 0,
+  "method": "Normalized full-dialogue equality and all-pairs word trigram comparison; editorial premise review",
+  "editorial_replacements": [
+    248,
+    295,
+    297,
+    399,
+    400
+  ],
+  "maximum_trigram_jaccard": 0.02857,
+  "closest_pairs": [
+    {
+      "a": 189,
+      "b": 302,
+      "trigram_jaccard": 0.02857
+    },
+    {
+      "a": 236,
+      "b": 392,
+      "trigram_jaccard": 0.02326
+    },
+    {
+      "a": 216,
+      "b": 295,
+      "trigram_jaccard": 0.02299
+    },
+    {
+      "a": 213,
+      "b": 389,
+      "trigram_jaccard": 0.02299
+    },
+    {
+      "a": 256,
+      "b": 319,
+      "trigram_jaccard": 0.02273
+    },
+    {
+      "a": 208,
+      "b": 397,
+      "trigram_jaccard": 0.02273
+    },
+    {
+      "a": 251,
+      "b": 397,
+      "trigram_jaccard": 0.02273
+    },
+    {
+      "a": 101,
+      "b": 218,
+      "trigram_jaccard": 0.02151
+    },
+    {
+      "a": 338,
+      "b": 392,
+      "trigram_jaccard": 0.02151
+    },
+    {
+      "a": 279,
+      "b": 393,
+      "trigram_jaccard": 0.02151
+    },
+    {
+      "a": 307,
+      "b": 396,
+      "trigram_jaccard": 0.02105
+    },
+    {
+      "a": 77,
+      "b": 251,
+      "trigram_jaccard": 0.02083
+    },
+    {
+      "a": 237,
+      "b": 399,
+      "trigram_jaccard": 0.02083
+    },
+    {
+      "a": 92,
+      "b": 298,
+      "trigram_jaccard": 0.02041
+    },
+    {
+      "a": 102,
+      "b": 367,
+      "trigram_jaccard": 0.02041
+    },
+    {
+      "a": 56,
+      "b": 203,
+      "trigram_jaccard": 0.0202
+    },
+    {
+      "a": 191,
+      "b": 241,
+      "trigram_jaccard": 0.0202
+    },
+    {
+      "a": 115,
+      "b": 279,
+      "trigram_jaccard": 0.02
+    },
+    {
+      "a": 71,
+      "b": 223,
+      "trigram_jaccard": 0.0198
+    },
+    {
+      "a": 100,
+      "b": 203,
+      "trigram_jaccard": 0.01942
+    }
+  ],
+  "sources": {
+    "scripts/season400-201-225.tsv": "027e536cb84376e72e2d719de57eff521b83d62dc7e9a933ced198371b8c3e15",
+    "scripts/season400-226-250.tsv": "e658ad4444af7a2281d98aee012740f96722ab8fb6916115a88269e93738fd2e",
+    "scripts/season400-251-275.tsv": "6434fd9240816dfa69a8a72f7e656945c46ed9dc974b1a4d09cfc0838e418df9",
+    "scripts/season400-276-300.tsv": "703137e06df74199ae90066ddfb0f70336eb087d4346295c0a41b8a8045feedd",
+    "scripts/season400-301-325.tsv": "c9f9b5ae8f6b63a189ba899fe9ee5767d71a7ab049c5af8e2283686467c30e7f",
+    "scripts/season400-326-350.tsv": "f3ed3714e46ff799f8a93b9b52847c905148458ceb8b8607f992ec90ce21af1f",
+    "scripts/season400-351-375.tsv": "ff0be30743f7038daee273ddb2c5f02e5bbe6d17ca763b6a8e02befb5ed0f38c",
+    "scripts/season400-376-400.tsv": "650cc37dbf6b55992cabc140692de9cceee0436b7047240b0cdbd8c7e787406a"
+  },
+  "episodes": [
+    {
+      "n": 201,
+      "title": "Ốc vít dư một con",
+      "source_signature": "db096734498f70a70c22f92deaf87e650ee581d027fb84a2851eeab62d4b3ef4"
+    },
+    {
+      "n": 202,
+      "title": "Thước dây biết co",
+      "source_signature": "bb05765649473bb83a7618442f3b9df8ed51f72bed72e23f351b84897455f442"
+    },
+    {
+      "n": 203,
+      "title": "Sơn còn chỗ ngồi",
+      "source_signature": "f9b6327c3552472b153a53f74aff1519e35da2d58d58bb81ccc6fa50581f74d4"
+    },
+    {
+      "n": 204,
+      "title": "Bản hướng dẫn úp ngược",
+      "source_signature": "27000949271596d1e1bd7dda87a430ae17b8d23ec009e85e9e24dd0f226c6048"
+    },
+    {
+      "n": 205,
+      "title": "Keo dính hai đầu",
+      "source_signature": "0d7b4cb319ec731aa4accf015b825d844fb52aabd1b2fb3e11df684d856657bc"
+    },
+    {
+      "n": 206,
+      "title": "Hộp dụng cụ biết hát",
+      "source_signature": "af4ffa386f42c6a05de098947b754444a2135d309ddbf89a6dc33ec4f43f2f20"
+    },
+    {
+      "n": 207,
+      "title": "Móc treo thử sức",
+      "source_signature": "4bb9335d2ce2b1bfd7cbd1d5827b57c131b26c6de46fa8a28163fd752c0322f1"
+    },
+    {
+      "n": 208,
+      "title": "Chân bàn có thư",
+      "source_signature": "7c790ef16ea5b1cb65097b04ea8a47f44cf0710b3e1738ef19c60492bb79277a"
+    },
+    {
+      "n": 209,
+      "title": "Cọ nhỏ cho việc lớn",
+      "source_signature": "83a2b2cb4f2ba8ea491f171387cd19ee9d9c12c37ee1af334d87a7133bd6f43b"
+    },
+    {
+      "n": 210,
+      "title": "Gạch lát bàn cờ",
+      "source_signature": "a7c7ba49bcb32b0f8888b379779066bec3f52339e6e845bdc85eeb4a69bbb76b"
+    },
+    {
+      "n": 211,
+      "title": "Dấu khoan bằng bánh",
+      "source_signature": "51e3b8cf90b02bc3550e19762034e723a1508c114bb5914f51597dd9ac0c55b3"
+    },
+    {
+      "n": 212,
+      "title": "Cửa mới cần tay nắm",
+      "source_signature": "e01ce957fbd1a498a7ca52c3c2eaee9631a9f2bc2f0c21c77d45bf14065b90f8"
+    },
+    {
+      "n": 213,
+      "title": "Giấy nhám giữ chữ",
+      "source_signature": "e45f327e8af29b47944f6a20f6d3532fdbbb6a9b973d65b47478a3adf4fafd79"
+    },
+    {
+      "n": 214,
+      "title": "Đèn soi ban ngày",
+      "source_signature": "46d390b7ad1ad29016b6c582acbedfadd731bcc0ab46a3658ed660c05d52b39a"
+    },
+    {
+      "n": 215,
+      "title": "Đo góc bằng miếng bánh",
+      "source_signature": "bce43c10f92974d69e5725925196edb6f2627beba4a26f890e191a781b291f0c"
+    },
+    {
+      "n": 216,
+      "title": "Hộp phân loại nắp",
+      "source_signature": "bcea8ffdd660615611f0d76ed4cf9d538a48c46c76b92a7664ed4f271cd58f0a"
+    },
+    {
+      "n": 217,
+      "title": "Khung ảnh ngay ngắn",
+      "source_signature": "ca3a4f78ab4bbe8def73705611f9f1011aa47543d9e78b36bcf85e67b694c0d1"
+    },
+    {
+      "n": 218,
+      "title": "Lịch bảo dưỡng cái chổi",
+      "source_signature": "3d104aad3c97e1341f68b05d2a1502e04b5ff40026152ffca8818ea7ac4a074a"
+    },
+    {
+      "n": 219,
+      "title": "Sợi dây dài hơn",
+      "source_signature": "f4e3ef5eb468ee8b8c2128f3aa4f82996c03fa31fee0f49d78307796d06666a8"
+    },
+    {
+      "n": 220,
+      "title": "Tủ ngăn kéo một chiều",
+      "source_signature": "bf6e04c55957890d1bb6f26104c02aa9b28b23ccf6356e1e68366e1623c69986"
+    },
+    {
+      "n": 221,
+      "title": "Bảo hành lời hứa",
+      "source_signature": "344356da8da7f0771f8425074fa979ba1e0ff242016c656dda52e821a4672135"
+    },
+    {
+      "n": 222,
+      "title": "Búa cao su im lặng",
+      "source_signature": "5a43376d48d5845b0f99eee46cc064b8d4ecc5067c85eb961844535dae2b553e"
+    },
+    {
+      "n": 223,
+      "title": "Biển chỉ chỗ cất",
+      "source_signature": "a9a01a0debace40991cb779fa9301f38d3805e90aa22d250a834ad26c06ee9e6"
+    },
+    {
+      "n": 224,
+      "title": "Chiếc thang trên giấy",
+      "source_signature": "6da71b9df37cae6af0d9721db8efb24abd48dfd1ef7bef61dd2aed4def94a719"
+    },
+    {
+      "n": 225,
+      "title": "Ngày mở xưởng tí hon",
+      "source_signature": "2e5ea27bb9a34a3f837a0aa0313af1862d190ddcd10d3d176900763b05012aa0"
+    },
+    {
+      "n": 226,
+      "title": "Phiếu số lấy giùm",
+      "source_signature": "fc1f3e79c8eecf87c33111c226e119005bc7a6273bf0023b83d3a69e242c4a3e"
+    },
+    {
+      "n": 227,
+      "title": "Tủ sách đổi vai",
+      "source_signature": "5a22d897102a488891daef2d08c1c084fdb741bf5e151b42bccccd83d6a9ce55"
+    },
+    {
+      "n": 228,
+      "title": "Hòm thư mất đồ",
+      "source_signature": "6940e409653bac3c971a19628449dbd812bb8275f47ff1b90a2ba0cf06988ace"
+    },
+    {
+      "n": 229,
+      "title": "Buổi họp giơ hai tay",
+      "source_signature": "f8807a3a6c4f202471d19f0affaa61a5cdefbf09da06341591124fe21c869d12"
+    },
+    {
+      "n": 230,
+      "title": "Bảng thông báo di động",
+      "source_signature": "7b2151b7f811f967694877f1669093b14fa477dc9828a4df4b7d3a931e846847"
+    },
+    {
+      "n": 231,
+      "title": "Quyên góp đúng đôi",
+      "source_signature": "59969702bc2550c622eb7c8024ed929766f78804815061d0c91d7528864a58e4"
+    },
+    {
+      "n": 232,
+      "title": "Lối đi cho xe đẩy",
+      "source_signature": "ce51110646754d00c92201305b669f3ba8d991c970a862e95e4ce45ca85a8513"
+    },
+    {
+      "n": 233,
+      "title": "Đổi chai nhận hạt",
+      "source_signature": "2e5182ba990249d07e751def44ef8d6fdd9937a2459a3efa33aef43f39fba0bf"
+    },
+    {
+      "n": 234,
+      "title": "Người hướng dẫn lạc đoàn",
+      "source_signature": "2859abe563f5162836194addfe03811b2990d93b533e73dbef2682382c3562db"
+    },
+    {
+      "n": 235,
+      "title": "Khay trả ly có tên",
+      "source_signature": "70cc71bb0d036d8e924611395d5beec1a5abe1bb564469aa5d8ed44ff9be4ba3"
+    },
+    {
+      "n": 236,
+      "title": "Giờ yên tĩnh rất to",
+      "source_signature": "87df676abcd5afa989ce4f0da51ba84eec2a4a8d46414e0f3b46406d74cfb800"
+    },
+    {
+      "n": 237,
+      "title": "Ghế đá kể công",
+      "source_signature": "8e915422bb1c02db0500b8b3d027f6b3fb2e2377205080cd7186eda836a83d45"
+    },
+    {
+      "n": 238,
+      "title": "Phiếu góp ý quá kín",
+      "source_signature": "a29b10b63261f29cb68b0ef4e6deb33693f9482862c87b729d0582618a56aedc"
+    },
+    {
+      "n": 239,
+      "title": "Danh sách không bỏ sót",
+      "source_signature": "d40329c4cfca7884dc2d67e543baeb3974cf5e9f7db1f49b97cea38d3a6f61df"
+    },
+    {
+      "n": 240,
+      "title": "Chậu hoa nhận ca",
+      "source_signature": "1a8400f66cf79a57997088c9aeff958aa0457d951428b7a620a2824feae42614"
+    },
+    {
+      "n": 241,
+      "title": "Lễ cắt băng bằng nơ",
+      "source_signature": "a2e4742ef9f8f866e1b6982ae626a5e6e5297b548e95eda35979ff6fa0fda618"
+    },
+    {
+      "n": 242,
+      "title": "Đường kẻ thẳng một nửa",
+      "source_signature": "b371e3aec0bdbcf9f5052330501ea348af6798c60c40684ab03780267b7f879e"
+    },
+    {
+      "n": 243,
+      "title": "Cốc nước cho bưu tá",
+      "source_signature": "26514d99b33124d7d39580a7deebe331a27af89073652107908980cd5ac3bf8b"
+    },
+    {
+      "n": 244,
+      "title": "Mái hiên chia nắng",
+      "source_signature": "32bf52766cac62a454e8ff94703404ef09cffb97b9d14345df60a711c816e0eb"
+    },
+    {
+      "n": 245,
+      "title": "Sổ trực đổi ngày",
+      "source_signature": "3c98b5b46ec30377ec3f7c054e0888b8efd9ba74c99c01bc3a9de4dcb26d7e21"
+    },
+    {
+      "n": 246,
+      "title": "Bưu thiếp gửi sát vách",
+      "source_signature": "1114aa60158452fbce8520084e93c0914ac288fc35ccd24682ae0b5a51a8a960"
+    },
+    {
+      "n": 247,
+      "title": "Cờ đánh dấu hàng người",
+      "source_signature": "87eeedeadde16ffc39897a192ec11684b4951a8ecb315eb6bc6e45109fe979cb"
+    },
+    {
+      "n": 248,
+      "title": "Hàng đứng tính cả mũ",
+      "source_signature": "64b0b68a122efb368bcb048553168293d6f3515e542fa0016303c1fa03b48b2e"
+    },
+    {
+      "n": 249,
+      "title": "Bánh chia theo nhà",
+      "source_signature": "738dc56d717260a40729d67d3af5a29f588d2e1ab45fc0328e1110489f27c59c"
+    },
+    {
+      "n": 250,
+      "title": "Một hẻm nhiều cách giúp",
+      "source_signature": "42922fc533a167776b2c40089733fc45886bc305193e559b77d8ac7f823c2250"
+    },
+    {
+      "n": 251,
+      "title": "Vé bảo tàng còn góc",
+      "source_signature": "8b27d24e16f26bc15107be662eed3b9e37f534af380fefbff02b75fca9124dde"
+    },
+    {
+      "n": 252,
+      "title": "Tượng cổ chưa cười",
+      "source_signature": "4257167ea45fe41d019162201e2532ab94e901b6f45c304f351b709d7f1a5127"
+    },
+    {
+      "n": 253,
+      "title": "Chú thích nhỏ hơn tranh",
+      "source_signature": "756bc263db8a605c2264735ce653479190fda79d22d708b15753331591d175e0"
+    },
+    {
+      "n": 254,
+      "title": "Hướng dẫn nghe đảo chiều",
+      "source_signature": "e6354a04e025e74c51e0910790588c83e5d3fae8800a58adfe0436f2158ec73b"
+    },
+    {
+      "n": 255,
+      "title": "Phòng vọng tiếng thì thầm",
+      "source_signature": "3634c7820882c958069458b033a1644df673779c74787b3f0ce48a799298e318"
+    },
+    {
+      "n": 256,
+      "title": "Tranh chấm nhiều kiên nhẫn",
+      "source_signature": "25491a735e614e1686943801530ddc8e323de015f2936d2d5a4cf1b425e1ece8"
+    },
+    {
+      "n": 257,
+      "title": "Bảng màu thiếu màu trắng",
+      "source_signature": "453379575a4aa6b44dc154b0fb517ff2414b548a510e373ed723ce37fb32614e"
+    },
+    {
+      "n": 258,
+      "title": "Gốm nặn bằng hai ý",
+      "source_signature": "d9ccb1660f4bb413403607cbf78b606d44eec0d847af886348ea8db1700deaa3"
+    },
+    {
+      "n": 259,
+      "title": "Triển lãm bóng bàn tay",
+      "source_signature": "df2548c3d8748e24e4c93d2e78c1f80ad6c823ff5365aaadef6088eb486595df"
+    },
+    {
+      "n": 260,
+      "title": "Ống ngắm toàn ban ngày",
+      "source_signature": "95b23f20136c8454d1f6c17646ed5254962f7850f4d233b564f4816062af82bc"
+    },
+    {
+      "n": 261,
+      "title": "Bản đồ sao gấp nhỏ",
+      "source_signature": "d99ae76b012f06590958c232c8617a0b495a0fae43d814a7baa4a92d09882c48"
+    },
+    {
+      "n": 262,
+      "title": "Đồng hồ mặt trời trong túi",
+      "source_signature": "4704802f293f62e4f9f94fcf66c8816977ed52b071a768df050aaf982fa93845"
+    },
+    {
+      "n": 263,
+      "title": "Kính vạn hoa chia lượt",
+      "source_signature": "05ed528163996991351e28d21f10bfe6f427aba4d4f5b8511c981c18c4700b9d"
+    },
+    {
+      "n": 264,
+      "title": "Bóng dài hơn chủ",
+      "source_signature": "3855bed137a5b661adb87bfa3cb3ff5146d0d11c58c445462837909b1c987a3f"
+    },
+    {
+      "n": 265,
+      "title": "Lăng kính làm cầu vồng",
+      "source_signature": "a9ab62b9d07775557a129c05a86bc7db00fb1649ece78656bc1b4d662586997f"
+    },
+    {
+      "n": 266,
+      "title": "Nam châm chọn bạn",
+      "source_signature": "2cc3661443a44833508d72389feab467fb28d440c7f62dae769bc6ed98669b49"
+    },
+    {
+      "n": 267,
+      "title": "Mầm đậu sau tấm rèm",
+      "source_signature": "23b7881f6c5c5191fb930d712fb15414a4440e038d25cfbe9977e7c598d2c5fa"
+    },
+    {
+      "n": 268,
+      "title": "Giọt nước đua trên lá",
+      "source_signature": "19e04c48d534891252166afe94d768afc14dcb2037a9e33477cb7ea99917ddd0"
+    },
+    {
+      "n": 269,
+      "title": "Cân thăng bằng hai túi",
+      "source_signature": "f5dc1b30e0162f970456abc1b55926d91c5016ffd79a97b5503418f110152382"
+    },
+    {
+      "n": 270,
+      "title": "Ống nói chuyện bịt đầu",
+      "source_signature": "2a46e922c6a5c2850d1cbbeb8426b7839944c123eef520a1d861b4c6c60ffb54"
+    },
+    {
+      "n": 271,
+      "title": "Thuyền giấy có hành lý",
+      "source_signature": "074fc9c51fe64a115a35cad61b643e26fdeb461f6abb5316c5dd1531223c1808"
+    },
+    {
+      "n": 272,
+      "title": "Bong bóng đo bằng thước",
+      "source_signature": "5830351f9831ce59a97c7e47609ff7ede710172840601de4afb4cccb72c1d0f1"
+    },
+    {
+      "n": 273,
+      "title": "La bàn nằm cạnh loa",
+      "source_signature": "6bb4a27451c3ba5aff0c9cb0fc0fa89e9befd428fb29447dd31d986d2633922d"
+    },
+    {
+      "n": 274,
+      "title": "Nhật ký mây không chép",
+      "source_signature": "d37f1288abfd1b1ba14a29a985bf6844a3347d505ed10b7dac19d772c68f0878"
+    },
+    {
+      "n": 275,
+      "title": "Bảo tàng những lần thử",
+      "source_signature": "52ec76de6dc461737ccc3f6c5125723e0b2abf5d62698957aca4629e1279a122"
+    },
+    {
+      "n": 276,
+      "title": "Ga đến nằm trên vé",
+      "source_signature": "d976adec46fa757db4f19481079702871e1706ada14e2cb35b77648a2c99b1ec"
+    },
+    {
+      "n": 277,
+      "title": "Hành lý có bánh mà kẹt",
+      "source_signature": "6525a71875c9e8c506b1e909c7234762b6af8e5f20a5d8af9e0a3d3655dfb43d"
+    },
+    {
+      "n": 278,
+      "title": "Chỗ ngồi theo cửa sổ",
+      "source_signature": "df3df12b10fd6b9ab5c5fba749c1a448397c7c4a1cddbbb7713324ba927431fd"
+    },
+    {
+      "n": 279,
+      "title": "Bản tin tàu nghe thiếu",
+      "source_signature": "da19fa8a56fd035a7368e1ba0b1539ebea11ef658c89b6c8a0e08233907273d8"
+    },
+    {
+      "n": 280,
+      "title": "Dấu vali giống cả nhóm",
+      "source_signature": "1549aa01537bff052528ed573da4f1a0be495414d28d043d9df26dc208e5d9ec"
+    },
+    {
+      "n": 281,
+      "title": "Tấm biển chào quay lưng",
+      "source_signature": "4425483e7c30aee0d9b5ee861290e8e815d68df744a77c1eac93d7af32571986"
+    },
+    {
+      "n": 282,
+      "title": "Bình nước qua trạm",
+      "source_signature": "6b7d771d9212294177309a344ecb753c3d391f0c5bc038b1041fb1f71e82fbe4"
+    },
+    {
+      "n": 283,
+      "title": "Con đường có mùi rơm",
+      "source_signature": "35ba88f638f4adfefe2caacb2cd8af67218ed36d815c2736d539028245f3687b"
+    },
+    {
+      "n": 284,
+      "title": "Gà gáy khác múi giờ",
+      "source_signature": "560b71d6689b9b400c5ec3420f533e5b4d949ba2e371d87c6f7dd3ab99625197"
+    },
+    {
+      "n": 285,
+      "title": "Bù nhìn được mời cơm",
+      "source_signature": "2e826721174f37ca004ddfb3bd02061e3b31904c15e0fe668e90a5515d9a6a08"
+    },
+    {
+      "n": 286,
+      "title": "Luống rau đo bằng dép",
+      "source_signature": "e28081d724eb453733b586369e41041de5ac4bbe206d3750cde50d56bd34582f"
+    },
+    {
+      "n": 287,
+      "title": "Bắp ngô đếm từng hạt",
+      "source_signature": "f56ab32f98852a41a2371a1ac4d22e13fa6eb25df391fd6adcb866a30d6a4def"
+    },
+    {
+      "n": 288,
+      "title": "Rổ trứng đi đường vòng",
+      "source_signature": "3e0304fcbfec0a3a099e762654d06fad9f2ea436e9e55420a68bb0cddcd276d3"
+    },
+    {
+      "n": 289,
+      "title": "Dê ăn bản thuyết trình",
+      "source_signature": "7c4a9a108975664afea75ac0faff7ecebc066820d0e1420fbbbedf2e59316477"
+    },
+    {
+      "n": 290,
+      "title": "Túi hạt có nhãn ngược",
+      "source_signature": "e7959d35d74ee759ec148fad0bccc55d68c6efa441050039ec5f6cefa9438c43"
+    },
+    {
+      "n": 291,
+      "title": "Cầu gỗ đếm bước nhỏ",
+      "source_signature": "87ff3b77725e1215a0234023cf9dee2a7dd543a83803465043e0ae2fec1aa5ea"
+    },
+    {
+      "n": 292,
+      "title": "Sương trong chiếc lọ",
+      "source_signature": "44cd1067a5613143e1973b27c6cb4b253ed28c7b3322b0c8f43fa7c1cd9c1f37"
+    },
+    {
+      "n": 293,
+      "title": "Giỏ dâu giữ nguyên lá",
+      "source_signature": "c7c9d9c511f5f6b074ab96f171e2eff2cb6737664830aad6cb24c03a9ce43548"
+    },
+    {
+      "n": 294,
+      "title": "Cối xay chờ nguyên liệu",
+      "source_signature": "e4d16762e1fd163190d86e7818b2a8e9867551dbbc3457acd66ed312a928d75e"
+    },
+    {
+      "n": 295,
+      "title": "Bình tưới được bịt kín",
+      "source_signature": "2c6c585cdf1d7d1db28ef06383a1880007a81ea1038ca0e3af454e672c4170ec"
+    },
+    {
+      "n": 296,
+      "title": "Tấm ảnh chụp mùi hoa",
+      "source_signature": "45129b44be179c56273ad05491face5a5c34e24dd609bd2c6e7e1bf69b95c35b"
+    },
+    {
+      "n": 297,
+      "title": "Dép rửa chờ người về",
+      "source_signature": "ac49f4d086f63d1a92fe333e7db19d979fe95cb5fa253a42930e0aedf04ec9b9"
+    },
+    {
+      "n": 298,
+      "title": "Chuyến xe qua giấc ngủ",
+      "source_signature": "bed596bbba168a2c7db4af2901b1114996cc692d5f0e8d6bcc3548097dffa66c"
+    },
+    {
+      "n": 299,
+      "title": "Quà quê phân theo mùi",
+      "source_signature": "f839e5429782a7355ab692e03e93960ca3be2bef424974732cfd6631f9316fdc"
+    },
+    {
+      "n": 300,
+      "title": "Một chuyến về nhiều chuyện",
+      "source_signature": "d981c59e744529c59bc32bf6192d0bacccfb69563c24b2773236ef9ab0745039"
+    },
+    {
+      "n": 301,
+      "title": "Khuôn bánh ăn được",
+      "source_signature": "d6a9beb0ea676b3e48e0cf8ddb13ff1724acc232af7933f3944fa783bc817406"
+    },
+    {
+      "n": 302,
+      "title": "Túi bắt kem viết nháp",
+      "source_signature": "9feb7814c3a206176ac09447b6d8d95492067b913330eb05be1e51db8a33d12d"
+    },
+    {
+      "n": 303,
+      "title": "Bột áo cho cái bàn",
+      "source_signature": "4e338cb3b398373eddb6d466c1597b1dda7cc22b350543469eeff9ce4789b5b7"
+    },
+    {
+      "n": 304,
+      "title": "Rây bột giữ hạt to",
+      "source_signature": "cf9272de6ab07411b6cf85ae1af24580eed610930c5e478333bdce2e0b8dbf97"
+    },
+    {
+      "n": 305,
+      "title": "Bánh cuộn nhiều lớp giấy",
+      "source_signature": "2af9f4b582cb8d2c700aa536480cb4d81fa47ce4c21f76f3103a7657f23c36d5"
+    },
+    {
+      "n": 306,
+      "title": "Hũ đường đổi chỗ muối",
+      "source_signature": "f2242c3334a47ce59c4deed05451571496353ddb015223174a27609920b9a01f"
+    },
+    {
+      "n": 307,
+      "title": "Đồng hồ ướp chạy quanh",
+      "source_signature": "e53dcf52fff14a3e1ad3bf0bddd53f1d9fe22a6496721ec84d3c6d8a01ea3432"
+    },
+    {
+      "n": 308,
+      "title": "Rau cuốn dài hơn đĩa",
+      "source_signature": "7412f214294d22d901f55c8237b88fb76d5480f5b9bd8cfd215ea7dd1a765ab7"
+    },
+    {
+      "n": 309,
+      "title": "Mứt chờ nhãn khô",
+      "source_signature": "5b4093f4220ab1a008c1ca8fd8dc01af67d32ca45c814a5d041c3525a34839ec"
+    },
+    {
+      "n": 310,
+      "title": "Cơm nắm theo hình mẫu",
+      "source_signature": "358f7f99a1b37c6d09ef42a69671ee21d09594f32792d93313ca91346284b958"
+    },
+    {
+      "n": 311,
+      "title": "Bánh quy có số thứ tự",
+      "source_signature": "335f8764d539697fed7aa996f2502ff31972b1e5e8dbfdf6774cb73873ede357"
+    },
+    {
+      "n": 312,
+      "title": "Mùi thơm đi qua cửa",
+      "source_signature": "ec0bd3ee45b612ebb341917cb043e93f2eed5346ef5ccddae79587da25b2443e"
+    },
+    {
+      "n": 313,
+      "title": "Đĩa trang trí toàn lá",
+      "source_signature": "988edc5aa889d329ee1d3ef8befa7901c517ebf1cf640089b87aef5b6f15bd98"
+    },
+    {
+      "n": 314,
+      "title": "Nồi hấp gói lời nhắn",
+      "source_signature": "1e9297faf995209e3ad119c71ce770f364522640ccaaac9c4cf96a3900f48437"
+    },
+    {
+      "n": 315,
+      "title": "Cắt sợi bằng ánh mắt",
+      "source_signature": "dbe4333c58a1e9a342c1cceb06b709cf6a6acb7305dc27c1c6a3401a8a1be4d7"
+    },
+    {
+      "n": 316,
+      "title": "Nước chấm ở đĩa phẳng",
+      "source_signature": "d0c6d7cd114ca0830edebc207f67269156b35942be78b3871a55bb4a55d30602"
+    },
+    {
+      "n": 317,
+      "title": "Tạp dề buộc vào ghế",
+      "source_signature": "f6232ff16d026af8fd8729b462f89a12f5639c5b8ed02c384fa76f210b456bd6"
+    },
+    {
+      "n": 318,
+      "title": "Mẻ bột nở nhận phòng",
+      "source_signature": "240cd14b3f4da0726f8f4ffc9c078ae6f20dbcecd4abae553d05fe500e220395"
+    },
+    {
+      "n": 319,
+      "title": "Chanh vắt gặp rổ",
+      "source_signature": "254d2890501ec76ae0e2eb4a0e1f5b6c373bc2164358220a7772fbe9c8a93ad7"
+    },
+    {
+      "n": 320,
+      "title": "Tủ mát có bản đồ",
+      "source_signature": "f99c82af18b5f566862c93ca3fa0a5a2e3e7c3eabfd7946448065d6d8ca62f80"
+    },
+    {
+      "n": 321,
+      "title": "Bánh rán chờ chụp hình",
+      "source_signature": "947c247de7778ae0d9ba92b0c243cf0ff64d50bc2bfe8b8db281880488e57c1a"
+    },
+    {
+      "n": 322,
+      "title": "Công thức có dấu phẩy",
+      "source_signature": "6ad70dcb83b8330021229089431a8799e8eb4338032714bdee7587a713b54dd3"
+    },
+    {
+      "n": 323,
+      "title": "Hũ dưa mang lịch riêng",
+      "source_signature": "935d606c1999207c15eb36d881b7c5480f447cffcc26a48ae3c1919b9dd2cb7e"
+    },
+    {
+      "n": 324,
+      "title": "Món cuối cùng còn đĩa",
+      "source_signature": "a6eff20e23b827ce655a1162003094c76f25d84efa36e738de80606164c8b8de"
+    },
+    {
+      "n": 325,
+      "title": "Bữa cơm không thi thố",
+      "source_signature": "33b860874827346573a88bce08f49312d036a978d72c65d9bb4a876f5ce20e2d"
+    },
+    {
+      "n": 326,
+      "title": "Ô chữ chỉ có tên mình",
+      "source_signature": "91ab9298267b915c32622fd968cef1b1a5aa13b53a1d35eb9bf1b33962e6baa9"
+    },
+    {
+      "n": 327,
+      "title": "Cờ vua quân tốt lên ngôi",
+      "source_signature": "13753d7835918bb56a4a7d7abb7ef65b969b18025cc35fcbfdf0cae86e2e906c"
+    },
+    {
+      "n": 328,
+      "title": "Xúc xắc toàn mặt vui",
+      "source_signature": "3eba5b725b11ace5a68df2fa836726485e9caceec3645eefe3a7d060857ce5fe"
+    },
+    {
+      "n": 329,
+      "title": "Ghép hình thiếu góc trời",
+      "source_signature": "ffda60a1583f6e30d6e13b65b4ff89a9054ed01217dfc8fafdb6897771174101"
+    },
+    {
+      "n": 330,
+      "title": "Đoán chữ bằng chiếc đuôi",
+      "source_signature": "adfb2d401246ab5ce605fdab40580809a12aea94bb062cfb2ed0d14a818ed331"
+    },
+    {
+      "n": 331,
+      "title": "Câu đố dài hơn đáp án",
+      "source_signature": "3a6a86b566e917b4424c312590a9de43b249e5a1a75726a187b1aa7747e1b833"
+    },
+    {
+      "n": 332,
+      "title": "Nối chữ vào tờ giấy",
+      "source_signature": "1da9eb0b0e3eb7d884a8e7e3ade2f2e79250ad52e387bd7a35b94c732043aba2"
+    },
+    {
+      "n": 333,
+      "title": "Dấu hỏi đặt nhầm cuối",
+      "source_signature": "e1ada2d7e573fe3e91bf64d5f4b3b5094233f0fe642668eef1921ba848c3a78a"
+    },
+    {
+      "n": 334,
+      "title": "Từ điển mở chữ cuối",
+      "source_signature": "ac7e9f659c8687c7ad88828b654336959214c798ecbb45b111427e49dbf417f2"
+    },
+    {
+      "n": 335,
+      "title": "Bản dịch toàn tiếng bụng",
+      "source_signature": "4b1a8d9ff4396203f11ad40f3187b3ac4054dbb1645f970e86f266fbb6ee4321"
+    },
+    {
+      "n": 336,
+      "title": "Đọc diễn cảm phần mục lục",
+      "source_signature": "4f82cd46782459722a46145c68c0fdf9696ee5739caa4af81b8d4ccca21b43e6"
+    },
+    {
+      "n": 337,
+      "title": "Bài thơ vần với cá",
+      "source_signature": "f3c9bf06749a603c59a45d34c7cc5d704958ed27cc16b5a8918e5bed4da46fb6"
+    },
+    {
+      "n": 338,
+      "title": "Truyện tranh thiếu ô cuối",
+      "source_signature": "0fff847bde797fb9e0fc6db84dbcdedeed742caa29fd23d67fef7ba0f6ea576c"
+    },
+    {
+      "n": 339,
+      "title": "Vòng thi nhớ tên đồ",
+      "source_signature": "81d53dec8c3e4ea94b8fbca6ccc02d7ecfcfa2b0159dd3177b44dc70562ff2c9"
+    },
+    {
+      "n": 340,
+      "title": "Trò tìm điểm khác nhau",
+      "source_signature": "6c0c1392448eec052f93111f2ecef335b507ba03c123ca4abb4101fe16663482"
+    },
+    {
+      "n": 341,
+      "title": "Thẻ nhớ nằm trong hộp",
+      "source_signature": "297cfcfac96cf391df31a565b2bb19de678bdccea22e5fb91190f679492c45d3"
+    },
+    {
+      "n": 342,
+      "title": "Kéo búa bao toàn bút",
+      "source_signature": "b960e70f761675238b82d470f785746b374711e50e51f362d6a50cbfef3728c7"
+    },
+    {
+      "n": 343,
+      "title": "Mê cung vẽ lối thoát",
+      "source_signature": "9d0ff6e0d91ed94beda5723e55b4ad37d389a4c37add0a8d5f6b5b649d746077"
+    },
+    {
+      "n": 344,
+      "title": "Quân cờ mang tên bữa tối",
+      "source_signature": "cf3eb74bc87ce763ed5a46372e5b023db69295d2e7eb42807aa51e36a3243201"
+    },
+    {
+      "n": 345,
+      "title": "Đố vui bằng chữ nhỏ",
+      "source_signature": "b305bec2c44e79f2154f486bda1c4f12cf0227cd4456d9ff970d1648a12a1365"
+    },
+    {
+      "n": 346,
+      "title": "Chuyện kể có nút tạm dừng",
+      "source_signature": "60be289847e6839e63221a0a7ca4149b0e5fb137e681f6326fe4f524eb3e240a"
+    },
+    {
+      "n": 347,
+      "title": "Cuộc thi xếp từ dài",
+      "source_signature": "89ee9e9a0dec58bebf40cd8388a519ee4be140b359080e13ce3c2e4cf74a4d5f"
+    },
+    {
+      "n": 348,
+      "title": "Mật thư toàn lời chào",
+      "source_signature": "1d9e5ed8541851dc8a24c9d7e1892c87064ba0b1a8aeb4711c0e93836cff6841"
+    },
+    {
+      "n": 349,
+      "title": "Đọc ngược tên món mới",
+      "source_signature": "faf0891830e0d4492539f6b45301319ebdbbd67c6e5bc3e40d11e217e843c1dd"
+    },
+    {
+      "n": 350,
+      "title": "Tấm thẻ ai cũng thắng",
+      "source_signature": "8b8d1ab2bbd2b945e8680fc263ea101f7055ceb106917480812518dac1746e7e"
+    },
+    {
+      "n": 351,
+      "title": "Tiệm in màu lá thật",
+      "source_signature": "110adeab3fea6a10b2ae08cc408f1f691b66f33c6da04c064ab74107f14726a0"
+    },
+    {
+      "n": 352,
+      "title": "Tiệm giặt treo nhãn trước",
+      "source_signature": "cb66a6be600b3a59722e6a8126dcdf38a72f842d6bd72a3fd4613213366f2ce1"
+    },
+    {
+      "n": 353,
+      "title": "Cúc áo đủ màu mới",
+      "source_signature": "01e3bff48341eb4cbafcba4a3717b5263aa8722483e72c89428baebcbe8810a9"
+    },
+    {
+      "n": 354,
+      "title": "Bó hoa có mặt trước",
+      "source_signature": "b3b20cf6634744dd0464099e9ad0f83d6c031e8e6f0c4a4f6816b88b1d56954a"
+    },
+    {
+      "n": 355,
+      "title": "Tiệm vá dép giữ dấu",
+      "source_signature": "e72cc40bc1e8cfcb8994b29523b8728fa7830b03cccde378bdfb41b63cc58b66"
+    },
+    {
+      "n": 356,
+      "title": "Bảng giá phông quá bay",
+      "source_signature": "3c2f6a70d2aa2fc8491dd69cdbce5f48aa6779698c6b70cb42ef411535bf8339"
+    },
+    {
+      "n": 357,
+      "title": "Gói quà dây dài hơn quà",
+      "source_signature": "d6bb2a24648ac00554bbf16a3eaa76857bf6c602ef33994a3f1321c41bbff4ab"
+    },
+    {
+      "n": 358,
+      "title": "Dấu đóng chưa có mực",
+      "source_signature": "5a923618b67642e1e6ec6b0c3d6d81cb50d8c828075f59bbb9415753735460cd"
+    },
+    {
+      "n": 359,
+      "title": "Thiệp cảm ơn in hai tên",
+      "source_signature": "139186bf4fcb30e17c5c50592b9969a5ea5d9a7c458df288dbc230403a8f150b"
+    },
+    {
+      "n": 360,
+      "title": "Đặt lịch cho chiếc ghế",
+      "source_signature": "689c79a080659b2737349f07287764f66f0c90718633079da077ca44685b8063"
+    },
+    {
+      "n": 361,
+      "title": "Giấy biên nhận gấp thuyền",
+      "source_signature": "2fa494986e188d21770e948c9f7e443111a51d8cb97721f8088e0676ff168ee2"
+    },
+    {
+      "n": 362,
+      "title": "Đơn hàng có hai chữ ký",
+      "source_signature": "ab15f9606bc8ef6e3115533adf477496f5560441b87c750ecaaf75b372ebcb04"
+    },
+    {
+      "n": 363,
+      "title": "Giỏ hàng số lượng mặc định",
+      "source_signature": "929231f1ee65ddcf7824ffe6637325df62e0bcaca565253367bcd6a5817a555a"
+    },
+    {
+      "n": 364,
+      "title": "Ảnh sản phẩm thêm bóng",
+      "source_signature": "605894415ede1134da392ac1ff7d5840bc68d9a9e0ac22b7117dd6860d3444ef"
+    },
+    {
+      "n": 365,
+      "title": "Giao đúng tầng số nhà",
+      "source_signature": "5e63586b87b23047c7ed42fb22ea62758d349a639989f56f41614663c1a35585"
+    },
+    {
+      "n": 366,
+      "title": "Tem hàng dễ vỡ ở trong",
+      "source_signature": "9de2f741d79c861fb4259cb0026f0a7df7c7e2a64bee77c9ff3dbace490f44dc"
+    },
+    {
+      "n": 367,
+      "title": "Quầy thu ngân thiếu túi",
+      "source_signature": "e1a8240ae70c24863a377c217297745ea914d7412d105ecd75dc251a795c6aa2"
+    },
+    {
+      "n": 368,
+      "title": "Thẻ nhân viên mặt sau",
+      "source_signature": "5ba4468441d61f792fb7131204eb832f2751b919aa2a2b30ba107e8b3ed67ff9"
+    },
+    {
+      "n": 369,
+      "title": "Danh thiếp ghi quá đủ",
+      "source_signature": "d29dfad88a3acecf85183b2eddb6f778f3f8e7c16800f061cdcda0988484322b"
+    },
+    {
+      "n": 370,
+      "title": "Báo giá có dấu sao",
+      "source_signature": "c067e722c8eaa3f5f8972c832ad30b11c0069e3d207ae18c18f2feeeeab03542"
+    },
+    {
+      "n": 371,
+      "title": "Khuyến mãi hết giấy nháp",
+      "source_signature": "8858da4f40f4578dabec228e975417182a5ecdd1372dc69ff785e4d716ae21ba"
+    },
+    {
+      "n": 372,
+      "title": "Khăn trải bàn theo chiều",
+      "source_signature": "b798e17cfea6f4e36d1c259de0dc9fc7de36c40cb98d2475ee5a02d0c65df6b2"
+    },
+    {
+      "n": 373,
+      "title": "Thẻ tích lượt cho cái kéo",
+      "source_signature": "a0f39eec04a4e93e9f6d50ba27b23db562fde196f05c721783fc389811c6fe87"
+    },
+    {
+      "n": 374,
+      "title": "Quầy tư vấn có câu hỏi",
+      "source_signature": "5c36c7d5f7ecca375e82ea4e464803c106ab36d6c54fcde8f008618b0322a350"
+    },
+    {
+      "n": 375,
+      "title": "Tiệm nhỏ giữ lời hẹn",
+      "source_signature": "13fb0c7f982d28527dae30b8c92ed6d884093e0df60dfe317566ba7e8c907083"
+    },
+    {
+      "n": 376,
+      "title": "Túi vải có cửa bí mật",
+      "source_signature": "9a7cea4dda7af878a4a8b9c263f8c7275ac3b4cbefd155df70fb362b61d18792"
+    },
+    {
+      "n": 377,
+      "title": "Bã cà phê làm triển lãm",
+      "source_signature": "7b33417f50483bdfd4af79ede9f1a43e0b1aadc4e1d657dd7f0e6246dde19931"
+    },
+    {
+      "n": 378,
+      "title": "Ống đo mưa đủ chỉ tiêu",
+      "source_signature": "8a4f568a97db75af890bde9d21d7690b92003ef684003ec41cca980b88e5775f"
+    },
+    {
+      "n": 379,
+      "title": "Ủ lá có món tráng miệng",
+      "source_signature": "12f0a507ec588f7f4a05c4144c52ae4c7bd9bce78ebdf182bbdcc40951772fb9"
+    },
+    {
+      "n": 380,
+      "title": "Hạt bay về chiếc mũ",
+      "source_signature": "8fb092d5f0a872168458c7ade424ec8ab244bfbd74b2e3922db6e1ca30ed7f12"
+    },
+    {
+      "n": 381,
+      "title": "Đồng xu chờ điều ước",
+      "source_signature": "36bc51edf8a5b6e336e7d56e5cb8f649f8200c781316785df10134debff8275b"
+    },
+    {
+      "n": 382,
+      "title": "Dây hạt quên nút chặn",
+      "source_signature": "b5a45dfbfc9d3727e5cf8c409e55e0bd41a084328e01ac4ea0b816bc3e543b42"
+    },
+    {
+      "n": 383,
+      "title": "Đô mi nô cách một gang",
+      "source_signature": "aaa4f53149e2e388be5d937ddbf95918c0d8f0eb433233a9eefa0a310828befc"
+    },
+    {
+      "n": 384,
+      "title": "Diều giấy trong lọ thủy tinh",
+      "source_signature": "c01df220974745086217dae76607a93957462244ee284b324cb7750180e7000a"
+    },
+    {
+      "n": 385,
+      "title": "Tranh cát mang ra gió",
+      "source_signature": "aa88c2153f0aa658e3be79a87ef9eef866be61670f172cd50b380fa5fd42bed0"
+    },
+    {
+      "n": 386,
+      "title": "Bàn bóng bàn quá lịch sự",
+      "source_signature": "1015f8632fae4b60c88972f3fbe1279789603ed0cfbca886c748f0b9719dc368"
+    },
+    {
+      "n": 387,
+      "title": "Đạo cụ táo không có mùi",
+      "source_signature": "1e6c9af3b3ca8e7ceef3f545f8f07a214f0b93edabe2963f6d09848d923713e6"
+    },
+    {
+      "n": 388,
+      "title": "Áo phi hành gia qua cửa",
+      "source_signature": "22783745ade03a23f9e6d719587fc93882c42b70409befa493ff5172267e29d0"
+    },
+    {
+      "n": 389,
+      "title": "Ảo thuật nhầm túi áo",
+      "source_signature": "68d85e6bc26471a9eaa528e37f5f5070878d27a082eab64288cdbddbc693bdc9"
+    },
+    {
+      "n": 390,
+      "title": "Râu giả chọn sai màu",
+      "source_signature": "3cec45ff7dfa87cb47daff81b795cfd6ed399a3cddb424498a4662af7b78d950"
+    },
+    {
+      "n": 391,
+      "title": "Tấm rèm chào quá sớm",
+      "source_signature": "fcf0b4296543b40aff5a8966ba0049eb7713098989f00a27527c0f4b81abbb35"
+    },
+    {
+      "n": 392,
+      "title": "Micro dành cho tiếng thở",
+      "source_signature": "1c594d3fd4e76e720052c92954c06feffe5dd70f3e587ac0d6d4ebaf103de853"
+    },
+    {
+      "n": 393,
+      "title": "Kịch bản có chữ nghỉ",
+      "source_signature": "7e91bccc9093b1825bf85812cef7e827d621fff0a5a44314fb1319855c3f1691"
+    },
+    {
+      "n": 394,
+      "title": "Đạo diễn ngồi hàng cuối",
+      "source_signature": "9b918a2ff9dca18c3b0318df1c355e3311a7ca236a627911697ef4d0e610f4d6"
+    },
+    {
+      "n": 395,
+      "title": "Hoa tặng đứng sai cánh gà",
+      "source_signature": "7d4108807c18f682fbe32596557b478f95da55dcb7bb63783580b4c7299d9e49"
+    },
+    {
+      "n": 396,
+      "title": "Tiếng cười tới chậm một nhịp",
+      "source_signature": "85928331fa2d24e537380638dce99c2479c94893642f714b175f91ebe529f5e8"
+    },
+    {
+      "n": 397,
+      "title": "Vé mời cho người giữ cửa",
+      "source_signature": "05542bcf3f6ddecafd378308e005c3b155e86c17d4137fbd502ed20185b23f91"
+    },
+    {
+      "n": 398,
+      "title": "Ảnh sau cùng còn sân khấu",
+      "source_signature": "43f495287565dcdbb9255a3a28b2a23aa98b1638eae65cb0e7823eada4deed6f"
+    },
+    {
+      "n": 399,
+      "title": "Tràng vỗ tay đúng lúc",
+      "source_signature": "b04b502507e336a9207e6e6c3b2627a420f62a36ccf0c3d6dbd101852e9c7d0c"
+    },
+    {
+      "n": 400,
+      "title": "Câu kết cứu mẻ bánh",
+      "source_signature": "7a888eeb46961052bc2e78fad7780f232539708111eef6ef2d83e62d2946a9ad"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "completed": "2027-01-01T22:51:48+07:00",
+  "new": 200,
+  "first": 201,
+  "last": 400,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "failures": {},
+  "dialogue_takes": 1600,
+  "seconds": 4331.713,
+  "current_receipts_validated": true
+}

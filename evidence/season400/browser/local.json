@@ -1,0 +1,235 @@
+{
+  "status": "PASS",
+  "at": "2027-01-01T22:57:05+07:00",
+  "catalog_sha256": "13cddadc318226bf94dbc64df43721f793be35d0b721d51a2a6ade14dedc741b",
+  "scenarios": [
+    {
+      "status": "PASS",
+      "kind": "http",
+      "width": 1366,
+      "tested": [
+        {
+          "n": 21,
+          "seconds": 38.541667,
+          "decoded_frames": 9,
+          "source": "http://127.0.0.1:49465/media/videos/tap-21-mat-trang-bi-mat.mp4"
+        },
+        {
+          "n": 200,
+          "seconds": 33.875,
+          "decoded_frames": 8,
+          "source": "http://127.0.0.1:49465/media/videos/tap-200-hai-tram-lan-bat-cuoi.mp4"
+        },
+        {
+          "n": 201,
+          "seconds": 20.666667,
+          "decoded_frames": 8,
+          "source": "http://127.0.0.1:49465/media/videos/tap-201-oc-vit-du-mot-con.mp4"
+        },
+        {
+          "n": 250,
+          "seconds": 20.75,
+          "decoded_frames": 8,
+          "source": "http://127.0.0.1:49465/media/videos/tap-250-mot-hem-nhieu-cach-giup.mp4"
+        },
+        {
+          "n": 300,
+          "seconds": 22.625,
+          "decoded_frames": 8,
+          "source": "http://127.0.0.1:49465/media/videos/tap-300-mot-chuyen-ve-nhieu-chuyen.mp4"
+        },
+        {
+          "n": 350,
+          "seconds": 21.833333,
+          "decoded_frames": 16,
+          "source": "http://127.0.0.1:49465/media/videos/tap-350-tam-the-ai-cung-thang.mp4"
+        },
+        {
+          "n": 400,
+          "seconds": 27.666667,
+          "decoded_frames": 8,
+          "source": "http://127.0.0.1:49465/media/videos/tap-400-cau-ket-cuu-me-banh.mp4"
+        }
+      ],
+      "errors": [],
+      "search": true,
+      "retired_hidden": true,
+      "retired_url_redirect": true,
+      "seek": true,
+      "auto_next": true,
+      "resume": true,
+      "last_boundary": true
+    },
+    {
+      "status": "PASS",
+      "kind": "http",
+      "width": 390,
+      "tested": [
+        {
+          "n": 21,
+          "seconds": 38.541667,
+          "decoded_frames": 8,
+          "source": "http://127.0.0.1:49465/media/videos/tap-21-mat-trang-bi-mat.mp4"
+        },
+        {
+          "n": 200,
+          "seconds": 33.875,
+          "decoded_frames": 8,
+          "source": "http://127.0.0.1:49465/media/videos/tap-200-hai-tram-lan-bat-cuoi.mp4"
+        },
+        {
+          "n": 201,
+          "seconds": 20.666667,
+          "decoded_frames": 8,
+          "source": "http://127.0.0.1:49465/media/videos/tap-201-oc-vit-du-mot-con.mp4"
+        },
+        {
+          "n": 250,
+          "seconds": 20.75,
+          "decoded_frames": 8,
+          "source": "http://127.0.0.1:49465/media/videos/tap-250-mot-hem-nhieu-cach-giup.mp4"
+        },
+        {
+          "n": 300,
+          "seconds": 22.625,
+          "decoded_frames": 8,
+          "source": "http://127.0.0.1:49465/media/videos/tap-300-mot-chuyen-ve-nhieu-chuyen.mp4"
+        },
+        {
+          "n": 350,
+          "seconds": 21.833333,
+          "decoded_frames": 8,
+          "source": "http://127.0.0.1:49465/media/videos/tap-350-tam-the-ai-cung-thang.mp4"
+        },
+        {
+          "n": 400,
+          "seconds": 27.666667,
+          "decoded_frames": 8,
+          "source": "http://127.0.0.1:49465/media/videos/tap-400-cau-ket-cuu-me-banh.mp4"
+        }
+      ],
+      "errors": [],
+      "search": true,
+      "retired_hidden": true,
+      "retired_url_redirect": true,
+      "seek": true,
+      "auto_next": true,
+      "resume": true,
+      "last_boundary": true
+    },
+    {
+      "status": "PASS",
+      "kind": "offline",
+      "width": 1366,
+      "tested": [
+        {
+          "n": 21,
+          "seconds": 38.541667,
+          "decoded_frames": 8,
+          "source": "file:///D:/HEM-HAY-CUOI/docs/media/videos/tap-21-mat-trang-bi-mat.mp4"
+        },
+        {
+          "n": 200,
+          "seconds": 33.875,
+          "decoded_frames": 8,
+          "source": "file:///D:/HEM-HAY-CUOI/docs/media/videos/tap-200-hai-tram-lan-bat-cuoi.mp4"
+        },
+        {
+          "n": 201,
+          "seconds": 20.666667,
+          "decoded_frames": 8,
+          "source": "file:///D:/HEM-HAY-CUOI/docs/media/videos/tap-201-oc-vit-du-mot-con.mp4"
+        },
+        {
+          "n": 250,
+          "seconds": 20.75,
+          "decoded_frames": 8,
+          "source": "file:///D:/HEM-HAY-CUOI/docs/media/videos/tap-250-mot-hem-nhieu-cach-giup.mp4"
+        },
+        {
+          "n": 300,
+          "seconds": 22.625,
+          "decoded_frames": 8,
+          "source": "file:///D:/HEM-HAY-CUOI/docs/media/videos/tap-300-mot-chuyen-ve-nhieu-chuyen.mp4"
+        },
+        {
+          "n": 350,
+          "seconds": 21.833333,
+          "decoded_frames": 8,
+          "source": "file:///D:/HEM-HAY-CUOI/docs/media/videos/tap-350-tam-the-ai-cung-thang.mp4"
+        },
+        {
+          "n": 400,
+          "seconds": 27.666667,
+          "decoded_frames": 8,
+          "source": "file:///D:/HEM-HAY-CUOI/docs/media/videos/tap-400-cau-ket-cuu-me-banh.mp4"
+        }
+      ],
+      "errors": [],
+      "search": true,
+      "retired_hidden": true,
+      "retired_url_redirect": true,
+      "seek": true,
+      "auto_next": true,
+      "resume": true,
+      "last_boundary": true
+    },
+    {
+      "status": "PASS",
+      "kind": "offline",
+      "width": 390,
+      "tested": [
+        {
+          "n": 21,
+          "seconds": 38.541667,
+          "decoded_frames": 8,
+          "source": "file:///D:/HEM-HAY-CUOI/docs/media/videos/tap-21-mat-trang-bi-mat.mp4"
+        },
+        {
+          "n": 200,
+          "seconds": 33.875,
+          "decoded_frames": 8,
+          "source": "file:///D:/HEM-HAY-CUOI/docs/media/videos/tap-200-hai-tram-lan-bat-cuoi.mp4"
+        },
+        {
+          "n": 201,
+          "seconds": 20.666667,
+          "decoded_frames": 8,
+          "source": "file:///D:/HEM-HAY-CUOI/docs/media/videos/tap-201-oc-vit-du-mot-con.mp4"
+        },
+        {
+          "n": 250,
+          "seconds": 20.75,
+          "decoded_frames": 8,
+          "source": "file:///D:/HEM-HAY-CUOI/docs/media/videos/tap-250-mot-hem-nhieu-cach-giup.mp4"
+        },
+        {
+          "n": 300,
+          "seconds": 22.625,
+          "decoded_frames": 8,
+          "source": "file:///D:/HEM-HAY-CUOI/docs/media/videos/tap-300-mot-chuyen-ve-nhieu-chuyen.mp4"
+        },
+        {
+          "n": 350,
+          "seconds": 21.833333,
+          "decoded_frames": 8,
+          "source": "file:///D:/HEM-HAY-CUOI/docs/media/videos/tap-350-tam-the-ai-cung-thang.mp4"
+        },
+        {
+          "n": 400,
+          "seconds": 27.666667,
+          "decoded_frames": 8,
+          "source": "file:///D:/HEM-HAY-CUOI/docs/media/videos/tap-400-cau-ket-cuu-me-banh.mp4"
+        }
+      ],
+      "errors": [],
+      "search": true,
+      "retired_hidden": true,
+      "retired_url_redirect": true,
+      "seek": true,
+      "auto_next": true,
+      "resume": true,
+      "last_boundary": true
+    }
+  ]
+}

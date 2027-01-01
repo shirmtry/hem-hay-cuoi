@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "verified_at": "2027-01-01T22:56:22+07:00",
+  "episodes": 380,
+  "first": 21,
+  "last": 400,
+  "retired": 20,
+  "new": 200,
+  "retained_unchanged": 180,
+  "unique_video_hashes": 380,
+  "unique_visual_sequences": 380,
+  "full_decode_proofs": 380,
+  "local_http_full_sha256_matches": 380,
+  "offline_parity": true,
+  "playlists_match": true,
+  "subtitle_files": 380,
+  "video_format": "H.264 1920x1080 24 fps",
+  "audio_format": "AAC stereo 48000 Hz",
+  "seconds": 9387.459,
+  "video_bytes": 6905077352,
+  "catalog_sha256": "13cddadc318226bf94dbc64df43721f793be35d0b721d51a2a6ade14dedc741b",
+  "source_qa_sha256": "bebe2324c53b18b1a04362383b1c3c9cc03784ad8cec371989f11b6bde34ac63"
+}

@@ -1,0 +1,18 @@
+test_caption_conversion (test_library.LibraryTests.test_caption_conversion) ... ok
+test_existing_asset_protected (test_library.LibraryTests.test_existing_asset_protected) ... ok
+test_no_proof_no_inclusion (test_library.LibraryTests.test_no_proof_no_inclusion) ... ok
+test_ranges (test_library.LibraryTests.test_ranges) ... ok
+test_short_decode_rejected (test_library.LibraryTests.test_short_decode_rejected) ... ok
+test_unique_ids (test_library.LibraryTests.test_unique_ids) ... ok
+test_visual_duplicate_rejected (test_library.LibraryTests.test_visual_duplicate_rejected) ... ok
+test_149_complete_original_scripts (test_season200.ContinuationTests.test_149_complete_original_scripts) ... ok
+test_changed_dialogue_or_staging_invalidates_proof (test_season200.ContinuationTests.test_changed_dialogue_or_staging_invalidates_proof) ... ok
+test_synopses_and_sources_cover_every_new_episode (test_season200.ContinuationTests.test_synopses_and_sources_cover_every_new_episode) ... ok
+test_200_authored_stories (test_season400.Season400Tests.test_200_authored_stories) ... ok
+test_every_new_video_bound_to_script (test_season400.Season400Tests.test_every_new_video_bound_to_script) ... ok
+test_retirement_preserves_numbers (test_season400.Season400Tests.test_retirement_preserves_numbers) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.487s
+
+OK

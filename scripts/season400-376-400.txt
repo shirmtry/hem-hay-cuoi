@@ -1,0 +1,225 @@
+## 376 / Túi vải có cửa bí mật / home / bag / KHÂU ĐÁY CHỪA MIỆNG TÚI / Chiếc túi kín cả hai đầu
+M joy prop wide 0.34 Túi này không rơi đồ nữa.
+V doubt point close 0.37 Em cho thử cuốn sách vào.
+M smug open insert 0.42 Miệng túi sao không mở?
+V flat prop close 0.48 Em khâu lẫn cả hai đầu.
+M shock two action 0.65 Vậy bảo quản kín tuyệt đối.
+V stern point close 0.40 Nhưng chẳng chứa được gì cả.
+M grin open punch 0.96 Em tháo đường chỉ phía trên.
+V flat prop wide 1.12 Để cái túi có việc sau khi được sửa.
+## 377 / Bã cà phê làm triển lãm / cafe / tea / NGUYÊN LIỆU CHO BUỔI THỦ CÔNG / Nghệ thuật ngồi nhầm khay
+V joy prop wide 0.34 Sao khay khách có bã cà phê?
+M doubt point close 0.37 Đó là quả núi em làm.
+V smug open insert 0.42 Em mang lên cùng đồ uống à?
+M flat prop close 0.48 Em muốn tác phẩm có khán giả.
+V shock two action 0.65 Khách tưởng chị quên dọn khay.
+M stern point close 0.40 Vậy em mở bàn trưng bày riêng.
+V grin open punch 0.96 Đúng, ghi rõ buổi thủ công nhé.
+M flat prop wide 1.12 Dạ, quả núi chuyển khỏi đường phục vụ.
+## 378 / Ống đo mưa đủ chỉ tiêu / park / bottle / CHỈ HỨNG NƯỚC TỪ TRỜI / Cơn mưa do Mít phụ
+M joy prop wide 0.34 Hôm nay mưa nhiều ghê chị.
+V doubt point close 0.37 Chị thấy trời vừa lất phất.
+M smug open insert 0.42 Em châm thêm cho đủ vạch.
+V flat prop close 0.48 Ống này để đo mưa thật.
+M shock two action 0.65 Vậy em đã giúp nhầm trời.
+V stern point close 0.40 Đổ ra, bắt đầu đo lại nhé.
+M grin open punch 0.96 Em ghi phần em châm riêng.
+V flat prop wide 1.12 Ghi cả lý do, lần sau mình cùng cười.
+## 379 / Ủ lá có món tráng miệng / park / banana / BỎ VỎ ĐÚNG NGĂN / Nhãn dán đi theo vỏ
+V joy prop wide 0.34 Em nhặt vỏ chuối sạch chưa?
+M doubt point close 0.37 Dạ, cả nhãn em giữ nguyên.
+V smug open insert 0.42 Nhãn dán cần bỏ riêng đấy.
+M flat prop close 0.48 Em tưởng giữ đủ bộ.
+V shock two action 0.65 Chỉ cho đúng nguyên liệu thôi.
+M stern point close 0.40 Vậy nhãn không được dự tiệc.
+V grin open punch 0.96 Em tách ra trước khi gom nhé.
+M flat prop wide 1.12 Dạ, mỗi loại về đúng phần của mình.
+## 380 / Hạt bay về chiếc mũ / park / plant / GIEO Ở Ô ĐẤT ĐÃ CHỌN / Cơn gió có địa chỉ riêng
+M doubt prop wide 0.34 Em gieo hạt rất nghệ thuật.
+V joy point close 0.37 Sao mũ em đầy hạt vậy?
+M worry open insert 0.42 Gió gửi hạt về chỗ cũ.
+V calm prop close 0.48 Mình gieo sát luống đất nhé.
+M shock two action 0.65 Vậy đừng giao hết cho gió.
+V smug point close 0.40 Em cầm từng nhúm nhỏ thôi.
+M joy open punch 0.96 Mũ em hết làm vườn rồi.
+V grin prop wide 1.12 Nó làm mũ sẽ hợp với em hơn.
+## 381 / Đồng xu chờ điều ước / park / coin / ƯỚC XONG VẪN PHẢI LÀM / Điều ước xin giữ đồng tiền
+V joy prop wide 0.34 Em đứng đây lâu chưa?
+M doubt point close 0.37 Em sắp ước tiết kiệm tiền.
+V smug open insert 0.42 Sao chưa thả đồng xu?
+M flat prop close 0.48 Em đang hỏi giữ lại được không.
+V shock two action 0.65 Đài phun nước không trả lời.
+M stern point close 0.40 Vậy im lặng là đồng ý?
+V grin open punch 0.96 Em cất tiền rồi chăm tiết kiệm.
+M flat prop wide 1.12 Dạ, điều ước này có kế hoạch thực hiện.
+## 382 / Dây hạt quên nút chặn / home / card / THẮT NÚT TRƯỚC XÂU HẠT / Chiếc vòng đi qua bàn
+M joy prop wide 0.34 Sao xâu mãi dây vẫn trống?
+V doubt point close 0.37 Đầu dưới em thắt nút chưa?
+M smug open insert 0.42 Em để cuối cùng cho đẹp.
+V flat prop close 0.48 Hạt đang đi hết qua dây.
+M shock two action 0.65 Vậy em mở đường hơi thông.
+V stern point close 0.40 Thắt nút chặn rồi xâu lại.
+M grin open punch 0.96 Em đếm hạt dưới khay trước.
+V flat prop wide 1.12 Chúng vừa tham quan cả bàn thủ công.
+## 383 / Đô mi nô cách một gang / home / card / ĐẶT ĐỦ GẦN ĐỂ CHẠM / Hiệu ứng chờ cây cầu
+V joy prop wide 0.34 Sao quân đầu đổ một mình?
+M doubt point close 0.37 Em tiết kiệm quân để xếp dài.
+V smug open insert 0.42 Nhưng chúng không chạm tới nhau.
+M flat prop close 0.48 Vậy phản ứng thiếu tình hàng xóm.
+V shock two action 0.65 Xếp gần hơn thử nhé.
+M stern point close 0.40 Ồ, cả hàng chạy rồi!
+V grin open punch 0.96 Còn cần dài cả phòng không?
+M flat prop wide 1.12 Không, ngắn mà nối được vui hơn chị.
+## 384 / Diều giấy trong lọ thủy tinh / home / kite / TRƯNG BÀY KHÁC THẢ BAY / Chuyến bay chỉ vừa chiếc lọ
+M joy prop wide 0.34 Diều mini em bền lắm.
+V doubt point close 0.37 Em bỏ trong lọ kín mà.
+M smug open insert 0.42 Giờ em thổi cho bay nhé.
+V flat prop close 0.48 Miệng lọ vẫn đậy nắp kìa.
+M shock two action 0.65 Em giữ để không bay mất.
+V stern point close 0.40 Vậy mình chỉ trưng bày thôi.
+M grin open punch 0.96 Được, em đổi tên triển lãm.
+V flat prop wide 1.12 Diều nghỉ phép nghe cũng dễ thương.
+## 385 / Tranh cát mang ra gió / park / frame / GIỮ TÁC PHẨM TRÊN KHAY / Buổi triển lãm đổi hình
+V doubt prop wide 0.34 Sao con cá thành vệt dài?
+M joy point close 0.37 Em vừa mang tranh ra sân.
+V worry open insert 0.42 Gió cuốn lớp cát mỏng rồi.
+M calm prop close 0.48 Vậy thiên nhiên vẽ thêm à?
+V shock two action 0.65 Mình che khay trước khi mang.
+M smug point close 0.40 Em chụp lại bản mới nhé.
+V joy open punch 0.96 Rồi đem vào nơi kín gió.
+M grin prop wide 1.12 Dạ, hôm nay tác giả có thêm trợ lý.
+## 386 / Bàn bóng bàn quá lịch sự / park / weight / ĐÁNH QUA LƯỚI RỒI ĐỔI LƯỢT / Quả bóng mời qua mời lại
+M joy prop wide 0.34 Chị giao trước cho vui.
+V doubt point close 0.37 Em mới tập, em giao đi.
+M smug open insert 0.42 Em kính nhường chị trước.
+V flat prop close 0.48 Mình nhường nhau ba lượt rồi.
+M shock two action 0.65 Vậy ai đang dẫn điểm?
+V stern point close 0.40 Sự lịch sự đang dẫn đầu.
+M grin open punch 0.96 Để em giao một quả nhé.
+V flat prop wide 1.12 Được, cuối cùng quả bóng được đi làm.
+## 387 / Đạo cụ táo không có mùi / street / melon / ĐỒ GIẢ DÀNH CHO DIỄN / Vai diễn đói thật
+V joy prop wide 0.34 Em ngắm quả táo làm gì?
+M doubt point close 0.37 Em chờ nó chín thêm.
+V smug open insert 0.42 Đó là đồ bằng xốp mà.
+M flat prop close 0.48 Thảo nào không thơm chút nào.
+V shock two action 0.65 Lên sân khấu mình diễn thôi.
+M stern point close 0.40 Còn bụng em phải diễn à?
+V grin open punch 0.96 Hết cảnh chị có bánh thật.
+M flat prop wide 1.12 Dạ, em xin diễn xong thật nhanh.
+## 388 / Áo phi hành gia qua cửa / street / shirt / THỬ ĐI CÙNG TRANG PHỤC / Vũ trụ hơi hẹp cửa
+M joy prop wide 0.34 Em sẵn sàng lên vũ trụ!
+V doubt point close 0.37 Em qua cửa sân khấu trước nhé.
+M smug open insert 0.42 Vai áo mắc hai bên rồi.
+V flat prop close 0.48 Mình thử cửa trước khi diễn mà.
+M shock two action 0.65 Em chỉ thử đứng ngắm gương.
+V stern point close 0.40 Vũ trụ này cần lối rộng hơn.
+M grin open punch 0.96 Em tháo vòng vai rồi mặc lại.
+V flat prop wide 1.12 Chị giữ cửa, phi hành gia cứ bình tĩnh.
+## 389 / Ảo thuật nhầm túi áo / street / coin / TẬP LẠI ĐÚNG TRÌNH TỰ / Đồng xu biến mất thật
+V joy prop wide 0.34 Em sắp làm phép gì?
+M doubt point close 0.37 Làm đồng xu biến mất.
+V smug open insert 0.42 Rồi em lấy nó ra đâu?
+M flat prop close 0.48 Em đổi áo, quên luôn túi.
+V shock two action 0.65 Vậy mất thật rồi hả?
+M stern point close 0.40 Áo cũ còn treo sau ghế.
+V grin open punch 0.96 Lấy lại rồi tập thêm nhé.
+M flat prop wide 1.12 Dạ, phép màu hôm nay có cô Mơ tìm giúp.
+## 390 / Râu giả chọn sai màu / street / shirt / PHÂN TRANG PHỤC THEO VAI / Ông cụ có ria hồng
+M doubt prop wide 0.34 Vai ông cụ em ổn chưa?
+V joy point close 0.37 Bộ ria màu hồng từ đâu?
+M worry open insert 0.42 Em lấy gói có ghi ria.
+V calm prop close 0.48 Còn mặt sau ghi vai hề.
+M shock two action 0.65 Vậy ông cụ thích nổi bật.
+V smug point close 0.40 Mình đổi đúng gói cho bạn diễn.
+M joy open punch 0.96 Để bạn hề khỏi nghiêm quá.
+V grin prop wide 1.12 Ừ, mỗi bộ ria có công việc riêng.
+## 391 / Tấm rèm chào quá sớm / street / shirt / CHỜ TÍN HIỆU MỞ MÀN / Khán giả xem cả chuẩn bị
+V joy prop wide 0.34 Sao em mở rèm rồi?
+M doubt point close 0.37 Em nghe người ta vỗ tay.
+V smug open insert 0.42 Đó là bên bán bắp rang.
+M flat prop close 0.48 Giờ khách thấy em cầm chổi.
+V shock two action 0.65 Mình chào rồi xin chờ nhé.
+M stern point close 0.40 Dạ, phần mở đầu là hậu trường.
+V grin open punch 0.96 Khép lại, nghe đúng hiệu lệnh.
+M flat prop wide 1.12 Em dành tràng vỗ tay này cho cây chổi.
+## 392 / Micro dành cho tiếng thở / street / phone / ĐỂ MICRO ĐÚNG KHOẢNG CÁCH / Cơn gió trong lời giới thiệu
+M joy prop wide 0.34 Sao loa giống tiếng gió?
+V doubt point close 0.37 Em dí micro sát miệng quá.
+M smug open insert 0.42 Em muốn ai cũng nghe rõ.
+V flat prop close 0.48 Lùi một chút rồi nói thử.
+M shock two action 0.65 Chào cả nhà, nghe được chưa?
+V stern point close 0.40 Rõ rồi, không có bão nữa.
+M grin open punch 0.96 Vậy em bắt đầu giới thiệu.
+V flat prop wide 1.12 Được, nhớ chừa chỗ cho hơi thở đi ra.
+## 393 / Kịch bản có chữ nghỉ / street / book / CHỈ DẪN KHÔNG ĐỌC THÀNH LỜI / Nhân vật nói luôn dấu chấm
+V joy prop wide 0.34 Sao em nói mở cửa vậy?
+M doubt point close 0.37 Trong giấy ghi mở cửa mà.
+V smug open insert 0.42 Đó là việc em phải làm.
+M flat prop close 0.48 Vậy chữ im lặng cũng không đọc?
+V shock two action 0.65 Đúng, em ngừng một nhịp thôi.
+M stern point close 0.40 Thảo nào cảnh em toàn hướng dẫn.
+V grin open punch 0.96 Thử lại từ đầu câu nhé.
+M flat prop wide 1.12 Dạ, lần này cánh cửa sẽ được diễn.
+## 394 / Đạo diễn ngồi hàng cuối / street / lens / KIỂM TRA TỪ CHỖ KHÁN GIẢ / Chiếc kính chưa sửa được chữ
+M joy prop wide 0.34 Bảng phụ đề em xong rồi.
+V doubt point close 0.37 Ngồi xa không đọc được em.
+M smug open insert 0.42 Em có kính lúp cho mượn.
+V flat prop close 0.48 Khán giả cả hàng sau đó.
+M shock two action 0.65 Vậy cần in bảng to hơn?
+V stern point close 0.40 Và thử từ ghế xa nhất.
+M grin open punch 0.96 Em mang bảng lại sửa ngay.
+V flat prop wide 1.12 Để lời thoại tới được cả người ngồi cuối.
+## 395 / Hoa tặng đứng sai cánh gà / street / plant / HẸN CẢ THỜI ĐIỂM VÀ CHỖ / Hai người đợi hai bên
+V doubt prop wide 0.34 Em đứng đợi ở đâu vậy?
+M joy point close 0.37 Bên trái như mình đã hẹn.
+V worry open insert 0.42 Chị cũng đứng bên trái.
+M calm prop close 0.48 Chị nhìn từ phía khán giả à?
+V shock two action 0.65 Đúng, còn em từ sân khấu.
+M smug point close 0.40 Vậy trái mình đi hai hướng.
+V joy open punch 0.96 Lần sau hẹn cạnh cánh cửa nhé.
+M grin prop wide 1.12 Dạ, cánh cửa đỡ cần chọn góc nhìn.
+## 396 / Tiếng cười tới chậm một nhịp / street / clock / CHỪA NHỊP CHO KHÁN GIẢ / Câu sau đợi câu cười
+M joy prop wide 0.34 Em kể hết ba chuyện rồi!
+V doubt point close 0.37 Khán giả còn cười chuyện đầu.
+M smug open insert 0.42 Em định tiết kiệm thời gian.
+V flat prop close 0.48 Họ chưa nghe kịp câu sau.
+M shock two action 0.65 Vậy em nói từng câu chậm nhé?
+V stern point close 0.40 Nhất là sau chỗ vui.
+M grin open punch 0.96 Em nghỉ ở đây một nhịp.
+V flat prop wide 1.12 Đúng rồi, tiếng cười cũng cần chỗ ngồi.
+## 397 / Vé mời cho người giữ cửa / street / ticket / AI GIÚP CŨNG ĐƯỢC XEM / Chiếc ghế đổi ca
+V joy prop wide 0.34 Vé anh giữ cửa đâu em?
+M doubt point close 0.37 Em giữ một chỗ đẹp rồi.
+V smug open insert 0.42 Ai trông cửa lúc anh xem?
+M flat prop close 0.48 Em mới nghĩ tới chỗ ngồi.
+V shock two action 0.65 Mình chia ca thay nhau nhé.
+M stern point close 0.40 Em giữ phần cuối buổi.
+V grin open punch 0.96 Chị thay em phần đầu.
+M flat prop wide 1.12 Vậy ai cũng có một đoạn để nhớ.
+## 398 / Ảnh sau cùng còn sân khấu / street / camera / CẢ NGƯỜI DỌN CŨNG CÓ MẶT / Tấm hình đợi chiếc chổi
+M joy prop wide 0.34 Mình chụp ảnh mừng xong nhé!
+V doubt point close 0.37 Chị còn đang gom giấy dưới sân.
+M smug open insert 0.42 Em đứng sẵn cho đủ khung.
+V flat prop close 0.48 Em giúp chị sẽ nhanh hơn.
+M shock two action 0.65 Vậy ảnh đợi mình một chút.
+V stern point close 0.40 Cái máy không thấy sốt ruột đâu.
+M grin open punch 0.96 Em cầm túi, chị gom giấy.
+V flat prop wide 1.12 Dọn xong mình cùng đứng vào kỷ niệm.
+## 399 / Tràng vỗ tay đúng lúc / cafe / phone / RỬA LY XONG HÃY NHẬN KHEN / Điện thoại đang nhắc việc
+M joy prop wide 0.34 Em đặt tiếng vỗ tay báo tin.
+V doubt point close 0.37 Tin gì mà quán vỗ suốt?
+M smug open insert 0.42 Điện thoại nhắc em trả ly.
+V flat prop close 0.48 Vậy ly đã rửa xong chưa?
+M shock two action 0.65 Em đang đứng nhận lời khen.
+V stern point close 0.40 Nó nhắc việc, đâu trao giải.
+M grin open punch 0.96 Để em rửa xong mới cúi chào.
+V flat prop wide 1.12 Chị vỗ tay thật lúc em đặt ly lên kệ.
+## 400 / Câu kết cứu mẻ bánh / cafe / mail / NHỚ HẸN GIỜ LÒ NƯỚNG / Lời nhắc thành câu chốt
+M doubt prop wide 0.34 Tập bốn trăm, em muốn chốt một câu thật hay.
+V joy point close 0.37 Em nghĩ ra câu gì rồi?
+M worry open insert 0.42 Em ghi trong này, chị đừng nhìn trước.
+V calm prop close 0.48 Sao giấy chỉ ghi nhớ tắt bếp?
+M shock two action 0.65 Đó là tờ nhắc việc, em cầm nhầm.
+V smug point close 0.40 Câu ấy hay đấy. Chị đang nướng bánh.
+M joy open punch 0.96 Vậy mình chốt chuyện ở đây, ra cứu mẻ bánh!
+V grin prop wide 1.12 Bánh chưa cháy đâu. Em nhớ mang cả cái khay.

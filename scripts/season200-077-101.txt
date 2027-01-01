@@ -1,0 +1,225 @@
+## 77 / Chìa khóa dự phòng / home / keys / CẤT Ở CHỖ AN TOÀN / An toàn quá không lấy được
+M joy prop wide 0.38 Từ nay mất chìa khóa cũng không sợ!
+V doubt point close 0.40 Em làm chìa dự phòng rồi à?
+M smug open close 0.40 Dạ. Cất trong hộp sắt, khóa hai lớp.
+V flat prop insert 0.52 Hộp đang ở đâu?
+M shock two action 0.68 Trong nhà. Không ai lấy được.
+V stern point close 0.42 Thế giờ mình đang đứng ngoài cửa làm gì?
+M grin open punch 1.02 Đợi ai ở trong mở hộ.
+V flat prop wide 1.18 Chị ở ngoài với em từ sáng mà.
+## 78 / Máy giặt biết đếm / home / shirt / CÒN MỘT PHÚT NỮA / Một phút dài nhất
+M joy prop wide 0.38 Máy giặt báo còn một phút, em sắp xong!
+V doubt point close 0.40 Chị nghe câu đó nửa tiếng rồi.
+M smug open close 0.40 Nó đang làm cho phút cuối thật sạch.
+V flat prop insert 0.52 Em bỏ bao nhiêu áo vào?
+M shock two action 0.68 Một cái. Thêm sáu chiếc khăn cho đỡ trống.
+V stern point close 0.42 Bọt tràn tới cửa rồi kìa!
+M grin open punch 1.02 Em tưởng đổ nguyên chai thì giặt nhanh.
+V flat prop wide 1.18 Giờ cả nhà phải giặt lại cái sàn.
+## 79 / Gương nói thật / home / mirror / CƯỜI THỬ MỘT CÁI / Người đối diện cũng lười
+M joy prop wide 0.38 Cái gương này không biết động viên gì hết!
+V doubt point close 0.40 Em muốn nó nói gì?
+M smug open close 0.40 Nói em đẹp trai và chăm chỉ.
+V flat prop insert 0.52 Sao em cứ ngáp trước mặt nó?
+M shock two action 0.68 Em chờ nó khen trước rồi mới làm.
+V stern point close 0.42 Nó cũng chờ em làm rồi mới khen.
+M grin open punch 1.02 Vậy hai bên bế tắc rồi.
+V flat prop wide 1.18 Chị đưa khăn đây. Lau gương là hết bế tắc.
+## 80 / Tắt mạng đi ngủ / night / router / MẠNG NGỦ TRƯỚC NGƯỜI / Chờ tới sáng luôn
+M joy prop wide 0.38 Đúng mười giờ mạng tự tắt, em phải ngủ!
+V doubt point close 0.40 Giờ mười giờ rưỡi, sao em còn thức?
+M smug open close 0.40 Em đợi mạng bật để sửa hẹn giờ.
+V flat prop insert 0.52 Sao không sửa từ trước?
+M shock two action 0.68 Em mải xem hướng dẫn ngủ đúng giờ.
+V stern point close 0.42 Thì tắt điện thoại đi ngủ luôn.
+M grin open punch 1.02 Nhưng video còn bước cuối.
+V flat prop wide 1.18 Bước cuối chắc là đặt điện thoại xuống đó em.
+## 81 / Họp không có tiếng / office / laptop / BẬT MIC TRƯỚC KHI NÓI / Phát biểu bằng khẩu hình
+M joy prop wide 0.38 Hôm nay em phát biểu, không ai phản đối!
+V doubt point close 0.40 Em nói gì hay vậy?
+M smug open close 0.40 Em xin nghỉ thêm một ngày mỗi tuần.
+V flat prop insert 0.52 Sếp trả lời sao?
+M shock two action 0.68 Sếp giơ tay rồi chỉ vào màn hình.
+V stern point close 0.42 Biểu tượng micro em có gạch chéo kìa.
+M grin open punch 1.02 Vậy cả cuộc họp không ai nghe em?
+V flat prop wide 1.18 Có chị. Em nói vọng từ phòng bên sang đây.
+## 82 / Bản in hai mặt / office / printer / MẶT NÀO CŨNG QUAN TRỌNG / Đơn xin ở phía sau
+M joy prop wide 0.38 Em tiết kiệm giấy cho công ty được một nửa!
+V doubt point close 0.40 Báo cáo mặt trước rất đẹp. Mặt sau là gì?
+M smug open close 0.40 Đơn xin tăng lương của em.
+V flat prop insert 0.52 Sao lại in chung một tờ?
+M shock two action 0.68 Để sếp xem báo cáo là thấy thành tích.
+V stern point close 0.42 Sếp lật qua thì thấy em xin tiền.
+M grin open punch 1.02 Vậy càng khó bỏ sót!
+V flat prop wide 1.18 Đúng. Sếp vừa gửi trả cả hai mặt rồi.
+## 83 / Ghế xoay quyền lực / office / chair / XOAY SANG HƯỚNG KHÁC / Chức vụ vòng tròn
+M joy prop wide 0.38 Ngồi ghế xoay là em thấy mình như giám đốc!
+V doubt point close 0.40 Em đã quyết được việc gì chưa?
+M smug open close 0.40 Có. Em vừa xoay qua hướng sáng hơn.
+V flat prop insert 0.52 Còn đống giấy bên trái?
+M shock two action 0.68 Em xoay sang phải là không thấy nữa.
+V stern point close 0.42 Giám đốc đang đi tới sau lưng kìa.
+M grin open punch 1.02 Để em xoay ra chào sếp!
+V flat prop wide 1.18 Xoay vừa thôi, ghế tới trước em bây giờ.
+## 84 / Hộp cơm bí mật / office / box / ĐỪNG MỞ TRƯỚC TRƯA / Ăn trước khỏi phải chờ
+V joy prop wide 0.38 Chưa tới trưa mà em ôm hộp cơm làm gì?
+M doubt point close 0.40 Em canh, khỏi ai ăn nhầm phần em.
+V smug open close 0.40 Chị thấy em mở nó ba lần rồi.
+M flat prop insert 0.52 Kiểm tra an ninh thôi chị.
+V shock two action 0.68 Sao mỗi lần kiểm tra cơm lại ít đi?
+M stern point close 0.42 Em lấy mẫu xem có còn ngon không.
+V grin open punch 1.02 Giờ hộp trống rồi kìa.
+M flat prop wide 1.18 An toàn tuyệt đối. Không ai ăn trộm được nữa.
+## 85 / Báo cáo một dòng / office / book / ĐANG LÀM BÁO CÁO / Công việc tự kể về mình
+M joy prop wide 0.38 Sếp dặn ngắn gọn, báo cáo em có một dòng!
+V doubt point close 0.40 Đọc chị nghe xem.
+M smug open close 0.40 Hôm nay em dành cả ngày để viết báo cáo.
+V flat prop insert 0.52 Rồi việc hôm nay em làm là gì?
+M shock two action 0.68 Viết dòng đó cho thật súc tích.
+V stern point close 0.42 Mất cả ngày để viết một dòng à?
+M grin open punch 1.02 Em xóa hết những chỗ dài dòng rồi.
+V flat prop wide 1.18 Mai ghi thêm một dòng: em bắt đầu làm việc.
+## 86 / Lịch hẹn kín chỗ / office / calendar / BẬN TỪ SÁNG ĐẾN TỐI / Nghỉ cũng phải đặt lịch
+M joy prop wide 0.38 Lịch em kín cả tuần, chị hẹn trước nha!
+V doubt point close 0.40 Chín giờ em bận gì?
+M smug open close 0.40 Nghĩ xem mười giờ làm gì.
+V flat prop insert 0.52 Mười giờ thì sao?
+M shock two action 0.68 Nghỉ sau khi suy nghĩ.
+V stern point close 0.42 Có chỗ nào em làm việc thật không?
+M grin open punch 1.02 Em để trống thứ sáu cho bất ngờ.
+V flat prop wide 1.18 Chị ghi giúp rồi: thứ sáu dọn hết việc tồn.
+## 87 / Cây bút chăm chỉ / office / pen / KÝ TRƯỚC ĐỌC SAU / Mực biết chọn chỗ
+M joy prop wide 0.38 Bút chị tốt ghê, em ký cả chục tờ rồi!
+V doubt point close 0.40 Mượn thêm để ký gì nữa?
+M smug open close 0.40 Đơn xin nghỉ chiều nay.
+V flat prop insert 0.52 Bút hết mực rồi em.
+M shock two action 0.68 Sao đúng tới đơn của em thì hết?
+V stern point close 0.42 Nãy em ký nhận mười việc mới.
+M grin open punch 1.02 Thế cây bút này có thù với em à?
+V flat prop wide 1.18 Không. Nó làm hết phần nó, giờ tới em.
+## 88 / Thư gửi chính mình / office / mail / NHỚ TRẢ LỜI THƯ NÀY / Khách hàng rất khó tính
+M joy prop wide 0.38 Em gửi thư nhắc mình làm việc từ sáng.
+V doubt point close 0.40 Vậy làm xong chưa?
+M smug open close 0.40 Chưa. Em đang chờ bên nhận phản hồi.
+V flat prop insert 0.52 Bên nhận cũng là em mà.
+M shock two action 0.68 Phải tôn trọng quy trình chứ chị.
+V stern point close 0.42 Em mở thư đọc thử đi.
+M grin open punch 1.02 Nó ghi: đừng ngồi chờ thư nữa.
+V flat prop wide 1.18 Khách hàng này hiểu em ghê, làm ngay đi.
+## 89 / Thang máy đi bộ / office / lift / HÔM NAY BẢO TRÌ / Nhanh ở đoạn chờ
+M joy prop wide 0.38 Em đứng đây chờ thang máy, đỡ phải leo.
+V doubt point close 0.40 Biển ghi bảo trì tới chiều đó.
+M smug open close 0.40 Em kiên nhẫn, không ngại đợi.
+V flat prop insert 0.52 Sếp cần tài liệu trên tầng ba ngay.
+M shock two action 0.68 Em gửi điện thoại cho sếp được không?
+V stern point close 0.42 Điện thoại em ở trên bàn tầng ba.
+M grin open punch 1.02 Chị cầm xuống giùm em nha?
+V flat prop wide 1.18 Được. Đổi lại em mang tập giấy này lên.
+## 90 / Ngày làm việc tại quán / cafe / laptop / NGỒI ĐÂU CŨNG CÓ VIỆC / Cà phê chưa kịp nguội
+M joy prop wide 0.38 Ra quán em tập trung hơn ở nhà nhiều!
+V doubt point close 0.40 Nãy giờ em làm được gì?
+M smug open close 0.40 Chọn bàn, chọn nước, chỉnh ghế, chụp ảnh.
+V flat prop insert 0.52 Còn bài em phải nộp?
+M shock two action 0.68 Em vừa đặt tên tệp xong.
+V stern point close 0.42 Tên gì?
+M grin open punch 1.02 Làm xong trước khi cà phê nguội.
+V flat prop wide 1.18 Chị hâm ly này lần thứ tư rồi đó.
+## 91 / Mì không cần nấu / kitchen / pot / BA PHÚT RẤT NHANH / Chờ nước nhớ bật bếp
+M joy prop wide 0.38 Ba phút nữa có mì ngon, chị chờ nha!
+V doubt point close 0.40 Em đổ nước sôi chưa?
+M smug open close 0.40 Em canh đúng ba phút từ lúc xé gói.
+V flat prop insert 0.52 Nước trong ấm còn lạnh mà.
+M shock two action 0.68 Vậy em chờ thêm ba phút.
+V stern point close 0.42 Em đã bật ấm chưa?
+M grin open punch 1.02 Em đang tiết kiệm điện.
+V flat prop wide 1.18 Được. Em ăn mì giòn, chị uống nước nguội.
+## 92 / Trứng hai đầu bếp / kitchen / egg / MỖI NGƯỜI MỘT MẶT / Lật qua lật lại
+V joy prop wide 0.38 Chị rán một mặt, em rán mặt còn lại.
+M doubt point close 0.40 Vậy muối ai bỏ hả chị?
+V smug open close 0.40 Chị tưởng em bỏ lúc đập trứng.
+M flat prop insert 0.52 Em tưởng chị bỏ trước khi rán.
+V shock two action 0.68 Giờ nêm thêm cũng kịp.
+M stern point close 0.42 Khoan, em vừa nhớ em có bỏ.
+V grin open punch 1.02 Chị cũng vừa bỏ một nhúm rồi.
+M flat prop wide 1.18 Thế quả này mình ăn với hai nồi cơm.
+## 93 / Muỗng nếm gia truyền / kitchen / pot / NẾM MỘT CHÚT THÔI / Ngon đến cạn nồi
+M joy prop wide 0.38 Canh này hình như thiếu một chút gì đó.
+V doubt point close 0.40 Em nếm thêm rồi nói chị nghe.
+M smug open close 0.40 Thêm một muỗng nữa mới chắc.
+V flat prop insert 0.52 Đây là muỗng thứ mười rồi.
+M shock two action 0.68 Chất lượng phải kiểm tra kỹ chứ chị.
+V stern point close 0.42 Nồi cạn rồi, thiếu gì nói nhanh!
+M grin open punch 1.02 Thiếu canh cho bữa tối.
+V flat prop wide 1.18 Chị biết rồi. Thiếu cả người biết dừng nếm nữa.
+## 94 / Bánh mì chia đều / kitchen / bread / MỖI NGƯỜI MỘT NỬA / Nửa nào cũng có lý
+M joy prop wide 0.38 Em chia bánh rất đều, chị chọn trước!
+V doubt point close 0.40 Sao miếng này bé hơn hẳn?
+M smug open close 0.40 Miếng bé có nhiều vỏ, nhai lâu hơn.
+V flat prop insert 0.52 Chị chọn miếng lớn nhé.
+M shock two action 0.68 Ơ, miếng lớn là phần em tập cắt lỗi.
+V stern point close 0.42 Không sao, chị nhận phần lỗi.
+M grin open punch 1.02 Vậy em phải sửa lỗi bằng cách ăn bớt.
+V flat prop wide 1.18 Đưa dao đây. Chị sửa người chia trước.
+## 95 / Nồi cơm giữ bí mật / kitchen / rice / NHỚ BẤM NÚT NẤU / Ấm lòng chưa chín bụng
+V joy prop wide 0.38 Cơm chín chưa em? Chị dọn thức ăn rồi.
+M doubt point close 0.40 Ấm lắm chị, em kiểm tra ba lần.
+V smug open close 0.40 Sao gạo vẫn cứng thế này?
+M flat prop insert 0.52 Em để chế độ giữ ấm cho tiết kiệm.
+V shock two action 0.68 Giữ ấm là sau khi nấu chín.
+M stern point close 0.42 Em tưởng nó tự hiểu gạo cần gì.
+V grin open punch 1.02 Nó chỉ hiểu cái nút em bấm thôi.
+M flat prop wide 1.18 Vậy chị bấm giúp, em động viên tinh thần nó.
+## 96 / Công thức bằng mắt / kitchen / book / NÊM VỪA KHẨU VỊ / Đôi mắt thích ăn mặn
+M joy prop wide 0.38 Công thức này dễ lắm, cái gì cũng vừa đủ!
+V doubt point close 0.40 Em đo muối bằng gì?
+M smug open close 0.40 Bằng mắt. Em thấy vừa đẹp là dừng.
+V flat prop insert 0.52 Thế nồi này bao nhiêu muối?
+M shock two action 0.68 Nhìn giống bãi biển là đẹp chị ạ.
+V stern point close 0.42 Nếm một chút chưa?
+M grin open punch 1.02 Em đợi chị khen hình thức trước.
+V flat prop wide 1.18 Đẹp. Giờ nấu thêm nồi nước biển nhạt đi.
+## 97 / Chuối chín theo lịch / kitchen / banana / ĂN TRƯỚC KHI QUÊN / Chờ thêm là hết phần
+M joy prop wide 0.38 Nải chuối này mai mới chín ngon nhất.
+V doubt point close 0.40 Hôm qua em cũng nói vậy.
+M smug open close 0.40 Em muốn đợi đúng thời điểm vàng.
+V flat prop insert 0.52 Có quả bắt đầu thâm rồi kìa.
+M shock two action 0.68 Đó là nó mặc áo cho ấm.
+V stern point close 0.42 Chị ăn một quả thử nhé?
+M grin open punch 1.02 Đợi đã, để em ghi nhận quá trình!
+V flat prop wide 1.18 Ghi nhanh. Quá trình của chị tới quả thứ hai rồi.
+## 98 / Bình nước có vạch / kitchen / bottle / UỐNG ĐỦ MỖI NGÀY / Hoàn thành từ sáng
+M joy prop wide 0.38 Em đã uống đủ hai lít từ tám giờ sáng!
+V doubt point close 0.40 Bình vẫn đầy nguyên mà?
+M smug open close 0.40 Em sửa vạch hai lít xuống sát đáy.
+V flat prop insert 0.52 Em sửa vạch thì nước có vào bụng đâu.
+M shock two action 0.68 Nhưng mục tiêu hiện đạt trăm phần trăm.
+V stern point close 0.42 Chị sửa vạch tiền nợ lên một triệu nhé?
+M grin open punch 1.02 Không được, số phải theo thực tế!
+V flat prop wide 1.18 Đúng rồi. Giờ uống nước theo thực tế đi.
+## 99 / Tủ bếp tối giản / kitchen / box / CHỈ GIỮ ĐỒ CẦN / Hộp nào cũng quan trọng
+M joy prop wide 0.38 Bếp em giờ chỉ có đúng một món đồ!
+V doubt point close 0.40 Cái hộp to này chứa gì?
+M smug open close 0.40 Nồi, chén, muỗng, cả cái ấm.
+V flat prop insert 0.52 Vậy lấy cái muỗng giùm chị.
+M shock two action 0.68 Chị chờ em dỡ nồi ra trước.
+V stern point close 0.42 Sống tối giản mà tìm đồ lâu thế?
+M grin open punch 1.02 Nhưng nhìn rất gọn khi đóng nắp.
+V flat prop wide 1.18 Đóng nắp lại. Mình ra quán ăn cho giản dị.
+## 100 / Bữa tiệc trăm tập / cafe / cake / MỘT TRĂM LẦN GHÉ QUÁN / Còn nợ một lời cảm ơn
+M joy prop wide 0.38 Trăm tập rồi chị ơi! Em đặt bánh mừng mình!
+V doubt point close 0.40 Đẹp quá. Em tự trả tiền bánh hả?
+M smug open close 0.40 Em tự ghi tên hai đứa mình luôn.
+V flat prop insert 0.52 Thế còn tiền?
+M shock two action 0.68 Em định tặng chị cơ hội bao bữa này.
+V stern point close 0.42 Trăm tập mà em vẫn y như cũ.
+M grin open punch 1.02 Có khác. Em nhớ nói cảm ơn trước khi ăn.
+V flat prop wide 1.18 Vậy chị cảm ơn em trước khi đưa hóa đơn.
+## 101 / Bánh để nguội / kitchen / cake / CHỜ BÁNH NGUỘI ĐÃ / Nguội thì còn nửa cái
+V joy prop wide 0.38 Đừng cắt bánh vội, để nguội đã em.
+M doubt point close 0.40 Em có cắt đâu. Em bẻ góc để thoát hơi.
+V smug open close 0.40 Sao bốn góc đều mất rồi?
+M flat prop insert 0.52 Cho nó nguội đồng đều.
+V shock two action 0.68 Giờ em đang làm gì?
+M stern point close 0.42 Thử nhiệt độ phần giữa bằng miệng.
+V grin open punch 1.02 Nhiệt độ sao rồi?
+M flat prop wide 1.18 Vừa ăn rồi chị. Chỉ còn miếng chị cầm thôi.

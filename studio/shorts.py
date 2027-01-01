@@ -9,6 +9,7 @@ from series import season
 from story import VIDEO, BUILD, FPS, CAST
 from titles import rays, sticker
 from action import motion, focal
+from beats import SPECIAL, custom
 
 HEAD=2.15
 CODA=2.20
@@ -69,7 +70,7 @@ def intro(s,e,t,poster=False):
             scale=.43+.57*pop(t,.04+j*.146,.36,1.10)
             with s.place(0,j*(max_size*1.18)+3*sin(4*t),0,scale):
                 sticker(s,line,0,0,max_size,CREAM if j==0 else d)
-    with s.place(803,620+9*sin(t*4),-4+8*sin(3*t),max(.001,pop(t,.39,.48,1.17))*1.12):
+    with s.place(803,628+9*sin(t*4),-4+8*sin(3*t),max(.001,pop(t,.39,.48,1.17))*(.92 if e.prop in ('tea','phone','plant','cake','lift','clock','antenna','umbrella','soda','remote','pot','balloon') else 1.08)):
         item(s,e.prop,t,e.n,False)
     with s.place(800,822,2):
         s.box(-124,-44,248,84,INK,42,CREAM,7)
@@ -226,6 +227,7 @@ def arms(s,z,t):
 def scene(s,e,t,i,env,u,elapsed,after):
     ln=e.lines[i]
     face,g,cam=e.cues[i]
+    if i in SPECIAL.get(e.n,[]):cam='action'
     if cam=='insert':
         detail(s,e,t,elapsed,ln.words)
         return
@@ -248,12 +250,17 @@ def scene(s,e,t,i,env,u,elapsed,after):
         py=mix(621,sy-119,k)+5*swing(elapsed,0,.38,24)
         s.e(803,706,118-57*k,15,'#4526374c')
         for z in actors:arms(s,z,t)
-        if cam=='action':focal(s,e,t,u,actors)
+        if cam=='action' and e.n in SPECIAL:custom(s,e,t,i,u,actors)
+        elif cam=='action':focal(s,e,t,u,actors)
         else:
             with s.place(px,py,k*8*sin(t*5),.76+k*.06):item(s,e.prop,t,e.n,False)
         if e.place=='cafe':phin(s,1498,728,t)
         if e.place=='park':
             with s.place(62,674,0,.64):plant(s,0,0,54)
+        if e.n==28 and i>7:
+            for j in range(14):
+                v0=(t*1.1+j*.518)%1
+                bubble(s,390+(-1)**j*(205+j*5),521-v0*408,10+9*sin(t+j))
         if e.n==31:
             for j in range(89):
                 x=(j*337-t*144)%1630
@@ -320,7 +327,7 @@ def artwork(e):
     art.save(e.poster,87)
 
 
-def render(e,width=RESOLUTION,force=False):
+def render(e,width=RESOLUTION,force=False,threads=5,gpu=False):
     prepare(e)
     if e.video.is_file() and not force:
         print('Already done',e.n,flush=True)
@@ -332,14 +339,14 @@ def render(e,width=RESOLUTION,force=False):
     cmd=['ffmpeg','-y','-hide_banner','-loglevel','error','-f','rawvideo','-pix_fmt','bgra',
          '-s',f'{width}x{h}','-framerate',str(FPS),'-i','-','-i',str(e.folder/'mix.wav'),
          '-map','0:v:0','-map','1:a:0','-c:v','libx264','-preset','veryfast','-crf','18','-tune','animation',
-         '-threads','5','-pix_fmt','yuv420p','-g','48','-vf','scale=out_color_matrix=bt709',
+         '-threads',str(threads),'-filter_threads','1','-pix_fmt','yuv420p','-g','48','-vf','scale=out_color_matrix=bt709',
          '-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-ar','48000',
          '-b:a','160k','-af','volume=1dB','-metadata:s:a:0','language=vie','-metadata',
          f'title=Hẻm Hay Cười • Tập {e.n:02d} – {e.title}','-metadata','artist=Hẻm Hay Cười','-movflags','+faststart',str(tmp)]
     start=time.monotonic()
     print(f'BEGIN {e.n} {e.title} {e.duration:.2f}s {e.count} frames',flush=True)
     with subprocess.Popen(cmd,stdin=subprocess.PIPE,bufsize=4194304) as proc:
-        s=Stage(width,h)
+        s=Stage(width,h,gpu=gpu)
         for i in range(e.count):
             draw_short(s,e,i/FPS)
             frame=s.snapshot()

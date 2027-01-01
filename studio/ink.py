@@ -140,8 +140,12 @@ def oval(x,y,rx,ry):
 
 
 class Stage:
-    def __init__(self, width=1920, height=1080, logical=W):
-        self.surface = sk.Surface(width,height)
+    def __init__(self, width=1920, height=1080, logical=W, gpu=False):
+        self.surface = None
+        if gpu:
+            from gpu_stage import surface
+            self.surface = surface(width,height)
+        if self.surface is None:self.surface = sk.Surface(width,height)
         self.c = self.surface.getCanvas()
         self.c.clear(0x00000000)
         self.c.scale(width/logical, width/logical)

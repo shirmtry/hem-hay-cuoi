@@ -1,0 +1,225 @@
+## 326 / Ô chữ chỉ có tên mình / cafe / book / MỖI Ô MỘT CHỮ / Đáp án rất tự tin
+M joy prop wide 0.34 Em làm ô chữ thông minh.
+V doubt point close 0.37 Ai ăn cá nhanh nhất?
+M smug open insert 0.42 Mít, đáp án ba chữ.
+V flat prop close 0.48 Ai thường tới quán sớm?
+M shock two action 0.65 Cũng Mít, chị giỏi ghê.
+V stern point close 0.40 Sao ô nào cũng ba chữ?
+M grin open punch 0.96 Để người chơi đỡ áp lực.
+V flat prop wide 1.12 Chị đổi tên trò thành tìm người ra đề.
+## 327 / Cờ vua quân tốt lên ngôi / cafe / card / ĐI HẾT ĐƯỜNG MỚI PHONG / Chiếc vương miện hơi sớm
+V joy prop wide 0.34 Sao quân tốt đội vương miện?
+M doubt point close 0.37 Em động viên trước trận.
+V smug open insert 0.42 Nó phải tới cuối bàn đã.
+M flat prop close 0.48 Có chức danh sẽ đi nhanh.
+V shock two action 0.65 Luật vẫn từng ô một.
+M stern point close 0.40 Vậy thăng chức không thêm chân.
+V grin open punch 0.96 Cất vương miện chờ nhé.
+M flat prop wide 1.12 Dạ, em giữ ghế cho tương lai.
+## 328 / Xúc xắc toàn mặt vui / cafe / box / ĐỂ XÚC XẮC TỰ RƠI / Tay người chơi chưa buông
+M joy prop wide 0.34 Em ra sáu nữa rồi!
+V doubt point close 0.37 Em đã thả xuống đâu?
+M smug open insert 0.42 Em nhìn rõ mặt trên mà.
+V flat prop close 0.48 Phải gieo rồi mới tính.
+M shock two action 0.65 Thả ra mất quyền lựa chọn.
+V stern point close 0.40 Đó mới là xúc xắc.
+M grin open punch 0.96 Dạ, em trả quyền cho cái hộp.
+V flat prop wide 1.12 Tay em vừa hết làm trọng tài luôn.
+## 329 / Ghép hình thiếu góc trời / home / frame / LẬT CẢ MẶT CÒN LẠI / Mảnh mất đang úp mặt
+V joy prop wide 0.34 Em tìm mảnh hình gì?
+M doubt point close 0.37 Mảnh trời màu xanh nhạt.
+V smug open insert 0.42 Miếng trắng cạnh tay em đây.
+M flat prop close 0.48 Đó là mặt sau mà.
+V shock two action 0.65 Thì em thử lật nó lên.
+M stern point close 0.40 Ồ, trời về đúng chỗ rồi.
+V grin open punch 0.96 Em vừa tìm cả gầm tủ.
+M flat prop wide 1.12 Đôi khi bầu trời chỉ đang úp mặt.
+## 330 / Đoán chữ bằng chiếc đuôi / cafe / card / DIỄN TẢ ĐỪNG NÓI TÊN / Người đoán nghe hết đáp án
+M doubt prop wide 0.34 Đố chị con mèo là gì?
+V joy point close 0.37 Em vừa nói đáp án rồi.
+M worry open insert 0.42 Em chỉ gợi ý phần đầu.
+V calm prop close 0.48 Cả câu đều là đáp án.
+M shock two action 0.65 Vậy chị đoán nhanh kỷ lục.
+V smug point close 0.40 Đổi thẻ, chỉ dùng cử chỉ.
+M joy open punch 0.96 Được, em giấu luôn miệng.
+V grin prop wide 1.12 Tốt, cái đuôi cuối cùng có đất diễn.
+## 331 / Câu đố dài hơn đáp án / cafe / book / NGHE XONG HÃY ĐOÁN / Lời dẫn tới giờ đóng quán
+V joy prop wide 0.34 Em đố chị câu gì?
+M doubt point close 0.37 Một vật tròn, nhưng có lúc dài.
+V smug open insert 0.42 Còn điều kiện nào nữa?
+M flat prop close 0.48 Có, em ghi hai trang.
+V shock two action 0.65 Chị pha thêm trà được không?
+M stern point close 0.40 Chưa xong phần mở đầu mà.
+V grin open punch 0.96 Vậy đáp án là gì?
+M flat prop wide 1.12 Dạ, cốc trà. Giờ em cũng cần một cốc.
+## 332 / Nối chữ vào tờ giấy / cafe / pen / NỐI BẰNG TIẾNG NÓI / Một nét dài không thành từ
+M joy prop wide 0.34 Em nối được hai mươi chữ.
+V doubt point close 0.37 Sao tờ giấy toàn đường cong?
+M smug open insert 0.42 Em nối chữ này sang chữ kia.
+V flat prop close 0.48 Trò chơi dùng tiếng cuối mà.
+M shock two action 0.65 Vậy em chơi phiên bản vẽ.
+V stern point close 0.40 Có từ nào đọc được không?
+M grin open punch 0.96 Chưa, nhưng dây nối rất chắc.
+V flat prop wide 1.12 Mình gỡ bút trước rồi nối bằng lời.
+## 333 / Dấu hỏi đặt nhầm cuối / home / mail / ĐỌC ĐÚNG DẤU CÂU / Lời mời nghe như kiểm tra
+V joy prop wide 0.34 Sao em hỏi chị liên tục?
+M doubt point close 0.37 Em chỉ mời chị uống trà.
+V smug open insert 0.42 Tin ghi chị uống trà à?
+M flat prop close 0.48 Em thêm dấu hỏi cho thân thiện.
+V shock two action 0.65 Ba dấu làm chị hơi hồi hộp.
+M stern point close 0.40 Vậy em đổi dấu chấm than.
+V grin open punch 0.96 Một dấu thôi là đủ.
+M flat prop wide 1.12 Dạ, trà em nhẹ hơn tin nhắn.
+## 334 / Từ điển mở chữ cuối / home / book / TRA THEO THỨ TỰ CHỮ CÁI / Đích đến nằm ở trang đầu
+M joy prop wide 0.34 Em tìm mãi chưa an tâm.
+V doubt point close 0.37 Em tra từ nào vậy?
+M smug open insert 0.42 Dạ, chữ an tâm đó chị.
+V flat prop close 0.48 Em mở cuối sách làm gì?
+M shock two action 0.65 Em thích biết kết quả trước.
+V stern point close 0.40 Từ bắt đầu chữ a cơ mà.
+M grin open punch 0.96 Vậy bình yên ở đầu sách.
+V flat prop wide 1.12 Ừ, quay lại mấy trang đầu thôi.
+## 335 / Bản dịch toàn tiếng bụng / cafe / phone / NGHE RÕ RỒI DỊCH / Máy cũng muốn ăn trưa
+V doubt prop wide 0.34 Em dịch thứ tiếng gì?
+M joy point close 0.37 Tiếng bụng, phát âm rất chuẩn.
+V worry open insert 0.42 Máy hiện không nhận diện được.
+M calm prop close 0.48 Chắc ngôn ngữ còn hiếm.
+V shock two action 0.65 Hay là mình ăn trưa trước?
+M smug point close 0.40 Câu đó em hiểu ngay.
+V joy open punch 0.96 Không cần máy dịch nữa nhỉ?
+M grin prop wide 1.12 Dạ, bụng em đồng ý bằng cả tấm lòng.
+## 336 / Đọc diễn cảm phần mục lục / home / book / BẮT ĐẦU TỪ CHƯƠNG MỘT / Nhân vật chưa ra sân
+M joy prop wide 0.34 Em đọc hết mười chương rồi.
+V doubt point close 0.37 Chị mới nghe tên chương thôi.
+M smug open insert 0.42 Em đọc rất có cảm xúc.
+V flat prop close 0.48 Đó là trang mục lục mà.
+M shock two action 0.65 Thảo nào ai cũng chưa xuất hiện.
+V stern point close 0.40 Giờ lật sang chương đầu nhé.
+M grin open punch 0.96 Các nhân vật chờ em lâu ghê.
+V flat prop wide 1.12 May họ vẫn nằm nguyên trong sách.
+## 337 / Bài thơ vần với cá / cafe / pen / TÌM VẦN CHO ĐÚNG Ý / Vần cuối dẫn vào bếp
+V joy prop wide 0.34 Sao bài nào cũng kết bằng cá?
+M doubt point close 0.37 Để vần thật nhất quán.
+V smug open insert 0.42 Dòng trời xanh cũng có cá?
+M flat prop close 0.48 Em đang nghĩ tới bữa trưa.
+V shock two action 0.65 Em viết thơ hay thực đơn?
+M stern point close 0.40 Có thể xuất bản hai nơi.
+V grin open punch 0.96 Chị góp một câu kết nhé.
+M flat prop wide 1.12 Dạ, nếu có cơm thì vần càng đủ.
+## 338 / Truyện tranh thiếu ô cuối / home / frame / CHỪA MỘT Ô CHO KẾT / Câu chuyện hết chỗ đứng
+M joy prop wide 0.34 Nhân vật em rất nổi bật.
+V doubt point close 0.37 Nó chiếm hết trang rồi.
+M smug open insert 0.42 Em muốn ai cũng thấy rõ.
+V flat prop close 0.48 Còn diễn biến ở đâu?
+M shock two action 0.65 Em kể ngoài miệng được không?
+V stern point close 0.40 Được, nhưng đây là truyện tranh.
+M grin open punch 0.96 Vậy em thêm tờ giấy nữa.
+V flat prop wide 1.12 Nhớ chia ô trước khi nhân vật lớn lên.
+## 339 / Vòng thi nhớ tên đồ / cafe / box / NHÌN RỒI CHE LẠI / Người chơi nhớ cả khăn
+V joy prop wide 0.34 Em nhớ có những món gì?
+M doubt point close 0.37 Một chiếc khăn màu vàng.
+V smug open insert 0.42 Khăn để che khay thôi.
+M flat prop close 0.48 Em nhớ rõ cả đường viền.
+V shock two action 0.65 Còn chìa khóa với cái bút?
+M stern point close 0.40 Em tập trung vào món lớn.
+V grin open punch 0.96 Vậy chị mở khăn cho xem lại.
+M flat prop wide 1.12 Khoan, để em tạm quên chiếc khăn.
+## 340 / Trò tìm điểm khác nhau / home / frame / SO HAI HÌNH CÙNG LÚC / Điểm khác nằm ở người nhìn
+M doubt prop wide 0.34 Em tìm ra điểm khác rồi.
+V joy point close 0.37 Hai bản in giống nhau mà.
+M worry open insert 0.42 Nhắm mắt trái nó dịch đi.
+V calm prop close 0.48 Đó là góc nhìn của em.
+M shock two action 0.65 Vậy người vẽ rất tinh tế.
+V smug point close 0.40 Em mở cả hai mắt thử.
+M joy open punch 0.96 Ồ, khác biệt mất tiêu rồi.
+V grin prop wide 1.12 Giữ mắt mở sẽ dễ tìm hơn đấy.
+## 341 / Thẻ nhớ nằm trong hộp / home / card / HỌC TỪNG THẺ MỘT / Cái hộp thuộc bài
+V joy prop wide 0.34 Em học thẻ từ chưa?
+M doubt point close 0.37 Em để sát gối cả đêm.
+V smug open insert 0.42 Em đã mở hộp ra đọc?
+M flat prop close 0.48 Chưa, em cho não tự tìm.
+V shock two action 0.65 Hộp kín thì não đọc sao?
+M stern point close 0.40 Vậy hộp thuộc trước em.
+V grin open punch 0.96 Mở từng thẻ học cùng chị.
+M flat prop wide 1.12 Dạ, em xin lại kiến thức từ cái hộp.
+## 342 / Kéo búa bao toàn bút / cafe / pen / CHỈ BA ĐỘNG TÁC / Lựa chọn ngoài luật
+M joy prop wide 0.34 Em ra bút, em thắng!
+V doubt point close 0.37 Luật đâu có cây bút?
+M smug open insert 0.42 Bút viết lại luật được.
+V flat prop close 0.48 Muốn sửa phải cùng đồng ý.
+M shock two action 0.65 Vậy em viết đề xuất trước.
+V stern point close 0.40 Chị đề xuất uống trà đã.
+M grin open punch 0.96 Ai thắng thì pha hả chị?
+V flat prop wide 1.12 Không, em cầm bút ghi đơn giúp chị.
+## 343 / Mê cung vẽ lối thoát / home / map / TÌM ĐƯỜNG TRONG NÉT VẼ / Cục tẩy giải rất nhanh
+V joy prop wide 0.34 Em giải mê cung nhanh thế?
+M doubt point close 0.37 Em có công cụ riêng.
+V smug open insert 0.42 Sao các bức tường biến mất?
+M flat prop close 0.48 Em tẩy một đường ra ngoài.
+V shock two action 0.65 Đó là sửa đề rồi em.
+M stern point close 0.40 Nhưng nhân vật đỡ lạc.
+V grin open punch 0.96 Mình thử theo lối có sẵn nhé.
+M flat prop wide 1.12 Dạ, cục tẩy tạm nghỉ làm hướng dẫn.
+## 344 / Quân cờ mang tên bữa tối / cafe / card / NHỚ LUẬT TRƯỚC ĐẶT TÊN / Đội hình nghe rất đói
+M joy prop wide 0.34 Con cá chiên tiến hai ô.
+V doubt point close 0.37 Quân đó tên là xe mà.
+M smug open insert 0.42 Em đổi tên cho dễ nhớ.
+V flat prop close 0.48 Vậy con bên cạnh là gì?
+M shock two action 0.65 Dạ, cơm trắng bảo vệ canh.
+V stern point close 0.40 Chị nghe mà đói bụng.
+M grin open punch 0.96 Hay mình tạm dừng ăn trước?
+V flat prop wide 1.12 Được, nhưng đừng mang quân cờ xuống bếp.
+## 345 / Đố vui bằng chữ nhỏ / cafe / card / NGƯỜI CHƠI PHẢI ĐỌC ĐƯỢC / Độ khó ở cỡ chữ
+V doubt prop wide 0.34 Câu này khó chỗ nào?
+M joy point close 0.37 Em chọn cỡ chữ bé nhất.
+V worry open insert 0.42 Chị không đọc được đề.
+M calm prop close 0.48 Vậy em tăng độ thử thách.
+V shock two action 0.65 Thử mắt chứ đâu thử trí.
+M smug point close 0.40 Em mang kính lúp ra nhé?
+V joy open punch 0.96 In to hơn là được.
+M grin prop wide 1.12 Dạ, người ra đề vừa học điều đầu tiên.
+## 346 / Chuyện kể có nút tạm dừng / cafe / remote / NGƯỜI KỂ CẦN NGHE NHAU / Điều khiển không quản được bạn
+M joy prop wide 0.34 Khoan chị, em bấm dừng.
+V doubt point close 0.37 Chị đâu phải cái tivi.
+M smug open insert 0.42 Em chưa nghe đoạn vừa rồi.
+V flat prop close 0.48 Em cứ nói chị chờ nhé.
+M shock two action 0.65 Vậy không cần thay pin.
+V stern point close 0.40 Chỉ cần một lời thôi.
+M grin open punch 0.96 Chị đợi em lấy nước nha.
+V flat prop wide 1.12 Được, câu ấy điều khiển chị hiệu quả.
+## 347 / Cuộc thi xếp từ dài / cafe / card / TỪ DÀI THEO SỐ CHỮ / Một chữ kéo rộng
+V joy prop wide 0.34 Từ em có mấy chữ?
+M doubt point close 0.37 Một chữ, nhưng dài ba gang.
+V smug open insert 0.42 Luật đếm chữ cái cơ.
+M flat prop close 0.48 Em tưởng đo bằng thước.
+V shock two action 0.65 Vậy chữ a em kéo dài mãi?
+M stern point close 0.40 Dạ, rất giàu tiềm năng.
+V grin open punch 0.96 Mình đọc luật thêm lần nữa.
+M flat prop wide 1.12 Em cuộn chữ a lại cho gọn trước.
+## 348 / Mật thư toàn lời chào / cafe / mail / MỞ RA ĐỌC LỜI CHÚC / Bí ẩn chỉ là giấy gấp
+M joy prop wide 0.34 Em có thư rất bí ẩn.
+V doubt point close 0.37 Bên trong viết gì vậy?
+M smug open insert 0.42 Em gấp kỹ quá nên quên.
+V flat prop close 0.48 Để chị mở từng lớp nhé.
+M shock two action 0.65 Chị nhớ đừng làm rách bí ẩn.
+V stern point close 0.40 Chỉ ghi chào chị Mơ thôi.
+M grin open punch 0.96 Ồ, thông điệp đã tới nơi.
+V flat prop wide 1.12 Lần sau chào trực tiếp, đỡ tốn giấy gấp.
+## 349 / Đọc ngược tên món mới / cafe / sign / SOI GƯƠNG TRƯỚC KHI TREO / Biển hiệu dành người trong quán
+V joy prop wide 0.34 Khách đứng nghiêng đầu làm gì?
+M doubt point close 0.37 Họ đang đọc món mới.
+V smug open insert 0.42 Chữ em viết ngược phía ngoài.
+M flat prop close 0.48 Ở trong đọc thuận lắm mà.
+V shock two action 0.65 Khách ở ngoài cửa em ơi.
+M stern point close 0.40 Vậy em mời họ vào đọc.
+V grin open punch 0.96 Sửa chữ trước cho dễ chọn nhé.
+M flat prop wide 1.12 Dạ, thực đơn vừa quay mặt ra phố.
+## 350 / Tấm thẻ ai cũng thắng / cafe / card / CHƠI VUI RỒI DỌN CÙNG / Phần thưởng cầm cây chổi
+M doubt prop wide 0.34 Ai thắng được chọn quà!
+V joy point close 0.37 Ai chơi xong cùng dọn nhé.
+M worry open insert 0.42 Vòng đó tính điểm sao chị?
+V calm prop close 0.48 Mỗi bàn sạch được một nụ cười.
+M shock two action 0.65 Vậy em gom cả khay này.
+V smug point close 0.40 Chị xếp thẻ vào hộp.
+M joy open punch 0.96 Mình hòa rồi, chia quà nhé?
+V grin prop wide 1.12 Ừ, bánh đủ cho cả hai nhà vô địch.
